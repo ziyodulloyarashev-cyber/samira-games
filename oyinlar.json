@@ -1,5 +1,12 @@
 [
  {
+  "id": "darslik-labirinti",
+  "nom": "Darslik labirinti",
+  "gap": "Maxluqdan qoch, bossni yeng! 1–10-sinf darsligi bo‘yicha",
+  "belgi": "👾",
+  "kalit": "matematika hisob sinf maktab kitob maxluq boss algebra geometriya samira"
+ },
+ {
   "id": "",
   "nom": "Ranglar",
   "gap": "Ranglarni top",
@@ -61,13 +68,6 @@
   "gap": "Sovg‘alarni top, archani beza",
   "belgi": "🎄",
   "kalit": "archa qor sovga samira"
- },
- {
-  "id": "darslik-labirinti",
-  "nom": "Darslik labirinti",
-  "gap": "Maxluqdan qoch, bossni yeng! 1–10-sinf darsligi bo‘yicha",
-  "belgi": "👾",
-  "kalit": "matematika hisob sinf maktab kitob maxluq boss algebra geometriya samira"
  },
  {
   "id": "bilim-jangi",
