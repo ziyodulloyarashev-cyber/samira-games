@@ -1,5 +1,40 @@
 [
  {
+  "id": "mantiq",
+  "nom": "Mantiq",
+  "gap": "Jumboqlarni yech, kalitlarni yig‘, xazinani och!",
+  "belgi": "🧩",
+  "kalit": "jumboq topishmoq bosh qotirma aql samira"
+ },
+ {
+  "id": "yol",
+  "nom": "Yo‘l qoidasi",
+  "gap": "Ko‘chadan to‘g‘ri o‘t, belgilarni tani",
+  "belgi": "🚦",
+  "kalit": "yol mashina svetofor belgi kocha samira"
+ },
+ {
+  "id": "soglom",
+  "nom": "Sog‘lom bola",
+  "gap": "Tish va qo‘lingni yuv, mikroblarni yeng!",
+  "belgi": "🦷",
+  "kalit": "soglom tish qol yuvish ovqat mikrob salomatlik samira"
+ },
+ {
+  "id": "oqish",
+  "nom": "O‘qishni o‘rganamiz",
+  "gap": "Harflardan so‘z yig‘, poyezd ovoz chiqarib o‘qiydi",
+  "belgi": "📖",
+  "kalit": "oqish harf alifbo kitob soz ovoz samira"
+ },
+ {
+  "id": "soat",
+  "nom": "Soat",
+  "gap": "Soatni o‘qi, strelkasini to‘g‘rila",
+  "belgi": "⏰",
+  "kalit": "vaqt soat kun tartibi samira"
+ },
+ {
   "id": "darslik-labirinti",
   "nom": "Darslik labirinti",
   "gap": "Maxluqdan qoch, bossni yeng! 1–10-sinf darsligi bo‘yicha",
