@@ -1,0 +1,100 @@
+[
+ {
+  "id": "",
+  "nom": "Samira Ranglar",
+  "gap": "Ranglarni top",
+  "belgi": "🌈",
+  "kalit": "rang"
+ },
+ {
+  "id": "uy",
+  "nom": "Samira Home",
+  "gap": "Uyni yig‘ishtir, pilesos qil, ko‘chani supur",
+  "belgi": "🏠",
+  "kalit": "uy tozalash"
+ },
+ {
+  "id": "bekinmachoq",
+  "nom": "Samira Bekinmachoq",
+  "gap": "Do‘stlar yashirindi, ularni top",
+  "belgi": "🙈",
+  "kalit": "berkinmachoq"
+ },
+ {
+  "id": "rasm",
+  "nom": "Samira Rasm chizadi",
+  "gap": "Raqamga qarab bo‘ya yoki o‘zing chiz",
+  "belgi": "🎨",
+  "kalit": "rang boyash"
+ },
+ {
+  "id": "oshxona",
+  "nom": "Samira Oshxona",
+  "gap": "Mehmonni kut, taom pishir, hisobini ol",
+  "belgi": "🍲",
+  "kalit": "ovqat taom restoran"
+ },
+ {
+  "id": "moda",
+  "nom": "Samira Moda",
+  "gap": "Samirani kiyintir, naqshini o‘zing bo‘ya",
+  "belgi": "👗",
+  "kalit": "kiyim koylak"
+ },
+ {
+  "id": "dokon",
+  "nom": "Samira Do‘kon",
+  "gap": "Sanab ber, pulini hisobla, qaytimini ber",
+  "belgi": "🛒",
+  "kalit": "pul hisob matematika magazin"
+ },
+ {
+  "id": "xotira",
+  "nom": "Samira Xotira",
+  "gap": "Bir xil ikkita kartani eslab top",
+  "belgi": "🃏",
+  "kalit": "karta rasm"
+ },
+ {
+  "id": "yangi-yil",
+  "nom": "Samira Yangi yil",
+  "gap": "Sovg‘alarni top, archani beza",
+  "belgi": "🎄",
+  "kalit": "archa qor sovga"
+ },
+ {
+  "id": "bilim-jangi",
+  "nom": "Samira Bilim jangi",
+  "gap": "Ikki o‘quvchi bellashadi: kim tez va to‘g‘ri topadi?",
+  "belgi": "⚡",
+  "kalit": "matematika hisob ingliz rus arab olimpiada test"
+ },
+ {
+  "id": "samira-labirinti",
+  "nom": "Samira labirinti",
+  "gap": "To‘g‘ri javobli yo‘lni tanla, bosqichdan bosqichga o‘t",
+  "belgi": "🧭",
+  "kalit": "matematika hisob ingliz rus arab labirint"
+ },
+ {
+  "id": "bilimdon-samira",
+  "nom": "Bilimdon Samira",
+  "gap": "Misol yech, yulduz yig‘, raketada uch",
+  "belgi": "🚀",
+  "kalit": "matematika hisob robot raqam"
+ },
+ {
+  "id": "olimpiada-labirinti",
+  "nom": "Samira Olimpiada",
+  "gap": "Qiyinroq savollar, medal va kubok",
+  "belgi": "🏆",
+  "kalit": "matematika ingliz labirint"
+ },
+ {
+  "id": "samira-quest",
+  "nom": "Samira Quest",
+  "gap": "Mushuk bilan sarguzasht: sakra va o‘rgan",
+  "belgi": "🐱",
+  "kalit": "ingliz rus arab matematika harf"
+ }
+]

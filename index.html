@@ -268,7 +268,9 @@ let tg=null;
   if(v('7.7'))tg.disableVerticalSwipes(); // surib o'ynaganda oyna yopilib qolmasin
   if(v('6.1')){tg.setHeaderColor('#4fb6ee');tg.BackButton.onClick(home);const upd=()=>$('shell').hidden?tg.BackButton.hide():tg.BackButton.show();
    new MutationObserver(upd).observe($('shell'),{attributes:true,attributeFilter:['hidden']});upd()}};document.head.append(e)}
- else if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})}
+ else if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})
+ // botdagi tugma: ?oyin=uy  -> shu o'yin darrov ochiladi
+ const oyin=new URLSearchParams(location.search).get('oyin');if(G.some(g=>g[0]==oyin)){history.replaceState(null,'',location.pathname+'#'+oyin);route()}}
 }
 </script>
 </body>
