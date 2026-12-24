@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Samira Bekinmachoq</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="umumiy.css">
+<style>
+body{background:#6fcf97}
+#joy{flex:1;position:relative;overflow:hidden;min-height:300px}
+#yer{position:absolute;inset:30% 0 0}
+#grid{position:absolute;inset:0;display:grid;gap:0 10px;padding:3% max(3vw,10px) 2%}
+.p{position:relative;border-radius:24px;height:100%;width:100%}
+.p:focus-visible{outline:5px solid #fff;box-shadow:0 0 0 10px var(--ink)}
+.p>span{position:absolute;inset:auto 0 3%;height:62%;pointer-events:none}
+.p>span svg{width:100%;height:100%}
+.p .d{height:52%;bottom:8%;transition:transform .35s}
+.p .d{opacity:0}/* topilguncha umuman ko‘rinmaydi */
+.p.top .d{opacity:1;transform:translateY(-78%) scale(1.12);animation:none;z-index:2}
+.p.yoq{opacity:.5}.p.yoq .n{animation:shake .4s}
+#kim{display:flex;gap:4px}#kim svg{width:38px;filter:brightness(0) opacity(.25)}#kim .b svg{filter:none}
+#urin{font-size:19px;white-space:nowrap}
+#san{position:absolute;inset:0;background:#6fcf97;display:flex;align-items:center;justify-content:center;gap:5vw;z-index:5}
+#san .sam{height:min(56vh,400px);width:auto;max-width:46vw}#san b{font-size:clamp(110px,26vw,240px);line-height:1;color:#fff;font-weight:800;min-width:1.3em;text-align:center}
+@media(max-width:560px){#top{flex-wrap:wrap}#msg{order:3;flex-basis:100%}#kim{margin-left:auto}#kim svg{width:32px}}
+</style>
+<script src="fasl.js"></script>
+</head>
+<body>
+<div id="menu"><div id="s"></div><div><h1>Samira Bekinmachoq</h1><p>Samira o‘ngacha sanaydi, do‘stlari yashirinadi. Ular jimgina o‘tiradi. Qayerda ekanini o‘zing top!</p>
+<input id="ism" maxlength="16" placeholder="Ismingni yoz" aria-label="Ismingni yoz" autocomplete="off"><div id="bos"></div></div></div>
+<div id="game" hidden><div id="top"><button id="chiq">Joylar</button><p id="msg" aria-live="polite"></p><span id="urin"></span><div id="kim"></div></div><div id="joy"></div></div>
+<div id="end" hidden></div>
+<script src="umumiy.js"></script>
+<script>
+{
+const koz=(x=38,y=50,z=62)=>`<circle cx="${x}" cy="${y}" r="5" fill="#1b2350"/><circle cx="${z}" cy="${y}" r="5" fill="#1b2350"/>`;
+const tana=c=>`<path fill="${c}" d="M26 100q0-30 24-30t24 30z"/>`;
+const D=[
+ ['Mushuk',tana('#ff8412')+`<path fill="#ff8412" d="M20 14l20 14h20l20-14 4 36q0 30-34 30T16 50z"/>${koz()}<path fill="#a3223a" d="M45 60h10l-5 6z"/><path d="M28 60 10 56M28 66l-18 4M72 60l18-4M72 66l18 4"/>`],
+ ['Quyon',tana('#fff')+`<path fill="#fff" d="M34 40Q20 0 34 0t12 38zM66 40Q80 0 66 0T54 38z"/><circle cx="50" cy="56" r="26" fill="#fff"/>${koz(40,54,60)}<ellipse cx="50" cy="63" rx="5" ry="4" fill="#ff86bd"/>`],
+ ['Ayiqcha',tana('#a9682f')+`<circle cx="24" cy="24" r="13" fill="#a9682f"/><circle cx="76" cy="24" r="13" fill="#a9682f"/><circle cx="50" cy="48" r="32" fill="#a9682f"/>${koz(38,44,62)}<ellipse cx="50" cy="60" rx="13" ry="10" fill="#ffe0b8"/><circle cx="50" cy="56" r="4" fill="#1b2350"/>`],
+ ['Robot',tana('#e5264b')+`<path d="M50 20V6"/><circle cx="50" cy="6" r="5" fill="#ffd21f"/><rect x="16" y="18" width="68" height="54" rx="14" fill="#e5264b"/><rect x="24" y="30" width="52" height="28" rx="10" fill="#1b2350"/><circle cx="40" cy="44" r="7" fill="#7ff2ff"/><circle cx="62" cy="44" r="7" fill="#7ff2ff"/>`],
+ ['Jo‘ja',tana('#ffd60a')+`<path d="M50 18q-8-14 2-16 10 4 2 16" fill="#ff8412"/><circle cx="50" cy="48" r="31" fill="#ffd60a"/>${koz(38,44,62)}<path fill="#ff8412" d="M42 54h16l-8 12z"/>`],
+ ['Qurbaqa',tana('#38b44a')+`<circle cx="28" cy="22" r="15" fill="#38b44a"/><circle cx="72" cy="22" r="15" fill="#38b44a"/><ellipse cx="50" cy="50" rx="38" ry="28" fill="#38b44a"/><circle cx="28" cy="20" r="6" fill="#1b2350"/><circle cx="72" cy="20" r="6" fill="#1b2350"/><path d="M30 56q20 14 40 0" fill="none"/>`]];
+const N={
+ buta:'<path fill="#2e9e4f" d="M4 98q-8-34 18-38 4-28 28-24 24-8 30 20 26 6 16 42z"/><g fill="#e5264b" stroke="none"><circle cx="30" cy="72" r="4"/><circle cx="54" cy="58" r="4"/><circle cx="72" cy="78" r="4"/></g>',
+ quti:'<path fill="#d9a05c" d="M8 42h84v56H8z"/><path fill="#b97f3e" d="M2 30h96v16H2z"/><path d="M50 30v68" stroke="#f3d3a0" stroke-width="10"/>',
+ bochka:'<path fill="#a8602a" d="M16 30h68q12 34 0 68H16q-12-34 0-68z"/><path d="M12 48h76M12 80h76" stroke="#5b6b9e" stroke-width="8"/>',
+ daraxt:'<path fill="#7a4a2a" d="M34 98q8-26 2-52l28 2q-4 26 4 50z"/><path fill="#1f8a4c" d="M50 2q30 0 32 22 20 10 6 28-38 14-76 0-14-18 6-28Q20 2 50 2z"/>',
+ tosh:'<path fill="#9aa5c4" d="M4 98q-4-40 26-48 28-20 48 4 22 14 18 44z"/><path d="M34 66l12 10M66 62l-6 12" fill="none"/>',
+ mashina:'<path fill="#1f5fe0" d="M2 84V62q2-10 16-10l12-24h42l14 24q12 0 12 12v20z"/><path fill="#d9f1ff" d="M36 34h14v18H28zM56 34h12l10 18H56z"/><circle cx="26" cy="86" r="12" fill="#1b2350"/><circle cx="76" cy="86" r="12" fill="#1b2350"/>',
+ divan:'<path fill="#8a35c9" d="M10 66V44q0-12 14-12h52q14 0 14 12v22z"/><path fill="#a65be0" d="M2 58q0-8 9-8t9 8v10h60V58q0-8 9-8t9 8v38H2z"/>',
+ gul:'<path fill="#e0703a" d="M26 66h48l-8 32H34z"/><path fill="#1fa84a" d="M50 66Q20 58 16 34q24 0 32 22-6-32 4-40 12 14 6 40 10-22 28-20-4 24-34 30z"/>',
+ parda:'<path fill="#e5264b" d="M12 20h76q-8 38 4 78H8q12-40 4-78z"/><path d="M4 18h92" stroke="#a8602a" stroke-width="8"/><path d="M32 24q-4 36 0 72M50 24v74M68 24q4 36 0 72" fill="none"/>',
+ stol:'<path fill="#ffc22e" d="M4 40h92l-6 44q-10 8-20 0-10 8-20 0-10 8-20 0-10 8-20 0z"/><path d="M12 84v14M88 84v14" stroke-width="6"/><path fill="#fff" d="M34 28h32v12H34z"/>',
+ qor:'<circle cx="50" cy="72" r="28" fill="#fff"/><circle cx="50" cy="34" r="19" fill="#fff"/><path fill="#ff8412" d="M50 34l20 5-20 3z"/><circle cx="44" cy="28" r="3" fill="#1b2350"/><circle cx="58" cy="28" r="3" fill="#1b2350"/><path d="M34 50q16 8 32 0" stroke="#e5264b" stroke-width="7" fill="none"/>',
+ archa:'<path fill="#7a4a2a" d="M42 84h16v14H42z"/><path fill="#17804a" d="M50 2l24 32H64l22 28H72l22 26H6l22-26H14l22-28H26z"/><g fill="#ffd21f" stroke="none"><circle cx="46" cy="30" r="4"/><circle cx="58" cy="54" r="4"/><circle cx="34" cy="74" r="4"/></g>'};
+const J=[
+ {nom:'Hovlida',osmon:'#8fdcff',yer:'#7ccf5f',n:['buta','quti','bochka','daraxt','mashina','tosh'],d:3,u:4},
+ {nom:'Uyda',osmon:'#ffd9a8',yer:'#c98a55',n:['divan','parda','stol','gul','quti','divan','gul','parda'],d:4,u:4},
+ {nom:'O‘rmonda',osmon:'#bff0d8',yer:'#4fb36a',n:['daraxt','buta','tosh','daraxt','buta','archa','tosh','daraxt','buta'],d:5,u:4},
+ {nom:'Qorda',osmon:'#6fb4ef',yer:'#f2f8ff',n:['archa','qor','archa','quti','qor','archa','tosh','archa','qor','bochka','archa','qor'],d:6,u:4}];
+const KEY='samira-bekin-v1';let V=load(KEY,{y:[]});V.y??=[];let L,urin,topildi,iv,xato,tugadi;
+$('s').innerHTML=SAM('#8a35c9',1);ismMaydoni();
+const toxta=()=>{clearInterval(iv);iv=0};
+function menu(){toxta();L=null;$('game').hidden=$('end').hidden=true;$('menu').hidden=false;
+ $('bos').innerHTML=J.map((x,i)=>`<button data-x="${i}" ${i==Math.min(V.y.filter(Boolean).length,3)?'data-bir':''}>${x.nom}<small>${V.y[i]?V.y[i]+' ta yulduz':x.d+' ta do‘st'}</small></button>`).join('')}
+$('bos').onclick=e=>{const b=e.target.closest('button');if(b)bosh(+b.dataset.x)};$('chiq').onclick=menu;
+const holat=()=>{$('urin').textContent=`${urin} ta urinish`;[...$('kim').children].forEach(k=>k.className=topildi.includes(+k.dataset.d)?'b':'')};
+function bosh(i){toxta();L=J[i];L.i=i;$('menu').hidden=$('end').hidden=true;$('game').hidden=false;urin=L.d+L.u;topildi=[];xato=0;tugadi=true;
+ const ds=mix([...D.keys()]).slice(0,L.d),jm=mix([...L.n.keys()]).slice(0,L.d),nn=L.n.length;
+ $('kim').innerHTML=ds.map(d=>`<div data-d="${d}">${svg(D[d][1])}</div>`).join('');
+ const w=$('joy').clientWidth,h=$('joy').clientHeight;let c=1,bq=0;for(let k=2;k<=6;k++){const q=Math.min(w/k,h/Math.ceil(nn/k)*.8);if(q>bq+1)bq=q,c=k}
+ $('joy').style.background=L.osmon;
+ $('joy').innerHTML=`<div id="yer" style="background:${L.yer}"></div><div id="grid" style="grid-template-columns:repeat(${c},minmax(0,1fr));grid-template-rows:repeat(${Math.ceil(nn/c)},minmax(0,1fr))">${L.n.map((n,k)=>{const j=jm.indexOf(k);return`<button class="p" data-p="${k}" ${j<0?'':`data-d="${ds[j]}"`} aria-label="${k+1}-joy">${j<0?'':`<span class="d">${svg(D[ds[j]][1])}</span>`}<span class="n">${svg(N[n])}</span></button>`}).join('')}</div><div id="san">${SAM('#8a35c9',1)}<b>1</b></div>`;
+ holat();$('msg').textContent='Samira sanayapti. Do‘stlar yashirinyapti!';let s=1;ton(440);
+ iv=setInterval(()=>{if(++s<=10){$('san').lastChild.textContent=s;ton(440+s*30);return}
+  toxta();$('san').remove();tugadi=false;$('msg').textContent='Mana, qidiryapman! Kim qayerda?';$('grid').firstChild.focus({preventScroll:true});},480)}
+$('joy').onclick=e=>{const b=e.target.closest('.p');if(!b||tugadi||b.classList.contains('top')||b.classList.contains('yoq'))return;urin--;
+ if(b.dataset.d){const d=+b.dataset.d;topildi.push(d);b.classList.add('top');TOV.ha();$('msg').textContent=`${D[d][0]} topildi!`}
+ else{xato++;b.classList.add('yoq');TOV.yoq();$('msg').textContent='Bu yerda hech kim yo‘q.'}
+ holat();if(topildi.length==L.d){tugadi=true;toxta();setTimeout(yutdi,1200)}else if(urin<L.d-topildi.length){tugadi=true;toxta();document.querySelectorAll('.p[data-d]').forEach(p=>p.classList.add('top'));setTimeout(yutqazdi,1700)}};
+function yutdi(){if(!L)return;const y=xato<2?3:xato<4?2:1,i=L.i;V.y[i]=Math.max(V.y[i]||0,y);store(KEY,V);TOV.yut();
+ tugat(`<div class="st">${[1,2,3].map(k=>yulduz(k<=y)).join('')}</div><h2>${esc(kim('hammani topdi!','hammani topding!'))}</h2><p>${L.d} ta do‘st topildi, ${xato} marta adashildi.</p><div class="row">${i<3?`<button class="big" data-b="${i+1}">${J[i+1].nom} o‘ynash</button>`:''}<button class="alt" data-b="${i}">Yana o‘ynash</button><button class="alt" data-b="m">Joylar</button></div>`)}
+function yutqazdi(){if(!L)return;TOV.kuy();tugat(`<h2>Urinishlar tugadi!</h2><p>Do‘stlar yaxshi yashiringan ekan. Yana bir marta qidirib ko‘r.</p><div class="row"><button class="big" data-b="${L.i}">Qaytadan</button><button class="alt" data-b="m">Joylar</button></div>`)}
+$('end').onclick=e=>{const b=e.target.dataset.b;if(b=='m')menu();else if(b)bosh(+b)};
+addEventListener('keydown',e=>{if(e.key=='Escape'&&!$('game').hidden)menu()});
+menu();
+}
+</script>
+</body>
+</html>

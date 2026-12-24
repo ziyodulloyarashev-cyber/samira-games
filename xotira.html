@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Samira Xotira</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="umumiy.css">
+<style>
+body{background:#45cfc2}
+#menu .sam{overflow:visible}
+#bos{grid-template-columns:repeat(3,minmax(0,1fr))}
+#bos svg{width:100%;max-width:120px;margin:0 auto 6px}
+#bos button{text-align:center}
+#game{overflow:hidden}
+#uy{flex:1;min-height:0;display:flex;align-items:flex-end;gap:2vw;padding:14px max(2vw,10px);background:linear-gradient(#45cfc2 0 34%,#0c6f6b 34% 35.2%,#c98a4b 35.2%)}
+#yon{flex:0 0 clamp(150px,17vw,250px)}#yon .sam{width:100%;height:auto}
+#yon.sak{animation:sak .5s 2}@keyframes sak{50%{transform:translateY(-26px)}}
+/* Bezaklar */
+#menu{position:relative;min-height:100%;padding-top:74px;padding-bottom:130px;overflow:hidden;background:linear-gradient(#45cfc2 0 0) top/100% calc(100% - 84px) no-repeat,linear-gradient(#0c6f6b 0 0) 0 calc(100% - 74px)/100% 10px no-repeat,#c98a4b}
+#menu>div{position:relative;z-index:1}
+.bayroq{position:absolute;top:0;left:0;width:100%;height:58px;pointer-events:none}
+#pol{position:absolute!important;z-index:0!important;left:0;right:0;bottom:16px;display:flex;justify-content:space-around;align-items:flex-end;padding:0 2vw}
+#pol svg{width:84px;flex:none}#pol svg.kat{width:112px}
+.chir{animation:chir 1.2s infinite alternate}@keyframes chir{to{opacity:.3}}
+#uy{position:relative}#uy>.bayroq{top:0}
+#yon{align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:10px;position:relative}
+#oyna{width:78%;margin:52px 0 auto}
+.qorcha{animation:qorcha 5s linear infinite}@keyframes qorcha{to{transform:translateY(90px)}}
+#end>div{position:relative;z-index:1}
+.konf{position:fixed;top:-24px;width:12px;height:18px;border-radius:3px;pointer-events:none;animation:konf 3s linear infinite}@keyframes konf{to{transform:translateY(110vh) rotate(720deg)}}
+/* Gilam: popuk, hoshiya, naqsh */
+#gilam{flex:1;height:100%;position:relative;background:#c0143c;border:12px solid #ffd21f;border-radius:10px;box-shadow:inset 0 0 0 9px #17307f,inset 0 0 0 13px #fff,0 10px 0 #1b235040;margin:0 14px;display:grid;place-items:center}
+#gilam:before,#gilam:after{content:"";position:absolute;top:-10px;bottom:-10px;width:13px;background:repeating-linear-gradient(#fff3df 0 6px,transparent 6px 11px)}
+#gilam:before{right:calc(100% + 12px)}#gilam:after{left:calc(100% + 12px)}
+#naqsh{position:absolute;inset:14px;width:calc(100% - 28px);height:calc(100% - 28px)}
+#karta{position:relative;display:grid;gap:var(--g);grid-template-columns:repeat(var(--c),var(--w));justify-content:center}
+#karta button{width:var(--w);height:var(--h);min-height:0;perspective:700px;border-radius:calc(var(--w)*.14)}
+#karta button:focus-visible{outline:6px solid #fff;outline-offset:1px;box-shadow:0 0 0 11px var(--ink)}
+#karta i{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .38s}
+#karta .och i{transform:rotateY(180deg)}
+#karta i>span{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:calc(var(--w)*.14);overflow:hidden;border:max(3px,calc(var(--w)*.035)) solid #fff;box-shadow:0 4px 0 #1b235066;background:#1f49c9}
+#karta .old{transform:rotateY(180deg);background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:clamp(13px,calc(var(--w)*.15),24px);font-weight:700;font-style:normal;line-height:1.05}
+#karta .old svg{width:78%}
+#karta.mayda .old{font-size:0}#karta.mayda .old svg{width:88%}
+#karta .orqa svg{width:100%;height:100%}
+#karta .top .old{background:#fff0a3;border-color:#ffd21f}
+#karta .top i{animation:topildi .5s}@keyframes topildi{50%{transform:rotateY(180deg) scale(1.13)}}
+#karta .xato{animation:shake .4s}
+#nech{white-space:nowrap}
+@media(max-width:760px),(orientation:portrait){#yon{display:none}#pol svg:nth-child(n+5){display:none}#pol svg{width:62px}#pol svg.kat{width:84px}#uy{padding:12px 6px 16px}}
+@media(max-width:700px){#bos{gap:8px}#bos button{padding:8px 4px;font-size:17px}#bos small{font-size:14px}#top{flex-wrap:wrap;gap:0 14px;padding:2px 14px 6px}#msg{order:3;flex-basis:100%;min-height:1.1em;font-size:19px}#nech{margin-left:auto}#gilam{border-width:7px;box-shadow:inset 0 0 0 5px #17307f,inset 0 0 0 8px #fff}#naqsh{inset:8px;width:calc(100% - 16px);height:calc(100% - 16px)}}
+@media(orientation:landscape) and (max-height:540px){#menu .sam{max-height:84vh}#menu h1{font-size:32px}#menu p{margin:2px 0 6px}#ism{height:46px}#bos{margin-top:8px}#bos svg{max-width:64px;margin-bottom:0}#top{min-height:46px;flex-wrap:nowrap;padding:0 14px}#msg{order:0;flex-basis:0}#uy{padding:8px 10px}#yon{flex-basis:110px}#oyna{display:none}#menu{padding-top:36px;padding-bottom:30px;background:#45cfc2}#pol{display:none!important}.bayroq{height:38px}}
+@media(prefers-reduced-motion:reduce){.konf{display:none}}
+</style>
+<script src="fasl.js"></script>
+</head>
+<body>
+<div id="menu"><div id="s"></div><div><h1>Samira Xotira</h1><p>Kartani och, rasmini eslab qol va xuddi shunday ikkinchisini top!</p>
+<input id="ism" maxlength="16" placeholder="Ismingni yoz" aria-label="Ismingni yoz" autocomplete="off"><div id="bos"></div></div><div id="pol" aria-hidden="true"></div></div>
+<div id="game" hidden><div id="top"><button id="chiq">Bosqichlar</button><p id="msg" aria-live="polite"></p><span id="nech"></span></div>
+<div id="uy"><div id="yon"></div><div id="gilam"><svg id="naqsh" aria-hidden="true"><defs><pattern id="gul" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M45 12 78 45 45 78 12 45z" fill="#a30d30"/><path d="M45 26 64 45 45 64 26 45z" fill="#17307f"/><circle cx="45" cy="45" r="7" fill="#ffd21f"/><path d="M0-9 9 0 0 9-9 0zM90-9l9 9-9 9-9-9zM0 81l9 9-9 9-9-9zM90 81l9 9-9 9-9-9z" fill="#ff8412"/></pattern></defs><rect width="100%" height="100%" fill="url(#gul)"/></svg><div id="karta"></div></div></div></div>
+<div id="end" hidden></div>
+<script src="umumiy.js"></script>
+<script>
+{
+/* ---------- Rasmlar: [nomi, chizmasi] ---------- */
+const koz=(x=38,y=50,z=62)=>`<circle cx="${x}" cy="${y}" r="5" fill="#1b2350"/><circle cx="${z}" cy="${y}" r="5" fill="#1b2350"/>`, tana=c=>`<path fill="${c}" d="M22 100q0-32 28-32t28 32z"/>`;
+const HAYVON=[
+ ['Mushuk',tana('#1f5fe0')+`<path fill="#ff8412" d="M20 14l20 14h20l20-14 4 36q0 30-34 30T16 50z"/>${koz()}<path fill="#a3223a" d="M45 60h10l-5 6z"/><path d="M28 60 10 56M28 66l-18 4M72 60l18-4M72 66l18 4"/>`],
+ ['Quyon',tana('#e5264b')+`<path fill="#fff" d="M34 40Q20 0 34 0t12 38zM66 40Q80 0 66 0T54 38z"/><circle cx="50" cy="56" r="26" fill="#fff"/>${koz(40,54,60)}<ellipse cx="50" cy="63" rx="5" ry="4" fill="#ff86bd"/>`],
+ ['Ayiqcha',tana('#1fa84a')+`<circle cx="24" cy="24" r="13" fill="#a9682f"/><circle cx="76" cy="24" r="13" fill="#a9682f"/><circle cx="50" cy="48" r="32" fill="#a9682f"/>${koz(38,44,62)}<ellipse cx="50" cy="60" rx="13" ry="10" fill="#ffe0b8"/><circle cx="50" cy="56" r="4" fill="#1b2350"/>`],
+ ['Jo‘ja',tana('#0e8a7c')+`<path d="M50 18q-8-14 2-16 10 4 2 16" fill="#ff8412"/><circle cx="50" cy="48" r="31" fill="#ffd60a"/>${koz(38,44,62)}<path fill="#ff8412" d="M42 54h16l-8 12z"/>`],
+ ['Qurbaqa',tana('#ff8412')+`<circle cx="28" cy="22" r="15" fill="#38b44a"/><circle cx="72" cy="22" r="15" fill="#38b44a"/><ellipse cx="50" cy="50" rx="38" ry="28" fill="#38b44a"/><circle cx="28" cy="20" r="6" fill="#1b2350"/><circle cx="72" cy="20" r="6" fill="#1b2350"/><path d="M30 56q20 14 40 0" fill="none"/>`],
+ ['Sher',tana('#1f5fe0')+`<path fill="#b4531a" d="M50 4l12 8 14-2 5 13 13 7-4 14 6 13-12 9-3 14-14 1-10 10-13-6-13 6-10-10-14-1-3-14-12-9 6-13-4-14 13-7 5-13 14 2z" transform="translate(6 4) scale(.88)"/><circle cx="50" cy="48" r="26" fill="#ffc247"/>${koz(40,44,60)}<path fill="#a3223a" d="M44 53h12l-6 7z"/><path d="M50 60v4M40 64q10 8 20 0" fill="none"/>`],
+ ['Panda',tana('#ff86bd')+`<circle cx="22" cy="22" r="13" fill="#1b2350"/><circle cx="78" cy="22" r="13" fill="#1b2350"/><circle cx="50" cy="47" r="34" fill="#fff"/><ellipse cx="36" cy="46" rx="10" ry="12" fill="#1b2350"/><ellipse cx="64" cy="46" rx="10" ry="12" fill="#1b2350"/><circle cx="38" cy="44" r="4" fill="#fff" stroke="none"/><circle cx="62" cy="44" r="4" fill="#fff" stroke="none"/><ellipse cx="50" cy="61" rx="6" ry="4" fill="#1b2350"/>`],
+ ['Fil',`<ellipse cx="20" cy="42" rx="18" ry="26" fill="#ffb9d2"/><ellipse cx="80" cy="42" rx="18" ry="26" fill="#ffb9d2"/><path fill="#8fb4ea" d="M50 10q28 0 28 30 0 22-18 28 0 18 12 14l4 9q-32 12-34-23-20-6-20-28 0-30 28-30z"/>${koz(38,38,62)}<path d="M44 58h14M45 68h13" />`],
+ ['Baliq',`<path fill="#ff8412" d="M68 50 94 24v52z"/><path fill="#ffb01f" d="M6 50q32-46 68 0-36 46-68 0z"/><path d="M42 30q12 20 0 40M56 34q8 16 0 32" fill="none" stroke="#fff" stroke-width="6"/><circle cx="24" cy="46" r="5" fill="#1b2350"/><path d="M12 58q6 2 10-2" fill="none"/>`],
+ ['Kapalak',`<path fill="#8a35c9" d="M50 48Q26-2 8 20q-8 26 42 36zM50 48Q74-2 92 20q8 26-42 36z"/><path fill="#ff86bd" d="M50 54Q12 52 20 80q18 18 30-16zM50 54q38-2 30 26-18 18-30-16z"/><circle cx="26" cy="28" r="7" fill="#ffd21f"/><circle cx="74" cy="28" r="7" fill="#ffd21f"/><path d="M50 30Q46 14 38 10M50 30q4-16 12-20" fill="none"/><rect x="45" y="28" width="10" height="56" rx="5" fill="#1b2350"/>`],
+ ['Toshbaqa',`<ellipse cx="30" cy="78" rx="10" ry="12" fill="#8bd45a"/><ellipse cx="66" cy="78" rx="10" ry="12" fill="#8bd45a"/><circle cx="84" cy="52" r="14" fill="#8bd45a"/><circle cx="88" cy="48" r="4" fill="#1b2350"/><path fill="#17804a" d="M6 74q0-50 42-50t42 50z" transform="translate(0 0) scale(.9 1)"/><path d="M42 26 28 46l8 26M42 26l16 20-6 26M28 46h30M28 46 10 58M58 46l18 12" fill="none" stroke="#ffd21f" stroke-width="4"/>`]];
+const TAOM=[
+ ['Non','<circle cx="50" cy="52" r="42" fill="#eeb055"/><circle cx="50" cy="52" r="26" fill="#d98a2e"/><g fill="#8f5216" stroke="none"><circle cx="50" cy="52" r="4"/><circle cx="50" cy="38" r="3"/><circle cx="50" cy="66" r="3"/><circle cx="36" cy="52" r="3"/><circle cx="64" cy="52" r="3"/><circle cx="40" cy="42" r="3"/><circle cx="60" cy="42" r="3"/><circle cx="40" cy="62" r="3"/><circle cx="60" cy="62" r="3"/></g><path d="M20 34q8-14 22-16" fill="none" stroke="#ffe0a3" stroke-width="5"/>'],
+ ['Somsa','<path fill="#e9a23f" d="M50 14q10 0 16 12l26 48q4 14-12 14H20Q4 88 8 74l26-48q6-12 16-12z"/><path d="M50 26v24M50 50 28 74M50 50l22 24" fill="none" stroke="#9c5a14" stroke-width="4"/><g fill="#fff3c9" stroke="none"><circle cx="38" cy="50" r="3"/><circle cx="62" cy="50" r="3"/><circle cx="50" cy="68" r="3"/><circle cx="32" cy="78" r="3"/><circle cx="68" cy="78" r="3"/></g>'],
+ ['Osh','<ellipse cx="50" cy="72" rx="46" ry="20" fill="#fff"/><ellipse cx="50" cy="70" rx="34" ry="13" fill="#d8ecff"/><path fill="#ffc247" d="M16 68q6-38 34-38t34 38q-34 14-68 0z"/><path d="M28 60l12-6M46 48l12 4M60 62l12-4M40 66l10-2M34 48l8-6" stroke="#f06a12" stroke-width="5"/><path fill="#8a4522" d="M40 34q4-12 16-8t8 14q-12 6-24-6z"/>'],
+ ['Sho‘rva','<ellipse cx="50" cy="46" rx="42" ry="15" fill="#fff"/><ellipse cx="50" cy="47" rx="35" ry="10" fill="#f0932b"/><circle cx="38" cy="45" r="6" fill="#ffe28a"/><path fill="#8a4522" d="M54 42h14v8H54z"/><path d="M46 52l5-3" stroke="#2e9e4f" stroke-width="5"/><path fill="#1656dd" d="M8 46q4 44 30 46h24q26-2 30-46-10 15-42 15T8 46z"/><path d="M20 68q30 12 60 0" fill="none" stroke="#fff" stroke-width="5"/>'],
+ ['Shashlik','<path d="M6 94 94 6" stroke="#8fa0cf" stroke-width="6"/><g transform="rotate(-45 50 50)"><rect x="8" y="37" width="20" height="26" rx="7" fill="#a8482a"/><rect x="29" y="39" width="9" height="22" rx="4" fill="#fff1d4"/><rect x="39" y="37" width="20" height="26" rx="7" fill="#a8482a"/><rect x="60" y="39" width="9" height="22" rx="4" fill="#fff1d4"/><rect x="70" y="37" width="20" height="26" rx="7" fill="#a8482a"/></g>'],
+ ['Choy','<path d="M36 20q-5-6 0-12M52 20q-5-6 0-12" fill="none"/><ellipse cx="50" cy="46" rx="42" ry="15" fill="#fff"/><ellipse cx="50" cy="47" rx="35" ry="10" fill="#c8791b"/><circle cx="58" cy="46" r="7" fill="#ffe02e"/><path fill="#0e8a7c" d="M8 46q4 44 30 46h24q26-2 30-46-10 15-42 15T8 46z"/><path d="M20 68q30 12 60 0" fill="none" stroke="#fff" stroke-width="5"/>'],
+ ['Tort','<path fill="#ffd9a0" d="M10 48h80v34q-40 14-80 0z"/><path fill="#ff9ec7" d="M10 48q0-18 40-18t40 18v8q-7 10-14 0-6 10-13 0-6 10-13 0-7 10-13 0-7 10-13 0-7 10-14 0z"/><path d="M10 72q40 14 80 0" fill="none" stroke="#e5264b" stroke-width="5"/><path fill="#e5264b" d="M50 36Q34 24 38 12q12-6 24 0 4 12-12 24z"/>'],
+ ['Sabzi','<path fill="#2e9e4f" d="M60 36Q52 14 62 6q8 8 6 20 8-14 20-14 2 12-10 20 12-2 16 6-10 10-24 4z"/><path fill="#ff8412" d="M54 32q16 2 18 16Q48 84 10 92 20 52 54 32z"/><path d="M42 48l10 8M30 62l10 8" stroke="#a85010"/>'],
+ ['Limon','<path fill="#ffe02e" d="M6 52l12-8q12-22 34-22t32 22l10 8-10 10q-12 22-32 22T18 62z"/><path d="M34 40q8-8 18-8" fill="none" stroke="#fff" stroke-width="6"/>'],
+ ['Qulupnay','<path fill="#e5264b" d="M50 92Q12 66 16 36q34-16 68 0 4 30-34 56z"/><path fill="#2e9e4f" d="M50 38 28 42l6-14-14-8 20-2 10-12 10 12 20 2-14 8 6 14z"/><g fill="#ffe28a" stroke="none"><circle cx="34" cy="54" r="3"/><circle cx="50" cy="60" r="3"/><circle cx="66" cy="54" r="3"/><circle cx="50" cy="76" r="3"/></g>'],
+ ['Olma','<path d="M50 28q0-14 8-20" fill="none" stroke-width="6"/><path fill="#2e9e4f" d="M56 18q14-14 28-6-10 16-28 6z"/><path fill="#e5264b" d="M50 30q14-10 28-2 16 12 8 38-10 28-26 26-10-4-20 0-16 2-26-26-8-26 8-38 14-8 28 2z"/><path d="M24 46q2-8 10-10" fill="none" stroke="#fff" stroke-width="6"/>'],
+ ['Tarvuz','<path fill="#17804a" d="M4 34h92q-4 54-46 54T4 34z"/><path fill="#d6f5b0" d="M12 34h76q-4 46-38 46T12 34z"/><path fill="#f2385a" d="M18 34h64q-4 38-32 38T18 34z"/><g fill="#1b2350" stroke="none"><ellipse cx="36" cy="46" rx="3" ry="5"/><ellipse cx="50" cy="56" rx="3" ry="5"/><ellipse cx="64" cy="46" rx="3" ry="5"/></g>']];
+const NARSA=[
+ ['Koptok','<circle cx="50" cy="50" r="42" fill="#fff"/><path fill="#e5264b" d="M50 50 50 8a42 42 0 0 1 36 21zM50 50l36 21a42 42 0 0 1-36 21zM50 50 14 71a42 42 0 0 1 0-42z"/><circle cx="50" cy="50" r="9" fill="#ffd21f"/>'],
+ ['Shar','<path d="M50 72q-10 10 0 24" fill="none"/><path fill="#1f5fe0" d="M50 70l-8 8h16z"/><ellipse cx="50" cy="38" rx="29" ry="34" fill="#1f5fe0"/><path d="M34 34q2-14 12-16" fill="none" stroke="#fff" stroke-width="6"/>'],
+ ['Mashina','<path fill="#ffd21f" d="M6 70V50l16-4 12-20h34l12 20 14 6v18z"/><path fill="#bfeaff" d="M30 46l8-13h11v13zM55 33h10l8 13H55z"/><circle cx="28" cy="72" r="12" fill="#1b2350"/><circle cx="74" cy="72" r="12" fill="#1b2350"/><circle cx="28" cy="72" r="4" fill="#fff"/><circle cx="74" cy="72" r="4" fill="#fff"/>'],
+ ['Kitob','<path fill="#8a35c9" d="M4 24h92v60H4z"/><path fill="#fff" d="M50 28Q30 12 10 20v54q20-8 40 6 20-14 40-6V20q-20-8-40 8z"/><path d="M50 28v52M20 34q10-2 20 4M20 48q10-2 20 4M60 38q10-6 20-4M60 52q10-6 20-4" fill="none"/>'],
+ ['Archa','<path fill="#7a4a2a" d="M42 80h16v16H42z"/><path fill="#17804a" d="M50 12l20 26H60l18 22H66l18 22H16l18-22H22l18-22H30z"/><path fill="#ffd21f" d="M50 2l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z"/><g fill="#e5264b"><circle cx="46" cy="44" r="5"/><circle cx="62" cy="70" r="5"/></g><circle cx="38" cy="70" r="5" fill="#ff8412"/>'],
+ ['Qor odam','<circle cx="50" cy="70" r="26" fill="#fff"/><circle cx="50" cy="36" r="19" fill="#fff"/><path fill="#1f5fe0" d="M34 6h32v14h10v7H24v-7h10z"/><circle cx="43" cy="34" r="3" fill="#1b2350"/><circle cx="57" cy="34" r="3" fill="#1b2350"/><path fill="#ff8412" d="M50 38l16 5-16 3z"/><path d="M32 52q18 10 36 0" fill="none" stroke="#e5264b" stroke-width="8"/><circle cx="50" cy="70" r="3" fill="#1b2350"/><circle cx="50" cy="82" r="3" fill="#1b2350"/>'],
+ ['Do‘ppi','<path fill="#1b2350" d="M12 74q2-46 38-54 36 8 38 54-38 16-76 0z"/><path d="M50 20v60M12 72q38 16 76 0" fill="none" stroke="#fff"/><path d="M32 52q-8-14 2-18 10 6 4 18zM68 52q8-14-2-18-10 6-4 18z" fill="#fff"/><path d="M18 66l6-7 6 9 6-8 7 9 7-9 7 9 7-9 6 8 6-9 6 7" fill="none" stroke="#fff"/>'],
+ ['Quyosh','<g stroke="#ff8412" stroke-width="7"><path d="M50 4v12M50 84v12M4 50h12M84 50h12M17 17l9 9M74 74l9 9M83 17l-9 9M26 74l-9 9"/></g><circle cx="50" cy="50" r="28" fill="#ffd21f"/><circle cx="41" cy="46" r="3" fill="#1b2350"/><circle cx="59" cy="46" r="3" fill="#1b2350"/><path d="M38 56q12 12 24 0" fill="none"/>']];
+// Karta orqasi: atlas naqshi
+const ORQA='<svg viewBox="0 0 100 116" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#1f49c9" d="M0 0h100v116H0z"/><path fill="#ff4f8b" d="M50-6 62 14 56 24 72 40 60 58 72 76 56 92 62 102 50 122 38 102 44 92 28 76 40 58 28 40 44 24 38 14z"/><path fill="#ffd21f" d="M50 18l8 18-4 10 8 12-8 12 4 10-8 18-8-18 4-10-8-12 8-12-4-10z"/><path fill="#1b2350" d="M50 46l5 12-5 12-5-12z"/><path fill="#fff" d="M0 14l14 16-6 12 10 16-10 16 6 12L0 102zM100 14 86 30l6 12-10 16 10 16-6 12 14 16z"/><path fill="#45cfc2" d="M0 34l7 12-3 12 3 12-7 12zM100 34l-7 12 3 12-3 12 7 12z"/></svg>';
+
+/* ---------- Bosqichlar: juft = nechta juft, kor = boshida necha soniya ochiq turadi ---------- */
+const olch=(a,n)=>mix([...a]).slice(0,n);
+const J=[
+ {nom:'Hayvonlar',juft:3,kor:3,ol:()=>olch(HAYVON,3),yuz:HAYVON[0]},
+ {nom:'Taomlar',juft:6,kor:5,ol:()=>olch(TAOM,6),yuz:TAOM[0]},
+ {nom:'Hammasi',juft:10,kor:8,ol:()=>[...olch(HAYVON,4),...olch(TAOM,3),...olch(NARSA,3)],yuz:NARSA[0]}];
+const KEY='samira-xotira-v1';let V=load(KEY,{y:[]});if(!Array.isArray(V?.y))V={y:[]};
+// Bezaklar: chiroqli bayroqchalar va qorli deraza
+const bayroq=id=>`<svg class="bayroq" aria-hidden="true" stroke="#1b2350" stroke-width="3" stroke-linejoin="round"><defs><pattern id="b-${id}" width="240" height="58" patternUnits="userSpaceOnUse"><path d="M0 4q20 22 40 0t40 0 40 0 40 0 40 0 40 0" fill="none"/>${['#e5264b','#ffd21f','#8a35c9','#ff8412','#1f5fe0','#ff86bd'].map((c,i)=>`<path fill="${c}" d="M${i*40+8} 13h24l-12 26z"/>`).join('')}${[1,2,3,4,5].map(i=>`<circle class="chir" style="animation-delay:${i%3*.4}s" cx="${i*40}" cy="8" r="6" fill="#fff3a0"/>`).join('')}</pattern></defs><rect width="100%" height="58" fill="url(#b-${id})" stroke="none"/></svg>`;
+const OYNA=`<svg id="oyna" viewBox="0 0 104 96" stroke="#1b2350" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="98" height="90" rx="6" fill="#4a86cf"/><path fill="#fff" stroke="none" d="M4 74q26-14 50-4t46-2v24H4z"/><path fill="#17804a" d="M76 34l14 22h-7l11 18H58l11-18h-7z"/><g class="qorcha" fill="#fff" stroke="none">${[14,30,44,62,84].map((q,i)=>`<circle cx="${q}" cy="${i*17%50}" r="3"/><circle cx="${q+5}" cy="${i*17%50-84}" r="3"/>`).join('')}</g><path d="M52 3v90M3 48h98" stroke="#fff" stroke-width="5"/><rect x="3" y="3" width="98" height="90" rx="6" fill="none" stroke-width="5"/></svg>`;
+const qol=(x,y,b)=>`<g transform="translate(${x} ${y}) rotate(${b})"><rect x="-36" y="-42" width="72" height="84" rx="10" fill="#fff" stroke="#1b2350" stroke-width="4"/><svg x="-30" y="-32" width="60" height="60" viewBox="0 0 100 100" stroke="#1b2350" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">${HAYVON[0][1]}</svg></g>`;
+$('s').innerHTML=SAM('#8a35c9').replace('</svg>',qol(262,150,10)+qol(52,304,-10)+'</svg>');$('yon').innerHTML=OYNA+SAM('#8a35c9');
+$('pol').innerHTML=[NARSA[4],NARSA[0],NARSA[2],NARSA[5],NARSA[3],HAYVON[0],HAYVON[10],NARSA[4]].map(k=>svg(k[1]).replace('<svg',k==NARSA[4]?'<svg class="kat"':'<svg')).join('');
+for(const x of['menu','uy'])$(x).insertAdjacentHTML('afterbegin',bayroq(x));ismMaydoni();
+
+/* ---------- O‘yin ---------- */
+let L,run=0,K=[],ochiq=[],band,xato,topdi;
+const ayt=s=>$('msg').textContent=s;
+const keyin=(ms,f,r=run)=>setTimeout(()=>{if(r==run)f()},ms);
+const tugmalar=()=>[...$('karta').children];
+function holat(i,on){const b=tugmalar()[i];b.classList.toggle('och',on);b.setAttribute('aria-label',`${i+1}-karta, ${on?K[i][0]:'yopiq'}`)}
+function menu(){run++;L=null;$('game').hidden=$('end').hidden=true;$('menu').hidden=false;
+ $('bos').innerHTML=J.map((x,i)=>`<button data-x="${i}" ${i==Math.min(V.y.filter(Boolean).length,2)?'data-bir':''}>${svg(x.yuz[1])}${x.nom}<small>${V.y[i]?V.y[i]+' ta yulduz':x.juft*2+' ta karta'}</small></button>`).join('')}
+function bosh(i){run++;L=J[i];L.i=i;xato=topdi=0;ochiq=[];band=1;$('menu').hidden=$('end').hidden=true;$('game').hidden=false;
+ K=mix(L.ol().flatMap(k=>[k,k]));
+ $('karta').innerHTML=K.map(k=>`<button><i><span class="orqa">${ORQA}</span><span class="old">${svg(k[1])}${k[0]}</span></i></button>`).join('');
+ K.forEach((_,q)=>holat(q,false));sana();joyla();ayt('Yaxshilab qara, eslab qol!');
+ keyin(350,()=>{TOV.bos();K.forEach((_,q)=>holat(q,true))});
+ keyin(350+L.kor*1000,()=>{TOV.bos();K.forEach((_,q)=>holat(q,false));band=0;ayt('Endi ikkita bir xil rasmni top!');tugmalar()[0].focus({preventScroll:true})})}
+const sana=()=>$('nech').textContent=`${topdi} / ${L.juft} juft`;
+// Kartalar gilamga eng katta bo‘lib sig‘adigan ustunlar sonini topadi
+function joyla(){if(!L)return;const g=$('gilam'),kichik=innerWidth<=700||innerHeight<=540,m=kichik?26:52,w=g.clientWidth-m,h=g.clientHeight-m,n=K.length,o=kichik?8:14;let b={w:0};
+ for(let c=2;c<=n;c++){const r=Math.ceil(n/c),x=Math.min((w-o*(c-1))/c,((h-o*(r-1))/r)/1.16,230),q=x*(n%c?.85:1);if(q>(b.q||0))b={w:x,c,q}}
+ const s=$('karta').style;s.setProperty('--c',b.c);s.setProperty('--w',Math.floor(b.w)+'px');s.setProperty('--h',Math.floor(b.w*1.16)+'px');s.setProperty('--g',o+'px');$('karta').classList.toggle('mayda',b.w<64)}
+$('karta').onclick=e=>{const b=e.target.closest('button');if(!b||band)return;const i=tugmalar().indexOf(b);if(b.classList.contains('och'))return;
+ holat(i,true);ochiq.push(i);ton(440+ochiq.length*120,0,.09);
+ if(ochiq.length<2){ayt(`${K[i][0]}! Yana bittasi qayerda?`);return}
+ const [p,q]=ochiq;ochiq=[];band=1;
+ if(K[p]==K[q])keyin(420,()=>{topdi++;sana();band=0;TOV.ha();for(const x of[p,q])tugmalar()[x].classList.add('top');
+  ayt(`${ism?`Barakalla, ${ism}!`:'Barakalla!'} ${K[p][0]} juftini topding.`);$('yon').classList.remove('sak');void $('yon').offsetWidth;$('yon').classList.add('sak');
+  if(topdi==L.juft){band=1;keyin(1300,yutdi)}});
+ else{xato++;keyin(450,()=>{TOV.yoq();ayt(`${K[p][0]} va ${K[q][0].toLowerCase()} har xil. Eslab qol!`);for(const x of[p,q])tugmalar()[x].classList.add('xato')});
+  keyin(1900,()=>{for(const x of[p,q]){tugmalar()[x].classList.remove('xato');holat(x,false)}band=0})}};
+function yutdi(){const i=L.i,y=xato<=L.juft?3:xato<=L.juft*2?2:1;V.y[i]=Math.max(V.y[i]||0,y);store(KEY,V);TOV.yut();
+ tugat(`<div class="st">${[1,2,3].map(k=>yulduz(k<=y)).join('')}</div><h2>${esc(kim('hamma juftni topdi!','hamma juftni topding!'))}</h2><p>${L.juft} ta juft topildi. ${xato?`${xato} marta adashding.`:'Bir marta ham adashmading!'}</p><div class="row">${i<2?`<button class="big" data-b="${i+1}">${J[i+1].juft*2} ta karta bilan o‘ynash</button>`:''}<button class="${i<2?'alt':'big'}" data-b="${i}">Yana o‘ynash</button><button class="alt" data-b="m">Bosqichlar</button></div>`);
+ $('end').insertAdjacentHTML('afterbegin',[...Array(36).keys()].map(k=>`<i class="konf" style="left:${rnd(100)}%;background:${['#e5264b','#ffd21f','#45cfc2','#ff8412','#ff86bd'][k%5]};animation-delay:${-rnd(30)/10}s"></i>`).join(''))}
+$('bos').onclick=e=>{const b=e.target.closest('button');if(b)bosh(+b.dataset.x)};$('chiq').onclick=menu;
+$('end').onclick=e=>{const b=e.target.dataset.b;if(b=='m')menu();else if(b)bosh(+b)};
+addEventListener('keydown',e=>{if(e.key=='Escape'&&!$('game').hidden)menu()});
+const ro=new ResizeObserver(joyla);ro.observe($('gilam'));
+menu();
+}
+</script>
+</body>
+</html>
