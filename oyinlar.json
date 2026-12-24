@@ -1,100 +1,100 @@
 [
  {
   "id": "",
-  "nom": "Samira Ranglar",
+  "nom": "Ranglar",
   "gap": "Ranglarni top",
   "belgi": "🌈",
-  "kalit": "rang"
+  "kalit": "rang samira"
  },
  {
   "id": "uy",
-  "nom": "Samira Home",
+  "nom": "Home",
   "gap": "Uyni yig‘ishtir, pilesos qil, ko‘chani supur",
   "belgi": "🏠",
-  "kalit": "uy tozalash"
+  "kalit": "uy tozalash samira"
  },
  {
   "id": "bekinmachoq",
-  "nom": "Samira Bekinmachoq",
+  "nom": "Bekinmachoq",
   "gap": "Do‘stlar yashirindi, ularni top",
   "belgi": "🙈",
-  "kalit": "berkinmachoq"
+  "kalit": "berkinmachoq samira"
  },
  {
   "id": "rasm",
-  "nom": "Samira Rasm chizadi",
+  "nom": "Rasm chizish",
   "gap": "Raqamga qarab bo‘ya yoki o‘zing chiz",
   "belgi": "🎨",
-  "kalit": "rang boyash"
+  "kalit": "rang boyash chizadi samira"
  },
  {
   "id": "oshxona",
-  "nom": "Samira Oshxona",
+  "nom": "Oshxona",
   "gap": "Mehmonni kut, taom pishir, hisobini ol",
   "belgi": "🍲",
-  "kalit": "ovqat taom restoran"
+  "kalit": "ovqat taom restoran samira"
  },
  {
   "id": "moda",
-  "nom": "Samira Moda",
+  "nom": "Moda",
   "gap": "Samirani kiyintir, naqshini o‘zing bo‘ya",
   "belgi": "👗",
-  "kalit": "kiyim koylak"
+  "kalit": "kiyim koylak samira"
  },
  {
   "id": "dokon",
-  "nom": "Samira Do‘kon",
+  "nom": "Do‘kon",
   "gap": "Sanab ber, pulini hisobla, qaytimini ber",
   "belgi": "🛒",
-  "kalit": "pul hisob matematika magazin"
+  "kalit": "pul hisob matematika magazin samira"
  },
  {
   "id": "xotira",
-  "nom": "Samira Xotira",
+  "nom": "Xotira",
   "gap": "Bir xil ikkita kartani eslab top",
   "belgi": "🃏",
-  "kalit": "karta rasm"
+  "kalit": "karta rasm samira"
  },
  {
   "id": "yangi-yil",
-  "nom": "Samira Yangi yil",
+  "nom": "Yangi yil",
   "gap": "Sovg‘alarni top, archani beza",
   "belgi": "🎄",
-  "kalit": "archa qor sovga"
+  "kalit": "archa qor sovga samira"
  },
  {
   "id": "bilim-jangi",
-  "nom": "Samira Bilim jangi",
+  "nom": "Bilim jangi",
   "gap": "Ikki o‘quvchi bellashadi: kim tez va to‘g‘ri topadi?",
   "belgi": "⚡",
-  "kalit": "matematika hisob ingliz rus arab olimpiada test"
+  "kalit": "matematika hisob ingliz rus arab olimpiada test samira"
  },
  {
   "id": "samira-labirinti",
-  "nom": "Samira labirinti",
+  "nom": "Labirint",
   "gap": "To‘g‘ri javobli yo‘lni tanla, bosqichdan bosqichga o‘t",
   "belgi": "🧭",
-  "kalit": "matematika hisob ingliz rus arab labirint"
+  "kalit": "matematika hisob ingliz rus arab labirinti samira"
  },
  {
   "id": "bilimdon-samira",
-  "nom": "Bilimdon Samira",
+  "nom": "Bilimdon",
   "gap": "Misol yech, yulduz yig‘, raketada uch",
   "belgi": "🚀",
-  "kalit": "matematika hisob robot raqam"
+  "kalit": "matematika hisob robot raqam samira"
  },
  {
   "id": "olimpiada-labirinti",
-  "nom": "Samira Olimpiada",
+  "nom": "Olimpiada",
   "gap": "Qiyinroq savollar, medal va kubok",
   "belgi": "🏆",
-  "kalit": "matematika ingliz labirint"
+  "kalit": "matematika ingliz labirinti samira"
  },
  {
   "id": "samira-quest",
-  "nom": "Samira Quest",
+  "nom": "Quest",
   "gap": "Mushuk bilan sarguzasht: sakra va o‘rgan",
   "belgi": "🐱",
-  "kalit": "ingliz rus arab matematika harf"
+  "kalit": "ingliz rus arab matematika harf samira"
  }
 ]
