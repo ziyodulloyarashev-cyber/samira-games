@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Darslik labirinti</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="fasl.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="umumiy.css">
+<style>
+/* Katak daftar varag‘i */
+body{background-color:#fdfcf6;background-image:linear-gradient(#cfe0f5 1px,transparent 1px),linear-gradient(90deg,#cfe0f5 1px,transparent 1px);background-size:24px 24px}
+#menu{grid-template-columns:minmax(0,360px) minmax(0,560px)}
+#menu .rasm svg{width:100%;height:auto;max-height:70vh}
+#bos{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+#bos button{text-align:center;padding:8px 4px;font-size:30px;line-height:1}
+#bos small{font-size:14px;margin-top:4px}
+#bos button:disabled{background:#eef0f7;color:#5d6484;box-shadow:none;cursor:default}
+#xarita{min-height:100%;display:flex;flex-direction:column}
+.ust-q{display:flex;align-items:center;gap:6px 16px;padding:6px 14px;background:#fff;min-height:60px}
+.ust-q button{text-decoration:underline;text-underline-offset:4px}
+.ust-q h2{flex:1;font-size:clamp(20px,3vw,28px);font-weight:800}
+#tor{display:grid;grid-template-columns:repeat(var(--k),minmax(0,1fr));width:min(1000px,100% - 28px);margin:18px auto 0;background:#fff}
+#tor button{height:var(--b);border:0 solid var(--ink);font-size:24px;font-weight:800;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;line-height:1}
+#tor button{background:var(--yer)}
+#tor .hozir{background:#fff;color:var(--ink)!important;box-shadow:inset 0 0 0 5px var(--y)}
+#tor .hozir svg{width:auto;height:58%}
+#tor .hozir span{font-size:17px}
+#tor .bos svg{width:auto;height:56%}#tor .bos span{font-size:17px}
+#tor em{position:absolute;top:3px;left:0;right:0;font-style:normal;font-size:13px;font-weight:700;line-height:1}
+#tor .yopiq span,#tor .yopiq svg{opacity:.62}
+#tor i{display:flex;gap:1px;margin-top:4px}#tor i svg{width:15px}
+#tor :focus-visible{outline-offset:-8px}
+#chiq{width:min(1000px,100% - 28px);margin:0 auto;display:flex;justify-content:flex-end}
+#chiq b{background:var(--hot);color:#fff;padding:6px 18px 8px;border-radius:0 0 14px 14px;font-size:19px}
+#xarita.tik #chiq{justify-content:flex-start}
+#manba{width:min(1000px,100% - 28px);margin:18px auto 24px;font-size:16px;line-height:1.4;background:#fff;padding:10px 14px;border-radius:14px}
+#manba a{color:#a3142f}
+#game{height:100dvh;overflow:auto}
+.tn{display:inline-flex;align-items:center;gap:4px;font-weight:800;font-size:20px}.tn svg{width:28px}
+.kiyb{margin-top:16px;width:100%;background:var(--hot);color:#fff;border-radius:18px;font-size:20px;font-weight:700;min-height:54px;display:flex;align-items:center;justify-content:center;gap:12px}
+/* Do‘kon */
+#dokon{min-height:100%}.dk{display:grid;grid-template-columns:minmax(0,300px) minmax(0,680px);gap:24px;justify-content:center;padding:18px 14px 30px;align-items:start}
+#oyna{position:sticky;top:14px;background:#fff;border:6px solid var(--ink);border-radius:28px;padding:14px}#oyna svg{width:100%;height:auto;max-height:60vh}
+#dmsg{min-height:28px;font-size:20px;font-weight:700}
+#rast{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
+#rast button{background:#fff;border-radius:20px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;line-height:1.1;box-shadow:0 5px 0 #1b235040}#rast button>svg{width:72px}
+#rast .kiy{background:#ffe88a}#rast small{display:flex;align-items:center;gap:4px;font-size:17px;font-weight:700}#rast small svg{width:22px}
+/* Effektlar */
+.zar{position:fixed;width:11px;height:11px;border-radius:3px;z-index:20;pointer-events:none}
+.uch{position:fixed;z-index:21;pointer-events:none;font-size:30px;font-weight:800;color:#fff;-webkit-text-stroke:6px var(--ink);paint-order:stroke fill;white-space:nowrap}
+.oq{position:fixed;left:0;top:0;width:48px;z-index:20;pointer-events:none}
+.tebr{animation:tebr 1.1s ease-in-out infinite alternate;transform-origin:50px 60px}@keyframes tebr{from{transform:translateY(5px) scale(1.05,.95)}to{transform:translateY(-6px) scale(.97,1.04)}}
+.max{transition:transform .7s linear}.mil{animation:mil .25s linear infinite alternate}@keyframes mil{to{opacity:.35}}
+.dun{display:flex;align-items:center;gap:14px;text-align:left;margin:-18px -22px 12px;padding:10px 22px;border-radius:28px 28px 0 0}.dun svg{width:76px}.dun small{display:block;font-size:16px;font-weight:700}.dun b{font-size:21px;line-height:1.15;display:block}
+.yig{display:flex;align-items:center;justify-content:center;gap:6px;font-size:20px}.yig svg{width:28px}
+/* Boss */
+#jang{flex:1;display:flex;flex-direction:column;align-items:center;padding:20px 12px 14px;gap:10px}
+.maydon{display:flex;justify-content:space-between;align-items:flex-end;width:min(620px,100%);flex:1 0 auto}
+.qah svg{width:clamp(84px,13vh,130px)}.bosb{text-align:center}.bs svg{width:clamp(120px,21vh,210px);margin:auto;overflow:visible}.bs{animation:tebr 1s ease-in-out infinite alternate}
+.yiq{animation:none;transition:transform .8s,opacity .8s;transform:rotate(100deg) scale(.3);opacity:0}
+.jonb{width:clamp(130px,36vw,240px);height:20px;border:4px solid var(--ink);border-radius:12px;background:#fff;overflow:hidden;margin-bottom:6px}.jonb i{display:block;height:100%;width:100%;background:var(--hot);transition:width .3s}
+.sav{background:#fff;border-radius:26px;padding:16px 20px;width:min(620px,100%);text-align:center}
+#yur{font-size:22px;font-weight:800;display:flex;gap:14px;align-items:center}#yur span{display:flex;align-items:center;gap:3px}#yur svg{width:27px}
+#may{flex:1;min-height:0;display:grid;place-items:center;padding:26px 10px 10px;touch-action:none}
+#may>svg{width:100%;height:100%;min-height:0}
+.rob{transition:transform .1s linear}
+/* Dars va savol oynasi */
+#end{overscroll-behavior:contain}
+#end>div{width:min(620px,100%);padding:18px 22px;margin:auto}
+#end h2{font-size:clamp(23px,4.4vw,32px)}
+.joy{font-size:16px!important;margin:4px 0 12px!important}
+.dars{text-align:left;font-size:20px;line-height:1.4!important}
+.mis{background:#fff3b8;border-radius:16px;padding:10px 16px;font-size:21px;line-height:1.5!important;overflow-wrap:anywhere}
+.sq{font-size:clamp(20px,3.6vw,26px);font-weight:700;line-height:1.4!important;margin:4px 0 12px!important}
+.var{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.var button{background:#e6eafb;border-radius:18px;padding:10px 8px;min-height:62px;font-size:clamp(19px,3.4vw,24px);font-weight:700;line-height:1.25;overflow-wrap:anywhere}
+.var.uz{grid-template-columns:1fr}
+.var button.t{background:#1d7a45;color:#fff}.var button.x{background:var(--hot);color:#fff}
+.var button:disabled{cursor:default}.var button.o{opacity:.55}
+.izoh{margin-top:12px;font-size:19px}
+.izoh p{margin:0 0 12px!important}
+.shak{display:flex;justify-content:center;margin:0 0 12px;font-size:22px}
+.shak svg,.sq svg{width:min(var(--w,220px),100%);height:auto;stroke:var(--ink);fill:none;overflow:visible}
+.b{fill:#cfe6ff}.shak .n,.sq .n{fill:var(--hot)}.q{stroke:var(--hot);fill:none;stroke-width:5}
+.shak text,.sq text,#end svg text{fill:var(--ink);stroke:none;text-anchor:middle;font:700 17px "Baloo 2","Trebuchet MS",sans-serif}
+.shak text.m,.shak text.k,.sq text.k{font-size:14px}
+.shak .sm,.sq .sm{width:min(130px,60%)}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.12;margin:0 .12em;font-size:.86em}
+.fr i{font-style:normal;padding:0 .22em}.fr i+i{border-top:2px solid currentColor}
+.nb{white-space:nowrap}
+.kat{display:inline-block;width:1.5em;height:1.4em;border:3px dashed var(--ink);border-radius:8px;vertical-align:middle;margin:0 .3em}
+.ter{overflow-wrap:anywhere;font-size:30px;line-height:1.3;letter-spacing:2px;text-align:center}
+.qator{display:block}
+.ikki{display:flex;gap:18px;justify-content:center;align-items:center;flex-wrap:wrap}
+.lik .ter{font-size:19px;letter-spacing:0}.lik{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.lik>span{background:#fff;border:3px solid var(--ink);border-radius:50%;padding:12px 10px;line-height:1}
+.ust{margin:8px auto 0;border-collapse:collapse;font-size:28px;font-variant-numeric:tabular-nums;text-align:right;line-height:1.15}
+.ust td{padding:0 8px}.ust tr:last-child td{border-bottom:3px solid var(--ink)}
+.il{border-top:2px solid currentColor;padding:0 .15em}
+.jad{border-collapse:collapse;font-size:18px}.jad td,.jad th{border:2px solid var(--ink);padding:4px 10px}
+@media(max-width:700px){#menu{grid-template-columns:minmax(0,1fr)}#menu .rasm{width:min(230px,64vw);margin:auto}#bos{gap:8px}#bos button{padding:8px 0;font-size:26px}#bos small{font-size:13px}#end{padding:8px}#end>div{padding:14px;border-radius:22px}#tor button{font-size:21px}.ust-q,#top{padding:4px 10px;gap:4px 10px}#yur{font-size:20px;margin-left:auto;gap:12px}#yur svg{width:24px}#top{flex-wrap:wrap}#msg{order:3;flex:0 0 100%;font-size:17px;min-height:20px}#may{padding:20px 6px 6px}.dk{grid-template-columns:1fr;gap:10px}#oyna{position:static;padding:4px}#oyna svg{height:150px}#rast{grid-template-columns:repeat(3,1fr);gap:8px}#rast b{font-size:16px}.dun{margin:-14px -14px 10px;border-radius:20px 20px 0 0}.ust-q h2{font-size:18px}.ust-q,.tn{font-size:17px}#tor em{font-size:11px}.sav{padding:12px}#jang{padding-top:16px}}
+</style>
+</head>
+<body>
+<main id="menu">
+ <div class="rasm" id="rasm"></div>
+ <div>
+  <h1>Darslik labirinti</h1>
+  <p>Maxluqlardan qoch, kalitlarni yig‘, bosslarni yeng! Savollar maktab matematika darsligi tartibida, 50 ta bosqich.</p>
+  <input id="ism" maxlength="16" placeholder="Isming nima?" aria-label="Isming" autocomplete="off">
+  <div id="bos"></div>
+  <button id="kiy1" class="kiyb">Qahramon kiyimlari <span id="tan1" class="tn"></span></button>
+ </div>
+</main>
+<main id="xarita" hidden>
+ <div class="ust-q"><button id="ort">Sinflar</button><h2 id="xnom"></h2><span id="xson"></span><button id="kiy2">Kiyimlar</button><span id="tan2" class="tn"></span></div>
+ <div id="tor"></div>
+ <div id="chiq"><b>Chiqish</b></div>
+ <p id="manba"></p>
+</main>
+<main id="dokon" hidden>
+ <div class="ust-q"><button id="dort">Orqaga</button><h2>Qahramon kiyimlari</h2><span id="tan3" class="tn"></span></div>
+ <div class="dk"><div id="oyna"></div><div><p id="dmsg" role="status"></p><div id="rast"></div></div></div>
+</main>
+<main id="game" hidden>
+ <div id="top"><button id="xar">Xarita</button><p id="msg" role="status"></p><span id="yur"></span></div>
+ <div id="may"></div>
+ <div id="jang" hidden></div>
+</main>
+<div id="end" hidden></div>
+<script src="umumiy.js"></script>
+<script src="savol.js"></script>
+<script src="sinf1.js"></script>
+<script src="sinf2.js"></script>
+<script src="sinf3.js"></script>
+<script src="sinf4.js"></script>
+<script src="sinf5.js"></script>
+<script src="dunyo.js"></script>
+<script src="labirint.js"></script>
+</body>
+</html>

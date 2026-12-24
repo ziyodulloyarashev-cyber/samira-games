@@ -63,6 +63,13 @@
   "kalit": "archa qor sovga samira"
  },
  {
+  "id": "darslik-labirinti",
+  "nom": "Darslik labirinti",
+  "gap": "Maxluqdan qoch, bossni yeng! 1-sinfdan boshlab darslik bo‘yicha",
+  "belgi": "👾",
+  "kalit": "matematika hisob sinf maktab kitob maxluq boss algebra geometriya samira"
+ },
+ {
   "id": "bilim-jangi",
   "nom": "Bilim jangi",
   "gap": "Ikki o‘quvchi bellashadi: kim tez va to‘g‘ri topadi?",
