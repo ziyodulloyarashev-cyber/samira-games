@@ -1,5 +1,12 @@
 [
  {
+  "id": "koprik",
+  "nom": "Ko‘prik qurish",
+  "gap": "Daryoni o‘lcha, taxtalarni ulab ko‘prik qur!",
+  "belgi": "🌉",
+  "kalit": "kopri daryo taxta uzunlik olchash qoshish matematika quruvchi samira"
+ },
+ {
   "id": "sayohat",
   "nom": "O‘zbekiston bo‘ylab sayohat",
   "gap": "Shaharni xaritadan, mashhur joyni rasmdan top!",

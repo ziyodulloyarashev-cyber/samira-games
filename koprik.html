@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ko‘prik qurish</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="umumiy.css">
+<style>
+body{background:#8fdcf5}
+#menu{position:relative;isolation:isolate;overflow:hidden;padding-top:60px;padding-bottom:80px}
+#vit{position:absolute;inset:0;z-index:-1;pointer-events:none}#vit svg{width:100%;height:100%}
+#s svg{width:100%;height:auto}
+#bos{grid-template-columns:minmax(0,1fr)}
+#bos button{display:grid;grid-template-columns:96px minmax(0,1fr) auto;column-gap:14px;align-items:center;padding:9px 16px}
+#bos svg{width:96px;grid-row:1/3}#bos b{font-weight:800;align-self:end}#bos small{grid-column:2;align-self:start}
+#bos em{font-style:normal;grid-row:1/3;grid-column:3;display:flex;align-items:center;gap:5px}#bos em svg{width:26px}
+#menu #jam{font-weight:700;font-size:17px;background:#fff;border-radius:14px;padding:7px 14px;margin:14px 0 0;width:fit-content}#jam:empty{display:none}
+#top{flex-wrap:nowrap}
+#dar{display:grid;grid-template-columns:repeat(8,minmax(0,44px));gap:4px}
+#dar button{text-decoration:none;border-radius:12px;background:#e6eafb;font-weight:800;height:44px}
+#dar .bor{background:#ffd21f}#dar .shu{background:var(--ink);color:#fff}#dar :disabled{opacity:.4;cursor:default}
+#dala{flex:1 1 0;min-height:0;position:relative;overflow:hidden}
+#dala svg{position:absolute;inset:0;width:100%;height:100%}
+#dala *{transform-box:view-box}
+#dala [data-p]{cursor:pointer}
+#pul{background:#ffe2ad;border-top:5px solid var(--ink);padding:12px 16px 14px;display:flex;flex-direction:column;gap:10px}
+#tax{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;align-items:center;min-height:46px}
+#tax button{min-width:44px;height:46px;padding:0 5px;display:grid;place-items:center;border-radius:12px;transition:transform .12s}
+#tax button svg{filter:drop-shadow(0 4px 0 #1b235030)}
+@media(hover:hover){#tax button:not(:disabled):hover{transform:translateY(-4px)}}
+#tax button:disabled{opacity:.16;cursor:default}
+#ish{display:flex;gap:10px;align-items:center;justify-content:center}
+#teng{flex:1;display:flex;flex-wrap:wrap;gap:4px 7px;align-items:center;font-size:26px;font-weight:800;line-height:1}
+#teng i{font-style:normal;background:#fff;border:3px solid var(--ink);border-radius:11px;min-width:42px;padding:6px 6px 4px;text-align:center}
+#teng .bosh{border-style:dashed;color:#6b7299}
+#str{display:grid;grid-template-columns:repeat(4,86px);gap:8px}
+#str button{background:var(--ink);color:#fff;border-radius:16px;height:62px;display:grid;place-content:center;justify-items:center;font-size:15px;line-height:1}#str svg{width:28px;fill:#fff}
+#str button:active{transform:translateY(3px)}#str .pls{background:#e5264b;outline-color:#ffb000}
+#tax .tan{background:#fff;box-shadow:0 0 0 5px #e5264b;transform:translateY(-3px)}
+.pls{outline:6px solid #e5264b;outline-offset:2px;animation:pls .7s ease-in-out infinite alternate}@keyframes pls{to{transform:scale(1.05)}}
+#end .kim{width:170px;height:120px;margin:0 auto 4px}
+.konf{position:absolute;top:-20px;width:12px;height:18px;border-radius:3px;animation:konf 2.2s ease-in forwards}@keyframes konf{to{transform:translateY(105vh) rotate(700deg)}}
+@media(max-width:700px){#top{flex-wrap:wrap;padding:4px 12px 6px;gap:2px 10px}#msg{order:3;flex-basis:100%;min-height:2.2em;font-size:17px}#dar{flex:1;gap:3px}#top>button{font-size:16px}
+#pul{padding:10px 10px 12px}#tax{gap:4px 8px}#ish{gap:7px;flex-wrap:wrap}#teng{font-size:21px}#teng:empty{display:none}#teng{flex-basis:100%;justify-content:center}#teng i{min-width:36px;padding:4px 4px 2px}#str{flex:1 1 100%;max-width:460px;grid-template-columns:repeat(4,minmax(0,1fr))}
+#menu{padding-top:66px}#s svg{width:140px;margin:auto}#bos button{grid-template-columns:70px minmax(0,1fr) auto;column-gap:10px;padding:8px 12px;font-size:19px}#bos svg{width:70px}}
+@media(orientation:landscape) and (max-height:540px){#top{min-height:46px;padding:2px 12px;flex-wrap:nowrap}#msg{order:0;flex-basis:0;min-height:0;font-size:16px}#dar{flex:0 1 300px}#pul{padding:5px 10px 7px;gap:3px}#tax{gap:0 10px}#str{flex:none;grid-template-columns:repeat(4,70px)}#str button{height:44px;font-size:13px}#str svg{width:20px}#ish{flex-wrap:nowrap}#teng:not(:empty){flex:1;justify-content:flex-start}#teng{font-size:20px}
+#menu{padding:44px 4vw 30px}#menu h1{font-size:32px}#menu p{margin:2px 0 8px;font-size:16px}#ism{height:46px}#bos{margin-top:8px;gap:8px}#bos button{padding:3px 12px;font-size:17px}#bos small{font-size:14px}#s svg{max-height:74vh;width:100%}}
+</style>
+<script src="fasl.js"></script>
+</head>
+<body>
+<div id="menu"><div id="vit" aria-hidden="true"></div><div id="s"></div><div><h1>Ko‘prik qurish</h1><p>Strelkalar bilan o‘yna: chap va o‘ng taxtani tanlaydi, tepa uni ko‘prikka qo‘yadi.</p>
+<input id="ism" maxlength="16" placeholder="Ismingni yoz" aria-label="Ismingni yoz" autocomplete="off"><div id="bos"></div><p id="jam"></p></div></div>
+<div id="game" hidden><div id="top"><button id="chiq">Bosh oyna</button><p id="msg" aria-live="polite"></p><div id="dar"></div></div>
+<div id="dala"></div><div id="pul"><div id="tax" role="group" aria-label="Taxtalar"></div>
+<div id="ish"><div id="teng" aria-live="polite"></div><div id="str"><button data-s="l"><svg viewBox="0 0 100 100" aria-hidden="true"><path transform="rotate(270 50 50)" d="M50 10 88 52H65v36H35V52H12z"/></svg><span>Chapga</span></button><button data-s="u"><svg viewBox="0 0 100 100" aria-hidden="true"><path transform="rotate(0 50 50)" d="M50 10 88 52H65v36H35V52H12z"/></svg><span>Qo‘y</span></button><button data-s="d"><svg viewBox="0 0 100 100" aria-hidden="true"><path transform="rotate(180 50 50)" d="M50 10 88 52H65v36H35V52H12z"/></svg><span>Qaytar</span></button><button data-s="r"><svg viewBox="0 0 100 100" aria-hidden="true"><path transform="rotate(90 50 50)" d="M50 10 88 52H65v36H35V52H12z"/></svg><span>O‘ngga</span></button></div></div></div></div>
+<div id="end" hidden></div>
+<script src="umumiy.js"></script>
+<script>
+{
+/* ---------- Darajalar. g = daryo kengligi (metr), t = taxtalar, u = ustunlar turgan metrlar, b = tayyor qo‘yilgan taxta ----------
+   1-bosqichda ustun yo‘q: bitta taxta yetishi kerak. 2-bosqichda temir ravoq bor: taxta istalgan metrda ulanadi.
+   3-bosqichda taxtalar faqat ustun ustida ulanadi. */
+const X=[
+ [{g:4,t:[2,4]},{g:3,t:[5,3,1]},{g:6,t:[4,6,8]},{g:5,t:[6,4,5]},{g:7,t:[6,7,9]},{g:8,t:[9,7,8,6]},{g:9,t:[8,10,7,9]},{g:10,t:[11,9,10,8]}],
+ [{g:5,t:[4,2,3]},{g:7,t:[5,3,2]},{g:8,t:[4,3,6,5]},{g:10,t:[4,7,5,6]},{g:9,b:3,t:[5,7,6]},{g:12,b:4,t:[6,3,5]},{g:14,t:[5,6,8,4,3]},{g:18,t:[7,5,9,6,4]}],
+ [{g:8,u:[3],t:[4,3,5]},{g:9,u:[5],t:[4,3,6,5]},{g:10,u:[4,7],t:[5,3,4,3]},{g:12,u:[5,9],t:[4,6,5,3]},{g:12,u:[3,6,8],t:[5,4,2,6]},{g:14,u:[4,6,11],t:[5,6,7,3]},{g:15,u:[3,7,9,12],t:[7,3,5,6]},{g:18,u:[4,7,10,13],t:[9,6,5,8,3,4]}]
+];
+const J=[{nom:'Mos taxta',izoh:'Daryoni o‘lcha, bitta taxta tanla'},{nom:'Taxtalarni ula',izoh:'Uzunliklarni qo‘shib, ko‘prik qur'},{nom:'Ustunlar',izoh:'Taxta uchi ustun ustiga tushsin'}];
+const KEY='koprik-v1';let V=load(KEY,null);if(!Array.isArray(V?.y)||V.y.length!=3)V={y:[[],[],[]]};
+const SEKIN=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* ---------- Yo‘lovchilar: (0,0) = yer, o‘ngga qaraydi, eni taxminan 110 ---------- */
+const gil=(x,r=12)=>`<circle cx="${x}" cy="${-r}" r="${r}" fill="#2b3052"/><circle cx="${x}" cy="${-r}" r="${r*.42}" fill="#dfe5f7" stroke="none"/>`;
+const oy='#bff1ff',koz=(x,y,r=3.6)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#1b2350" stroke="none"/><circle cx="${x+1}" cy="${y-1.300}" r="1.200" fill="#fff" stroke="none"/>`;
+const KIM={
+ mushuk:['Mushuk','Mushukka',`<path d="M-34-30q-24-4-18-34" fill="none" stroke-width="13"/><path d="M-34-30q-24-4-18-34" fill="none" stroke="#ff9d3b" stroke-width="7"/><path fill="#e07f1d" d="M-24-20h10V0h-10zM14-20h10V0H14z"/><path fill="#ff9d3b" d="M-34-20h10V0h-10zM4-20h10V0H4z"/><rect x="-38" y="-46" width="66" height="32" rx="16" fill="#ff9d3b"/><path d="M-18-45v10M-6-46v10M6-45v9" stroke="#c96a10" stroke-width="5"/><path fill="#ff9d3b" d="M10-74l3-18 13 9h10l13-9 3 18q4 28-21 28T10-74z"/>${koz(24,-68)}${koz(41,-68)}<path fill="#ff86bd" d="M29-61h7l-3.500 4z" stroke-width="1.500"/><path d="M14-60 2-62M14-56 3-54M50-60l11-2M50-56l10 2" stroke-width="1.800"/>`],
+ qoy:['Qo‘y','Qo‘yga',`<g fill="#3b3550"><path d="M-30-22h9V0h-9zM-14-22h9V0h-9zM6-22h9V0H6zM20-22h9V0h-9z"/></g><path fill="#fff" d="M-40-24q-14-8-6-20-4-16 12-18 8-13 22-6 12-9 23 1 16-2 17 13 12 10 2 22-2 14-18 12-10 8-20 1-11 7-19-1-10 2-13-4z"/><path d="M-24-44q5-6 10 0M-2-52q5-6 10 0M-8-32q5-6 10 0" fill="none" stroke="#b9c0dc"/><path fill="#3b3550" d="M26-66q8-10 22-4 12 8 10 24-4 12-14 10-20-6-18-30z"/><path fill="#3b3550" d="M28-62q-14 0-16 10 12 4 18-4z"/><path fill="#fff" d="M24-66q0-14 14-12 12-2 13 8-14-2-27 4z"/><circle cx="45" cy="-56" r="4.500" fill="#fff" stroke="none"/>${koz(46,-56,2.800)}`],
+ eshak:['Eshak','Eshakka',`<path d="M-40-48q-12 8-8 26" fill="none" stroke-width="5"/><g fill="#7f86a3"><path d="M-36-34h11V0h-11zM-20-34h11V0h-11zM8-34h11V0H8zM22-34h11V0H22z"/></g><rect x="-42" y="-60" width="78" height="36" rx="17" fill="#a4abc6"/><path fill="#a4abc6" d="M18-50 28-88h18l14 22q4 10-6 12l-14-2-4 18z"/><path fill="#fff" d="M50-70l10 6q3 8-6 9l-8-3z"/><path fill="#a4abc6" d="M28-86q-12-14-6-30 12 8 13 29zM38-88q-4-16 6-28 8 12 2 30z"/><path d="M26-86 14-52" stroke-width="7"/><path fill="#e5264b" d="M-26-62h36v18q-18 8-36 0z"/><path d="M-26-54h36" stroke="#ffd21f" stroke-width="5"/>${koz(42,-76)}`],
+ tovuq:['Tovuq','Tovuqqa',`<path d="M4-14V-2h8M14-14V-2h8" fill="none" stroke="#ff8412" stroke-width="5"/><path fill="#fff" d="M-26-66q4 18 20 16 14-8 14-26 6-14 20-8 10 8 6 26 2 42-26 46-34 0-34-54z"/><path fill="#dfe5f7" d="M-14-38q10-8 24 0-6 16-24 0z"/><path fill="#e5264b" d="M8-82q-2-14 7-10 3-10 10-2 9-4 7 10-12-4-24 2z"/><path fill="#ffb000" d="M35-72l14 6-13 5z"/><path fill="#e5264b" d="M35-60q8 8 1 12-6-4-1-12z"/>${koz(25,-72)}${[-44,-64].map(x=>`<g transform="translate(${x} 0)"><path d="M0-7V0h5" fill="none" stroke="#ff8412"/><path fill="#ffd21f" d="M-11-15q2 8 11 8 10-2 9-13 3-10-6-11-9 1-6 11-6 3-8 5z"/><path fill="#ff8412" d="M9-25l7 3-7 2z" stroke-width="2"/><circle cx="4" cy="-25" r="1.800" fill="#1b2350" stroke="none"/></g>`).join('')}`],
+ mashina:['Mashina','Mashinaga',`<path fill="#e5264b" d="M-54-12v-20q2-10 14-12l12-18q4-6 12-6h22q8 0 13 6l13 18q22 2 24 14v18z"/><path fill="${oy}" d="M-28-44l9-14h16v14zM4-44v-14h11l11 14z"/><path fill="#b8153a" stroke="none" d="M-52-22H54v8.500H-52z"/><path d="M0-42v26M6-34h8"/><circle cx="52" cy="-30" r="5" fill="#ffd21f"/>${gil(-30)}${gil(30)}`],
+ avtobus:['Avtobus','Avtobusga',`<rect x="-62" y="-80" width="124" height="70" rx="13" fill="#ffc22e"/><path fill="#e59a0c" stroke="none" d="M-60-28H60v13H-60z"/>${[-54,-28,-2].map(x=>`<rect x="${x}" y="-70" width="21" height="22" rx="5" fill="${oy}"/>`).join('')}<rect x="26" y="-70" width="16" height="52" rx="4" fill="${oy}"/><path fill="${oy}" d="M48-70h9q5 2 5 8v16H48z"/><circle cx="-43" cy="-54" r="6" fill="#f7c9a4"/><circle cx="-18" cy="-54" r="6" fill="#c98a5e"/><circle cx="57" cy="-28" r="4" fill="#fff"/>${gil(-34,13)}${gil(38,13)}`],
+ yuk:['Yuk mashinasi','Yuk mashinasiga',`<g fill="#e5264b">${[[-50,-54],[-34,-58],[-18,-54],[-2,-57],[-42,-64],[-26,-67],[-10,-65]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="9"/>`).join('')}</g><path fill="#c98a4a" d="M-62-50H10v32h-72z"/><path d="M-62-34H10" stroke="#8a5a2a"/><path fill="#1f7ae0" d="M14-70h22q8 0 11 8l7 18q8 2 8 10v18H14z"/><path fill="${oy}" d="M22-62h13l8 20H22z"/><path fill="#39406b" d="M-60-18H62v8H-60z"/><circle cx="59" cy="-28" r="4" fill="#ffd21f"/>${gil(-42,13)}${gil(-12,13)}${gil(38,13)}`],
+ traktor:['Traktor','Traktorga',`<path d="M34-52v-26" stroke-width="7"/><path fill="#1f9d57" d="M4-52h48q6 0 6 8v24H4z"/><path d="M30-42h20M30-34h20" stroke="#0f6b38"/><path fill="${oy}" d="M-34-82h38v44h-38z"/><path fill="#1f9d57" d="M-40-90h50v10h-50zM-44-40H8v20h-52z"/><circle cx="-14" cy="-58" r="8" fill="#f7c9a4"/><path fill="#e5264b" d="M-23-61q9-14 18 0z"/><circle cx="-26" cy="-25" r="25" fill="#2b3052"/><circle cx="-26" cy="-25" r="12" fill="#ffd21f"/>${gil(40,14)}`]};
+const NAV=[['mushuk','qoy','tovuq','eshak','mashina','avtobus','yuk','traktor'],['qoy','mashina','tovuq','traktor','eshak','avtobus','mushuk','yuk'],['tovuq','eshak','mashina','mushuk','yuk','traktor','qoy','avtobus']];
+/* ---------- Manzaralar: osmon, uzoq tog‘, yaqin tepa, maysa, qoya, qoya soyasi, suv ---------- */
+const RANG=[['#8fdcf5','#e9f9e6','#a9d9c9','#7cc98a','#5fbf4a','#b9814a','#96612f','#2aa7dd'],['#7cc4ef','#fdf1d8','#a5b4dc','#8aa7a8','#8dbb52','#a9a3a8','#7f7a86','#1d8fb8'],['#ffb27a','#ffe6b0','#d98aa0','#b56b86','#d99a45','#a8604f','#7f4238','#3b7fb5']];
+/* Taxta: L metr, uzunligi px, h qalinligi; yoz=1 bo‘lsa soni ko‘rinadi */
+const taxta=(L,U,yoz,tosh)=>{const w=L*U,a=tosh?['#c3c9da','#98a0ba']:['#e8a653','#c47f33'];
+ return`<rect width="${w}" height="24" rx="5" fill="${a[0]}"/><path d="M2 18H${w-2}v1q0 4-4 4H6q-4 0-4-4z" fill="${a[1]}" stroke="none"/>${Array.from({length:L-1},(_,i)=>`<path d="M${(i+1)*U} 1.500v21" stroke-width="2"/>`).join('')}${yoz?`<rect x="${w/2-14}" y="-1" width="28" height="26" rx="9" fill="#fff"/><text x="${w/2}" y="19" text-anchor="middle" stroke="none" fill="#1b2350" font-size="20" font-weight="800">${L}</text>`:''}`};
+const daraxt=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})"><path fill="#8a4c22" d="M-6 0v-34H6V0z"/><path fill="#2f9a4a" d="M-34-36q-14-26 10-36 2-28 27-26 24 0 24 24 24 6 10 34-12 16-34 8-26 10-37-4z"/><path fill="#6cc95d" stroke="none" d="M-28-46q-8-17 9-23 4-24 24-23-13 8-13 23-15 5-20 23z"/></g>`;
+const uy=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})"><path fill="#fff" d="M-34 0v-46h68V0z"/><path fill="#dfe5f7" stroke="none" d="M16-44h16.500V-1.500H16z"/><path fill="#e5264b" d="M-44-42 0-78l44 36z"/><path fill="#7a3d1c" d="M-9 0v-26H9V0z"/><rect x="-28" y="-34" width="14" height="14" rx="3" fill="${oy}"/><rect x="14" y="-34" width="14" height="14" rx="3" fill="${oy}"/></g>`;
+const bulut=(x,y,k)=>`<path transform="translate(${x} ${y}) scale(${k})" fill="#fff" stroke="none" opacity=".9" d="M-50 0q-18-2-14-18 6-12 20-8 6-24 30-20 14 2 18 14 24-6 30 12 10 18-10 20z"/>`;
+/* ---------- O‘yin ---------- */
+let b=0,n=0,G=X[0][0],P=[],xato=0,band=0,run=0,U=40,W=800,H=400,x0=0,gy=0,wy=0,ks=1,korsat=-1,cur=0;
+const kut=ms=>new Promise(f=>setTimeout(f,ms));
+const xabar=t=>$('msg').textContent=t;
+const jami=()=>(G.b||0)+P.reduce((s,i)=>s+G.t[i],0);
+const tayanch=m=>m==G.g||b==1||(G.u||[]).includes(m);
+const sonli=()=>b>0;// taxtada son yozilganmi (1-bosqichda bo‘laklarini sanaydi)
+function yech(g,p){// hozirgi holatdan yechim bormi: qo‘yiladigan taxtalar raqami
+ const m=(g.b||0)+p.reduce((s,i)=>s+g.t[i],0);if(m==g.g)return[];
+ for(let i=0;i<g.t.length;i++){if(p.includes(i))continue;const e=m+g.t[i];if(e>g.g||!tayanch(e))continue;const r=yech(g,[...p,i]);if(r)return[i,...r]}return null}
+const yulduzi=()=>xato?xato<3?2:1:3;
+const kel=i=>{const k=X[i].findIndex((_,j)=>!V.y[i][j]);return k<0?8:k};
+function olcha(){const d=$('dala');W=d.clientWidth;H=d.clientHeight;
+ ks=Math.max(.58,Math.min(1.25,W/820,H/300));const chet=Math.max(130*ks,W*.13),sum=G.t.reduce((s,x)=>s+x,0),qator=W<700?3:2;
+ U=Math.min((W-2*chet)/G.g,86,(W-40-G.t.length*16)*qator*.8/sum);const eng=Math.max(...G.t);U=Math.min(U,(W-28)/eng);
+ x0=(W-G.g*U)/2;gy=Math.round(H*(H<260?.46:.56));wy=gy+Math.max(46,Math.min(H*.2,96))}
+const ariza=()=>{const[os1,os2,tog,tepa,maysa,qoya,soya,suv]=RANG[b],R=x0+G.g*U;
+ const cl=(a,z,s)=>`<path fill="${qoya}" d="M${a} ${gy+10}H${z}V${H+9}H${a}z"/><path fill="${soya}" stroke="none" d="${s?`M${a+1.500} ${gy+20}h16l-6 40 8 40-10 60V${H}h-8z`:`M${z-1.500} ${gy+20}h-16l6 40-8 40 10 60V${H}h8z`}"/><path d="${[.22,.55,.8].map((k,i)=>`M${a+(z-a)*k} ${gy+46+i*26}h${14+i*6}`).join('')}" stroke="${soya}" stroke-width="5"/><path fill="${maysa}" d="M${a} ${gy}H${z}v14H${a}z"/>`;
+ return`<defs><linearGradient id="os" x2="0" y2="1"><stop stop-color="${os1}"/><stop offset="1" stop-color="${os2}"/></linearGradient><linearGradient id="sv" x2="0" y2="1"><stop stop-color="${suv}"/><stop offset="1" stop-color="#0f5f94"/></linearGradient></defs>
+ <rect width="${W}" height="${H}" fill="url(#os)" stroke="none"/><circle cx="${W*.8}" cy="${H*.17}" r="${26*ks+8}" fill="${b==2?'#fff3c4':'#ffd21f'}" stroke="none"/>${bulut(W*.24,H*.2,.9*ks)}${bulut(W*.6,H*.12,.65*ks)}
+ <path fill="${tog}" stroke="none" d="M0 ${gy}V${gy-H*.2}L${W*.14} ${gy-H*.34} ${W*.27} ${gy-H*.17} ${W*.44} ${gy-H*.4} ${W*.62} ${gy-H*.15} ${W*.76} ${gy-H*.31} ${W} ${gy-H*.12}V${H}H0z"/>${b==1?`<path fill="#fff" stroke="none" d="M${W*.44} ${gy-H*.4}l${W*.05} ${H*.07}-${W*.025} ${H*.02}-${W*.025}-${H*.02}-${W*.03} ${H*.03}-${W*.012}-${H*.04}z"/>`:''}
+ <path fill="${tepa}" stroke="none" d="M0 ${gy-H*.08}Q${W*.25} ${gy-H*.2} ${W*.5} ${gy-H*.05}T${W} ${gy-H*.1}V${H}H0z"/>
+ <path fill="url(#sv)" d="M${x0-6} ${wy}H${R+6}V${H+9}H${x0-6}z"/><g class="tol" stroke="#fff" fill="none" stroke-width="4" opacity=".55">${Array.from({length:Math.max(2,Math.floor(G.g*U/110))},(_,i,m=Math.max(2,Math.floor(G.g*U/110)))=>`<path d="M${x0+G.g*U*(i+.5)/m-20} ${wy+15+i%2*13}q10-8 20 0t20 0"/>`).join('')}</g>
+ ${cl(-9,x0,0)}${cl(R,W+9,1)}${x0>150?daraxt(26,gy+3,ks*.95):''}${uy(W-(x0>190*ks?58*ks:24*ks),gy+3,ks*(x0>190*ks?1:.62))}
+ ${b==1?`<path d="M${x0-2} ${wy-3}Q${W/2} ${gy+20} ${R+2} ${wy-3}" fill="none" stroke="#1b2350" stroke-width="13"/><path d="M${x0-2} ${wy-3}Q${W/2} ${gy+20} ${R+2} ${wy-3}" fill="none" stroke="#e5264b" stroke-width="7"/>${Array.from({length:G.g-1},(_,i)=>{const t=(i+1)/G.g,y=(1-t)**2*(wy-3)+2*t*(1-t)*(gy+20)+t*t*(wy-3);return y>gy+32?`<path d="M${x0+(i+1)*U} ${gy+27}V${y}" stroke-width="5"/>`:''}).join('')}<path d="M${x0} ${gy+27}H${R}" stroke-width="7"/>`:''}
+ ${(G.u||[]).map(m=>{const x=x0+m*U,w=Math.max(18,Math.min(U*.8,34));return`<path fill="#c3c9da" d="M${x-w/2+3} ${gy+36}h${w-6}l3 ${H}h-${w}z"/><rect x="${x-w/2-4}" y="${gy+25}" width="${w+8}" height="14" rx="4" fill="#e6eafb"/><path d="M${x-w/2+3} ${wy}h${w-6}" stroke="#fff" stroke-width="4"/>`}).join('')}
+ <path fill="${soya}" d="M${x0} ${gy+25}h9v12l-9 6zM${R} ${gy+25}h-9v12l9 6z"/>
+ ${lenta()}`};
+function lenta(){// daryo kengligini ko‘rsatuvchi sariq o‘lchov lentasi
+ const y=H-(H<260?29:40),w=G.g*U,raq=b>0||n>3;let s=`<rect x="${x0}" y="${y}" width="${w}" height="28" rx="4" fill="#ffd21f"/>`;
+ for(let i=1;i<G.g;i++)s+=`<path d="M${x0+i*U} ${y}v${raq?9:28}" stroke-width="2"/>`;
+ const yz=(x,t)=>`<text x="${x}" y="${y+25}" text-anchor="middle" stroke="none" fill="#1b2350" font-size="17" font-weight="800">${t}</text>`;
+ if(b==2){for(const m of G.u)s+=yz(x0+m*U,m);s+=yz(x0+w-12,G.g)}else if(raq)s+=yz(x0+w/2,G.g+' metr');return s}
+function sahna(){olcha();const q=NAV[b][n];
+ $('dala').innerHTML=`<svg viewBox="0 0 ${W} ${H}" stroke="#1b2350" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" role="group" aria-label="Daryo, kengligi ${G.g} metr${G.u?`, ustunlar ${G.u.join(', ')}-metrda`:''}">${ariza()}<g id="kop"></g><g id="yolc"><g id="yich">${KIM[q][2]}</g></g><g id="old"></g></svg>`;
+ yolchi(boshX());kopchiz()}
+const boshX=()=>x0-Math.max(66*ks,Math.min(x0*.42,100));
+const yolchi=(x,y=gy,r=0)=>$('yolc').style.transform=`translate(${x}px,${y}px) rotate(${r}deg) scale(${ks})`;
+function kopchiz(){let m=0,s='';const q=(L,i)=>{s+=`<g transform="translate(${x0+m*U} ${gy})" ${i<0?'':`data-p="${i}" aria-label="${G.t[P[i]]} metrli taxtani olib tashlash"`}><rect y="-10" width="${L*U}" height="46" fill="transparent" stroke="none"/>${taxta(L,U,sonli(),i<0)}</g>`;m+=L};
+ if(G.b)q(G.b,-1);P.forEach((p,i)=>q(G.t[p],i));$('kop').innerHTML=s}
+function chiz(){
+ const tola=jami()==G.g;
+ $('tax').innerHTML=G.t.map((L,i)=>`<button data-t="${i}" class="${i==cur&&!tola?'tan':''}" ${P.includes(i)?'disabled':''} aria-label="${L} metrli taxta"><svg width="${L*U+4}" height="28" viewBox="-2 -2 ${L*U+4} 28" stroke="#1b2350" stroke-width="3" stroke-linejoin="round" aria-hidden="true">${taxta(L,U,sonli())}</svg></button>`).join('');
+ $('teng').innerHTML=b?[...(G.b?[G.b]:[]),...P.map(i=>G.t[i])].map(v=>`<i>${v}</i>`).concat(tola?[]:['<i class="bosh">?</i>']).join('+')+`= <i>${G.g}</i>`:'';
+ const y=band?'':tola?'r':korsat<0?'':cur==korsat?'u':'r';
+ for(const e of $('str').children){const k=e.dataset.s;e.classList.toggle('pls',k==y);if(k=='r')e.lastChild.textContent=tola?'Yur!':'O‘ngga'}}
+const bosh=i=>{const N=G.t.length;for(let k=0;k<N;k++){const j=(i+k)%N;if(!P.includes(j))return j}return -1};// i dan boshlab birinchi bo‘sh taxta
+function tanla(d){if(band||jami()==G.g)return;const N=G.t.length;let i=cur;do i=(i+d+N)%N;while(P.includes(i));cur=i;TOV.bos();chiz()}
+function strelka(k){if(band)return;const tola=jami()==G.g;if(k=='r'&&tola)yur();else if(k=='l'||k=='r')tanla(k=='l'?-1:1);else if(k=='u'){if(!tola)qoy(cur)}else ol(P.length-1)}
+function boshla(i,j){run++;band=0;b=i;n=j;G=X[b][n];P=[];xato=0;cur=0;
+ $('menu').hidden=$('end').hidden=true;$('game').hidden=false;document.activeElement?.blur();
+ korsat=n==0&&b==0?yech(G,[])[0]:-1;
+ $('dar').innerHTML=X[b].map((_,k)=>`<button data-n="${k}" class="${k==n?'shu':V.y[b][k]?'bor':''}" ${k>kel(b)&&k!=n?'disabled':''} aria-label="${k+1}-ko‘prik${V.y[b][k]?', qurilgan':''}" ${k==n?'aria-current="true"':''}>${k+1}</button>`).join('');
+ const k=KIM[NAV[b][n]][1]+' ko‘prik kerak.';
+ xabar([[`${k} O‘ng strelka bilan taxtani tanla, tepa strelka bilan qo‘y.`,`${k} Qaysi taxta mos keladi?`,,,`Daryo ${G.g} metr. Taxtaning bo‘laklarini sana.`],[`${k} Ikki taxtani ula, ${G.g} metr bo‘lsin.`,,,,`${G.b} metri tayyor. Yana necha metr kerak?`,`${G.b} metri tayyor. Qolganini o‘zing qur.`],[`Taxtaning uchi ustun ustiga tushishi kerak. Ustun ${G.u?.[0]}-metrda.`,,`Ikkita ustun bor. Taxtalarni ustun ustida ula.`]][b][n]||(b?`${k} Daryo ${G.g} metr.`:`${k} Qaysi taxta mos?`));
+ chiz();sahna();chiz()}
+const harakat=(e,kf,ms,o={})=>e.animate(kf,{duration:SEKIN?1:ms,easing:'ease-in-out',fill:'forwards',...o});
+function sachra(x){TOV.yoq();ton(120,.05,.4,'sine',.2);const g=$('old');g.innerHTML=Array.from({length:9},()=>`<circle cx="${x}" cy="${wy+4}" r="${5+rnd(6)}" fill="#d8f5ff"/>`).join('')+`<ellipse cx="${x}" cy="${wy+5}" rx="30" ry="7" fill="none" stroke="#fff" stroke-width="4"/>`;
+ [...g.children].forEach((c,i)=>{if(i==9)return harakat(c,[{opacity:1},{opacity:0}],700);const a=(i-4)*17,h=50+rnd(45);harakat(c,[{transform:'translate(0,0)'},{transform:`translate(${a}px,${-h}px)`,offset:.45,easing:'ease-in'},{transform:`translate(${a*1.5}px,20px)`,opacity:0}],750,{easing:'ease-out'})})}
+const ifoda=e=>[...(G.b?[G.b]:[]),...P.map(i=>G.t[i])].concat(e).join(' + ');
+async function qoy(i){if(band||P.includes(i)||jami()==G.g)return;const L=G.t[i],m=jami(),e=m+L,t=++run;band=1;korsat=-1;cur=i;
+ const o=document.createElementNS('http://www.w3.org/2000/svg','g'),X0=x0+m*U;o.innerHTML=taxta(L,U,sonli());$('kop').append(o);chiz();$('tax').children[i].disabled=true;
+ const T=(x,y,r=0)=>`translate(${x}px,${y}px) rotate(${r}deg)`;
+ harakat(o,[{transform:T(X0,gy-90),opacity:.3},{transform:T(X0,gy),opacity:1}],280,{easing:'ease-in'});await kut(300);if(t!=run)return;
+ const eq=ifoda(L);
+ if(e>G.g){xato++;TOV.yoq();harakat(o,[{transform:T(X0,gy-26,0)},{transform:T(X0,gy-26,2)},{transform:T(X0,gy-26,-2)},{transform:T(X0,gy-26,0)}],420,{iterations:2});
+  xabar(b?`${eq} = ${e}. Bu ${G.g} dan ko‘p, taxta sig‘madi.`:n>3?`Bu taxta ${L} metr, daryo ${G.g} metr. Uzun keldi!`:'Bu taxta uzun. Kaltarog‘ini top.');await kut(1100);if(t!=run)return;
+  harakat(o,[{transform:T(X0,gy-26),opacity:1},{transform:T(X0,H),opacity:0}],250);await kut(260)}
+ else if(!tayanch(e)){xato++;harakat(o,[{transform:T(X0,gy)},{transform:T(X0,gy,14),offset:.4},{transform:T(X0+6,wy+6,3)}],520,{easing:'ease-in'});await kut(480);if(t!=run)return;sachra(X0+L*U/2);
+  xabar(b?`${e==L?`${L} metrli taxta tushib ketdi.`:`${eq} = ${e}.`} ${e}-metrda ustun yo‘q!`:n>3?`Bu taxta ${L} metr, daryo ${G.g} metr. Kalta keldi!`:'Bu taxta kalta. Uzunrog‘ini top.');harakat(o,[{transform:T(X0+6,wy+6,3)},{transform:T(X0+30,wy+12,-2),opacity:0}],1000,{delay:250});await kut(1300)}
+ else{P.push(i);ton(180,0,.09,'square',.1);ton(660,.08,.12);if(e==G.g)TOV.ha();
+  xabar(e==G.g?(b?`${eq} = ${e}. Ko‘prik tayyor! O‘ng strelkani bos.`:'Aynan mos keldi! O‘ng strelkani bos.'):b==1?`${e} metr bo‘ldi. Daryo ${G.g} metr.`:`Yaxshi, taxta ${e}-metrdagi ustunga tushdi.`);cur=bosh(i)}
+ if(t!=run)return;band=0;const d=$('dala');if(d.clientWidth!=W||d.clientHeight!=H)sahna();else kopchiz();$('old').innerHTML='';if(xato>2&&jami()<G.g)yordam();else chiz()}
+function ol(i){if(band||i<0||i>=P.length)return;cur=P[i];P.length=i;korsat=-1;ton(300,0,.08);kopchiz();if(xato>2)return yordam();chiz();xabar(b?`Daryo ${G.g} metr. Boshqa taxtani tanla.`:'Boshqa taxtani tanla.')}
+// 3 ta xatodan keyin: chiqmaydigan taxtalar qaytariladi, keyingi to‘g‘ri taxta tanlab beriladi
+function yordam(){let r;while(!(r=yech(G,P)))P.pop();kopchiz();korsat=cur=r[0];chiz();$('msg').append(' Mana bu taxtani qo‘yib ko‘r.')}
+async function yur(){const t=++run,S=boshX(),Q=W-boshX()*.9,ms=Math.max(700,Math.min(2600,(Q-S)*3.4));band=1;chiz();
+ const y=$('yolc'),T=(x,yy=gy,r=0)=>`translate(${x}px,${yy}px) rotate(${r}deg) scale(${ks})`;
+ xabar('Yo‘lga chiqdi!');for(let i=0;i<ms/200;i++)ton(i%2?240:200,i*.2,.06,'triangle',.07);
+ const chop=harakat($('yich'),[{transform:'translateY(0)'},{transform:'translateY(-4px)'},{transform:'translateY(0)'}],280,{iterations:Math.ceil(ms/280)});
+ harakat(y,[{transform:T(S)},{transform:T(Q)}],ms,{});await kut(ms);if(t!=run)return;chop.cancel();
+ V.y[b][n]=Math.max(V.y[b][n]||0,yulduzi());store(KEY,V);TOV.yut();const j=T(Q);harakat(y,[{transform:j},{transform:T(Q,gy-26*ks)},{transform:j}],360,{iterations:2});await kut(1000);if(t!=run)return;band=0;
+ const ox=n==7,k=KIM[NAV[b][n]],st=yulduzi();
+ tugat(`<div class="st" role="img" aria-label="${st} yulduz">${[0,1,2].map(i=>yulduz(i<st)).join('')}</div><svg class="kim" viewBox="-75 -108 150 114" stroke="#1b2350" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${k[2]}</svg><h2>${esc(kim('ko‘prik qurdi!','ko‘prik qurding!'))}</h2><p>${k[0]} daryodan o‘tdi. ${b?ifoda([])+' = ':''}${G.g} metr.${ox&&kel(b)>7?` «${J[b].nom}» bosqichi tugadi!`:''}</p><div class="row">${ox?(b<2?`<button class="big" data-b="${b+1}">Keyingi bosqich</button>`:'<button class="big" data-b="m">Bosqichlar</button>'):'<button class="big" data-b="k">Keyingi</button>'}<button class="alt" data-b="q">Qayta o‘yna</button>${ox&&b>1?'':'<button class="alt" data-b="m">Bosqichlar</button>'}</div>`);
+ $('end').insertAdjacentHTML('afterbegin',[...Array(28).keys()].map(i=>`<i class="konf" style="left:${rnd(100)}%;background:${['#e5264b','#ffd21f','#17b3ad','#ff8412','#ff86bd'][i%5]};animation-delay:${-rnd(20)/10}s"></i>`).join(''))}
+/* ---------- Bosh oyna ---------- */
+const kichkina=i=>`<svg viewBox="0 0 96 56" stroke="#1b2350" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path fill="#2aa7dd" d="M14 36h68v18H14z"/>${i==1?'<path d="M16 42Q48 14 80 42" fill="none" stroke="#e5264b" stroke-width="5"/>':i==2?'<path fill="#c3c9da" d="M40 28h12v26H40z"/>':''}<path fill="#b9814a" d="M2 18h16v36H2zM78 18h16v36H78z"/><path fill="#5fbf4a" d="M2 14h16v8H2zM78 14h16v8H78z"/>${i?`<path fill="#e8a653" d="M18 14h${i==1?26:28}v12H18z"/><path fill="#ffc97d" d="M${i==1?44:46} 14h${i==1?34:32}v12H${i==1?44:46}z"/>`:'<path fill="#e8a653" d="M18 14h60v12H18z"/>'}</svg>`;
+function menu(){run++;band=0;$('game').hidden=$('end').hidden=true;$('menu').hidden=false;const k=[0,1,2].findIndex(i=>kel(i)<8);
+ $('bos').innerHTML=J.map((x,i)=>{const s=V.y[i].reduce((q,v)=>q+(v||0),0);return`<button data-x="${i}" ${i==Math.max(k,0)?'data-bir':''}>${kichkina(i)}<b>${x.nom}</b><small>${x.izoh}</small><em aria-label="24 tadan ${s} yulduz">${s}/24 ${yulduz(1)}</em></button>`}).join('');
+ let m=0,c=0;X.forEach((a,i)=>a.forEach((q,j)=>{if(V.y[i][j])m+=q.g,c++}));$('jam').textContent=c?`Shu paytgacha ${c} ta ko‘prik, ${m} metr yo‘l qurildi.`:''}
+$('s').innerHTML=SAM('#ff8412').replace('</svg>','<g stroke="#1b2350" stroke-width="4" stroke-linejoin="round"><path fill="#ffd21f" d="M74 92Q74 18 150 16q76 2 76 76z"/><path fill="#ffe77a" stroke="none" d="M88 84q2-44 40-58-18 24-18 58z"/><path fill="#ffd21f" d="M136 92V22q14-10 28 0v70z"/><rect x="60" y="86" width="180" height="16" rx="8" fill="#ffb000"/></g></svg>');
+$('vit').innerHTML=`<svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" stroke="#1b2350" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><defs><linearGradient id="mo" x2="0" y2="1"><stop stop-color="#8fdcf5"/><stop offset="1" stop-color="#e9f9e6"/></linearGradient></defs><rect width="1200" height="800" fill="url(#mo)" stroke="none"/><g stroke="none"><circle cx="1010" cy="130" r="52" fill="#ffd21f"/><path fill="#a9d9c9" d="M0 520 170 330 330 480 540 290 760 500 930 360 1200 540V800H0z"/><path fill="#7cc98a" d="M0 560q300-120 600-20t600-40v300H0z"/><path fill="#2aa7dd" d="M0 730h1200v70H0z"/></g>${bulut(300,130,1.3)}${bulut(760,90,1)}<path d="M330 760Q600 610 870 760" fill="none" stroke-width="17"/><path d="M330 760Q600 610 870 760" fill="none" stroke="#e5264b" stroke-width="10"/><path fill="#b9814a" d="M-9 690h345v120H-9zM864 690h345v120H864z"/><path fill="#5fbf4a" d="M-9 674h345v22H-9zM864 674h345v22H864z"/><g transform="translate(336 674)">${taxta(5,48,0)}</g><g transform="translate(576 674)">${taxta(6,48,0)}</g><g transform="translate(470 674) scale(.9)">${KIM.qoy[2]}</g><g transform="translate(720 674) scale(.9)">${KIM.mashina[2]}</g>${daraxt(90,678,1.2)}${uy(1090,678,1.2)}</svg>`;
+ismMaydoni();
+/* ---------- Boshqarish ---------- */
+$('bos').onclick=e=>{const q=e.target.closest('button');if(q){const i=+q.dataset.x;boshla(i,kel(i)%8)}};
+$('dar').onclick=e=>{const q=e.target.closest('button');if(q)boshla(b,+q.dataset.n)};
+$('tax').onclick=e=>{const q=e.target.closest('button');if(q)qoy(+q.dataset.t)};
+$('dala').onclick=e=>{const q=e.target.closest('[data-p]');if(q)ol(+q.dataset.p)};
+$('str').onclick=e=>{const q=e.target.closest('button');if(q)strelka(q.dataset.s)};$('chiq').onclick=menu;
+$('end').onclick=e=>{const q=e.target.dataset.b;if(!q)return;if(q=='m')menu();else if(q=='k')boshla(b,n+1);else if(q=='q')boshla(b,n);else boshla(+q,kel(+q)%8)};
+document.addEventListener('keydown',e=>{if($('game').hidden)return;if(e.key=='Escape'){menu();return}if(!$('end').hidden)return;
+ const k={ArrowLeft:'l',ArrowRight:'r',ArrowUp:'u',ArrowDown:'d'}[e.key];if(!k||e.ctrlKey||e.metaKey||e.altKey)return;e.preventDefault();if(!e.repeat)strelka(k)});
+const ro=new ResizeObserver(()=>{if($('game').hidden||!$('dala').clientWidth||$('dala').clientWidth==W&&Math.abs($('dala').clientHeight-H)<2)return;if(!band){sahna();chiz()}});ro.observe($('dala'));
+menu();
+}
+</script>
+</body>
+</html>
