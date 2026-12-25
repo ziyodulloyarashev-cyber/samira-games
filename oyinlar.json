@@ -1,5 +1,68 @@
 [
  {
+  "id": "raqamli",
+  "nom": "Raqamli bo‘yash",
+  "gap": "Raqamga qarab bo‘ya, chiroyli rasm chiqadi",
+  "belgi": "🖌️",
+  "kalit": "boyash rasm rang raqam samira"
+ },
+ {
+  "id": "gavvos",
+  "nom": "G‘avvos",
+  "gap": "Dengizga sho‘ng‘i, inglizcha so‘zlarni top!",
+  "belgi": "🤿",
+  "kalit": "dengiz ingliz tili soz samira"
+ },
+ {
+  "id": "stansiya",
+  "nom": "Kosmik stansiya",
+  "gap": "Stansiyani ta’mirla, to‘qqiz olamga uch!",
+  "belgi": "🛰️",
+  "kalit": "kosmos koinot sayyora raketa fizika astronomiya samira"
+ },
+ {
+  "id": "vaqt",
+  "nom": "Vaqt mashinasi",
+  "gap": "O‘tmishga uch, adashgan buyumlarni top!",
+  "belgi": "⏳",
+  "kalit": "tarix vaqt davr samira"
+ },
+ {
+  "id": "izquvar",
+  "nom": "Izquvar",
+  "gap": "Dalillarni top, gumondorni aniqla, sirni yech!",
+  "belgi": "🕵️",
+  "kalit": "mantiq sir dalil detektiv samira"
+ },
+ {
+  "id": "tana",
+  "nom": "Tana ichiga sayohat",
+  "gap": "Kichkina kemada a’zolarga yordam ber, mikroblarni yeng!",
+  "belgi": "🫀",
+  "kalit": "biologiya odam organ azo yurak mikrob samira"
+ },
+ {
+  "id": "qala",
+  "nom": "Qal’a himoyasi",
+  "gap": "Misolni yech, minora qur, maxluqlardan saqla!",
+  "belgi": "🏰",
+  "kalit": "qala matematika misol himoya minora samira"
+ },
+ {
+  "id": "shahar",
+  "nom": "Shahar quruvchi",
+  "gap": "Misolni yech, o‘z shahringni qur!",
+  "belgi": "🏙️",
+  "kalit": "shahar matematika bino qurilish samira"
+ },
+ {
+  "id": "pazl",
+  "nom": "Pazl",
+  "gap": "Bo‘laklarni joyiga qo‘y, rasmni yig‘!",
+  "belgi": "🧸",
+  "kalit": "puzzle pazl rasm bolak yigish bogcha samira"
+ },
+ {
   "id": "dunyo-sayohat",
   "nom": "Dunyo sayohati",
   "gap": "Samolyotda uch, davlatlarni top, bayroqlarini yig‘!",
