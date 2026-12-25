@@ -1,5 +1,40 @@
 [
  {
+  "id": "sayohat",
+  "nom": "O‘zbekiston bo‘ylab sayohat",
+  "gap": "Shaharni xaritadan, mashhur joyni rasmdan top!",
+  "belgi": "🗺️",
+  "kalit": "ozbekiston xarita shahar viloyat samarqand buxoro xiva toshkent geografiya samira"
+ },
+ {
+  "id": "yozish",
+  "nom": "Tez yozish",
+  "gap": "Harflarni top, raketani sayyoralarga uchir!",
+  "belgi": "⌨️",
+  "kalit": "klaviatura harf raketa yozuv kompyuter samira"
+ },
+ {
+  "id": "buyruq",
+  "nom": "Robotga buyruq",
+  "gap": "Buyruqlarni ketma-ket qo‘y, robot manzilga borsin!",
+  "belgi": "🤖",
+  "kalit": "robot dasturlash kod buyruq strelka samira"
+ },
+ {
+  "id": "musiqa",
+  "nom": "Musiqa",
+  "gap": "Kuyni tingla, pianinoda takrorla!",
+  "belgi": "🎹",
+  "kalit": "pianino kuy qoshiq nota samira"
+ },
+ {
+  "id": "ferma",
+  "nom": "Ferma",
+  "gap": "Ekin ek, hosil yig‘, hayvonlarni boq!",
+  "belgi": "🐄",
+  "kalit": "hayvon ekin sigir tovuq hosil bogdorchilik samira"
+ },
+ {
   "id": "mantiq",
   "nom": "Mantiq",
   "gap": "Jumboqlarni yech, kalitlarni yig‘, xazinani och!",

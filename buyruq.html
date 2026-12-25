@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Robotga buyruq</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="umumiy.css">
+<style>
+body{background:#4fd0d3}
+#menu{position:relative;isolation:isolate;overflow:hidden;padding-top:60px;padding-bottom:70px}
+#vit{position:absolute;inset:0;z-index:-1;pointer-events:none}#vit svg{position:absolute;inset:0;width:100%;height:100%}
+#s svg{width:100%;height:auto;overflow:visible}
+.suz{animation:suz 2.4s ease-in-out infinite alternate}@keyframes suz{to{transform:translateY(-5px)}}
+#bos{grid-template-columns:minmax(0,1fr)}
+#bos button{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:14px;align-items:center;padding:9px 16px}
+#bos .bl{display:flex;gap:5px;grid-row:1/3}#bos .bl i{width:38px;height:38px;border-radius:11px;display:grid;place-items:center}#bos .bl svg{width:26px}
+#bos b{font-weight:800;align-self:end}#bos small{grid-column:2;align-self:start}#bos em{font-style:normal;grid-row:1/3;grid-column:3;white-space:nowrap}
+#top{flex-wrap:nowrap}
+#dar{display:grid;grid-template-columns:repeat(8,minmax(0,44px));gap:4px}
+#dar button{text-decoration:none;border-radius:12px;background:#e6eafb;font-weight:800;height:44px}
+#dar .bor{background:#ffd21f}#dar .shu{background:var(--ink);color:#fff}#dar :disabled{opacity:.4;cursor:default}
+#ora{flex:1 1 0;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,36vw,450px)}
+#dala{position:relative;overflow:hidden;min-height:0;background:linear-gradient(#7fe3df,#1fb3c6)}
+#dala>svg{position:absolute;inset:0;width:100%;height:100%;padding:12px}
+#dala *{transform-box:view-box}
+#pul{background:#fff6dd;padding:14px 16px;display:flex;flex-direction:column;gap:12px;overflow:auto;justify-content:safe center}
+#das{background:#fff;border:4px solid var(--ink);border-radius:22px;padding:10px;min-height:138px;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;align-items:center}
+#das button,#das .joy{width:50px;height:50px;border-radius:14px;display:grid;place-items:center}
+#das .joy{border:3px dashed #9aa2c4}
+#das button svg{width:32px}
+#das button.yon{outline:5px solid var(--ink);transform:scale(1.12)}#das button.xat{outline:5px solid var(--hot);animation:shake .4s}
+#das i{width:5px;height:44px;border-radius:3px;background:var(--ink);animation:mil 1s steps(2) infinite}@keyframes mil{50%{opacity:.15}}
+#das p{flex-basis:100%;font-size:17px;line-height:1.25}
+.takr #das{min-height:0;border-color:#8a35c9;border-width:6px}
+#nec{display:flex;align-items:center;gap:10px;background:#8a35c9;color:#fff;border-radius:18px;padding:6px 8px 6px 16px;font-size:20px;font-weight:700}
+#nec span{flex:1}#nec b{font-size:30px;min-width:52px;text-align:center;font-weight:800}
+#nec button{width:48px;height:48px;border-radius:14px;background:#fff;color:var(--ink);font-size:30px;font-weight:800;line-height:1}
+#buy{display:grid;grid-template-columns:repeat(auto-fit,minmax(68px,1fr));gap:10px}
+#buy button{background:#fff;border-radius:18px;padding:7px 3px 6px;font-size:16px;font-weight:700;line-height:1.05;box-shadow:0 5px 0 #d9c48f;display:grid;justify-items:center;align-content:start;gap:5px}
+#buy i{width:52px;height:52px;border-radius:14px;display:grid;place-items:center}#buy svg{width:34px}
+#buy button:active,#ish .big:active{transform:translateY(3px)}
+#ish{display:flex;gap:10px}#ish .big{flex:1;font-size:24px;min-height:58px}#ish .alt{padding:8px 14px;font-size:17px;background:#e6eafb}
+#yol{align-self:center;text-decoration:underline;text-underline-offset:4px;font-weight:700}
+#pul .pls{outline:6px solid #ffb000;outline-offset:1px;animation:pls .7s ease-in-out infinite alternate}@keyframes pls{to{transform:scale(1.06)}}
+#klav{font-size:15px;font-weight:500;text-align:center;line-height:1.25}
+:disabled{cursor:default}.band #buy,.band #ish .alt,.band #nec button{opacity:.45}
+#end .rob{width:130px;margin:0 auto 6px}
+.konf{position:absolute;top:-20px;width:12px;height:18px;border-radius:3px;animation:konf 2.2s ease-in forwards}@keyframes konf{to{transform:translateY(105vh) rotate(700deg)}}
+@media(hover:none){#klav{display:none}}
+@media(orientation:portrait){#ora{grid-template:minmax(0,1fr) auto/minmax(0,1fr)}#pul{padding:12px max(16px,calc(50vw - 300px)) 14px;max-height:62vh;max-height:62dvh}}
+@media(max-width:700px){#top{flex-wrap:wrap;padding:4px 12px 6px;gap:2px 10px}#msg{order:3;flex-basis:100%;min-height:2.2em;font-size:17px}#dar{flex:1;gap:3px}#top>button{font-size:16px}
+#pul{padding:10px 12px 12px;gap:9px}#das{min-height:112px;padding:7px;gap:5px}#das button,#das .joy{width:44px;height:44px}#das button svg{width:28px}#das i{height:40px}
+#buy i{width:46px;height:46px}#buy button{font-size:15px}#bos button{padding:8px 12px;column-gap:10px;font-size:19px}#bos .bl i{width:30px;height:30px}#bos .bl svg{width:21px}#menu{padding-top:70px}#menu .sam{width:150px}#s svg{width:140px;margin:auto}#menu h1{margin-top:12px}}
+@media(orientation:landscape) and (max-height:540px){#buy{grid-template-columns:repeat(auto-fit,minmax(56px,1fr))!important}#top{min-height:46px;padding:2px 12px;flex-wrap:nowrap}#msg{order:0;flex-basis:0;min-height:0;font-size:16px}#dar{flex:0 1 300px}#pul{padding:7px 10px;gap:6px;justify-content:flex-start}#das{min-height:60px;padding:5px}#das button,#das .joy{width:44px;height:44px}#das p{font-size:15px}#buy{gap:6px}#buy i{width:38px;height:38px}#buy svg{width:26px}#buy button{font-size:14px;gap:2px;padding:4px 2px}#ish .big{min-height:46px;font-size:20px;padding:4px 12px}#ish .alt{font-size:15px;padding:4px 9px}#klav{display:none}#nec{font-size:17px;padding:3px 5px 3px 12px}#nec button{width:44px;height:44px}
+#menu{padding:44px 4vw 30px}#menu h1{font-size:32px}#menu p{margin:2px 0 8px;font-size:16px}#ism{height:46px}#bos{margin-top:8px;gap:8px}#bos button{padding:3px 12px;font-size:17px}#bos small{font-size:14px}#s svg{max-height:74vh}}
+</style>
+<script src="fasl.js"></script>
+</head>
+<body>
+<div id="menu"><div id="vit" aria-hidden="true"></div><div id="s"></div><div><h1>Robotga buyruq</h1><p>Buyruqlarni ketma-ket qo‘y. Robot aytganingni qilib, manzilga boradi!</p>
+<input id="ism" maxlength="16" placeholder="Ismingni yoz" aria-label="Ismingni yoz" autocomplete="off"><div id="bos"></div></div></div>
+<div id="game" hidden><div id="top"><button id="chiq">Bosh oyna</button><p id="msg" aria-live="polite"></p><div id="dar"></div></div>
+<div id="ora"><div id="dala"></div><div id="pul">
+<div id="nec"><span>Necha marta?</span><button id="kam" aria-label="Kamaytir">−</button><b id="son" aria-live="polite"></b><button id="kop" aria-label="Ko‘paytir">+</button></div>
+<div id="das" role="group" aria-label="Robotning buyruqlari"></div><div id="buy"></div>
+<div id="ish"><button class="alt" id="och">O‘chir</button><button class="big" id="yur"></button></div>
+<button id="yol" hidden>Yo‘lni ko‘rsat</button><p id="klav"></p></div></div></div>
+<div id="end" hidden></div>
+<script src="umumiy.js"></script>
+<script>
+{
+/* ---------- Bosqichlar. Xarita belgilari: > < ^ v robot va u qaragan tomon, . yo‘l, T daraxt, o tosh, bo‘sh joy suv,
+   U uy, M maktab, D do‘kon, K kutubxona. 3-bosqichda [xarita, qutidagi joylar soni] ---------- */
+const X=[
+ [['T  T ','>..U ',' T  o'],['>..T','oT.o','T .D'],['To.U','T..T','>.oT'],['K..T','T .o','>..T'],['..oTU','.T...','>...T'],['>.T..M','o.o.oT','T...T '],['...T.D','.T...o','.oT.T.','>.....'],['>....','T oT.','K.. .','oT...']],
+ [['>..T','T .o',' TUT'],[' TMo','T .T','>..o'],['T..D','o.T ','T^oT'],['K.  ',' .To','T.<T'],['T .U',' ..T','^.oT'],['D.oTv','T.T .','o....'],['T<...','oT T.','T K..'],['>..T.M','T.o..o','o....T']],
+ [[[' T  o ','>....U','o  T  '],1],[['>.oT','T..o',' T..','oT U'],4],[['T>..o','ooT. ','TD..T'],3],[['oT.M','T..T','..T ','^oT '],4],[['K...o','.To. ','o T.T','T>...'],4],[['oTTD','T ..',' ..o','^.T '],4],[['>..T o ','oT...T ','T  o...','   T oK'],5],[['T o T M',' oT ...','T ...T ','^..T o '],5]]
+];
+const D=[[0,-1],[1,0],[0,1],[-1,0]],BOSH='^>v<';// 0 tepa, 1 o‘ng, 2 past, 3 chap
+const J=[{nom:'Strelkalar',izoh:'Tepaga, pastga, chapga, o‘ngga',b:'3021'},{nom:'Burilish',izoh:'Oldinga yur, chapga yoki o‘ngga buril',b:'LFR'},{nom:'Takrorlash',izoh:'Bir marta yoz, robot ko‘p marta qiladi',b:'LFR'}];
+const MAN={U:['uyga','uyiga'],M:['maktabga'],D:['do‘konga'],K:['kutubxonaga']};
+const oq=r=>`<path fill="#fff" stroke="none" transform="rotate(${r} 50 50)" d="M50 8 90 52H66v38H34V52H10z"/>`;
+const egri=m=>`<g ${m?'transform="matrix(-1 0 0 1 100 0)"':''} stroke="none"><path d="M28 90V56q0-24 26-24h8" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="butt"/><path fill="#fff" d="M58 4l36 28-36 28z"/></g>`;
+const BUY={0:['Tepaga','#1f5fe0',oq(0)],1:['O‘ngga','#d9570a',oq(90)],2:['Pastga','#0b7f86',oq(180)],3:['Chapga','#8a35c9',oq(270)],F:['Oldinga','#1f5fe0',oq(0)],L:['Chapga buril','#8a35c9',egri(1)],R:['O‘ngga buril','#d9570a',egri(0)]};
+const KEY='robot-buyruq-v1';let V=load(KEY,null);if(!Array.isArray(V?.y)||V.y.length!=3)V={y:[[],[],[]]};
+/* ---------- Rasmlar ---------- */
+const rob=d=>{const koz=(x,w=6)=>`<ellipse cx="${x}" cy="-70" rx="${w}" ry="8" fill="#5ff0ff" stroke="none"/>`;
+ const ant='<path d="M0-92v-12"/><circle cy="-109" r="7" fill="#ffd21f"/>';
+ const kal='<rect x="-33" y="-94" width="66" height="47" rx="17" fill="#fff"/><path fill="#d5dcf2" stroke="none" d="M-31-62q0 14 14 13.500h34q14 0 14-14-4 7-14 7h-34q-10 0-14-6.500z"/>';
+ if(d==1||d==3)return`<g ${d==3?'transform="scale(-1 1)"':''}>${ant}<rect x="-30" y="-20" width="60" height="21" rx="10" fill="#39406b"/><g fill="#c9d0ea"><circle cx="-18" cy="-9.500" r="5"/><circle cy="-9.500" r="5"/><circle cx="18" cy="-9.500" r="5"/></g><path fill="#ffd21f" d="M-34-44h12v24h-12z"/><rect x="-24" y="-49" width="46" height="32" rx="11" fill="#e5264b"/><path fill="#b8153a" stroke="none" d="M-22-27h42q0 8-9 8.500h-24q-9 0-9-8.500z"/>${kal}<rect x="-2" y="-85" width="35" height="30" rx="11" fill="#1b2350"/>${koz(12)}${koz(26,4)}<path d="M-2-40q6 14 20 8" fill="none" stroke-width="9"/><path d="M-2-40q6 14 20 8" fill="none" stroke="#fff" stroke-width="4"/></g>`;
+ return`${ant}<rect x="-35" y="-22" width="20" height="23" rx="8" fill="#39406b"/><rect x="15" y="-22" width="20" height="23" rx="8" fill="#39406b"/><path d="M-26-38q-14 4-10 16M26-38q14 4 10 16" fill="none" stroke-width="10"/><path d="M-26-38q-14 4-10 16M26-38q14 4 10 16" fill="none" stroke="#fff" stroke-width="4.500"/><rect x="-26" y="-49" width="52" height="38" rx="12" fill="#e5264b"/><path fill="#b8153a" stroke="none" d="M-24-22h48q0 9-10 9.500h-28q-10 0-10-9.500z"/>`+
+ (d==2?`<circle cy="-32" r="7" fill="#ffd21f"/>${kal}<rect x="-25" y="-86" width="50" height="31" rx="12" fill="#1b2350"/>${koz(-11)}${koz(11)}<path d="M-6-61q6 5 12 0" stroke="#5ff0ff" fill="none"/>`:`<rect x="-15" y="-46" width="30" height="27" rx="6" fill="#ffd21f"/><path d="M2-42l-6 10h8l-6 9" fill="none"/>${kal}<path d="M-13-80h26M-13-71h26M-13-62h26" stroke="#8a93b8"/>`)};
+const oyna=(x,y)=>`<rect x="${x}" y="${y}" width="17" height="17" rx="3" fill="#bff1ff"/>`;
+const BINO={
+ U:`<path fill="#fff" d="M-36 0v-52h72V0z"/><path fill="#dfe5f7" stroke="none" d="M18-50h16.500V-1.500H18z"/><path fill="#e5264b" d="M-46-48 0-88l46 40z"/><path fill="#7a3d1c" d="M-10 0v-28h20V0z"/>${oyna(-31,-38)}${oyna(14,-38)}<path fill="#ffd21f" d="M0-56q-16-11-7-17 5-2 7 4 2-6 7-4 9 6-7 17z"/>`,
+ M:`<path fill="#ffb35c" d="M-42 0v-60h84V0z"/><path fill="#e8913a" stroke="none" d="M22-58h18.500V-1.500H22z"/><path fill="#1f5fe0" d="M-48-58 0-80l48 22z"/><path d="M0-80v-32"/><path fill="#1fa84a" d="M0-112h26l-7 8 7 8H0z"/><path fill="#7a3d1c" d="M-11 0v-28h22V0z"/>${[-37,-24.500,14,26].map(x=>`<path fill="#d9f6ff" d="M${x}-48h11v15h-11z"/>`).join('')}`,
+ D:`<path fill="#fff" d="M-42 0v-74h84V0z"/><path fill="#8a35c9" d="M-42-74h84v14h-84z"/><path fill="#e5264b" d="M-47-60h94v14q-9 9-19 0-9 9-19 0-9 9-18 0-10 9-19 0-9 9-19 0z"/><path d="M-28-60v14M-9-60v14M9-60v14M28-60v14"/><path fill="#7a3d1c" d="M10 0v-32h22V0z"/><path fill="#bff1ff" d="M-34-32H2v20h-36z"/><circle cx="-24" cy="-17" r="6" fill="#e5264b"/><circle cx="-8" cy="-17" r="6" fill="#ff9d1f"/>`,
+ K:`<path fill="#ffe9c2" d="M-42 0v-62h84V0z"/><path fill="#0b7f86" d="M-48-60 0-90l48 30z"/><path fill="#fff" d="M0-66q-7-6-16-3v-9q9-3 16 2 7-5 16-2v9q-9-3-16 3z" stroke-width="2.500"/><g fill="#fff">${[-37,-21,13,29].map(x=>`<path d="M${x}-56h8V0h-8z"/>`).join('')}</g><path fill="#7a3d1c" d="M-9 0v-32H9V0z"/>`};
+const DAR=`<ellipse cx="6" cy="2" rx="30" ry="9" fill="#1b235030" stroke="none"/><path fill="#8a4c22" d="M-6 0v-28H6V0z"/><path fill="#2f9a4a" d="M-30-34q-12-22 8-32 2-24 24-22 20 0 20 20 20 6 9 30-10 14-29 7-22 8-32-3z"/><path fill="#5cc45a" stroke="none" d="M-25-42q-7-15 8-20 3-21 20-20-11 7-11 20-13 4-17 20z"/>`;
+const TOSH=`<ellipse cx="6" cy="0" rx="36" ry="9" fill="#1b235030" stroke="none"/><path fill="#8f97ae" d="M-32 0q-6-24 14-34 20-8 34 8Q34-20 32 0z"/><path fill="#c3c9da" stroke="none" d="M-27-9q0-16 13-21 14-5 23 3-22 0-36 18z"/>`;
+const plitka=(x,y,c)=>{const o='TotO'.includes(c),man=MAN[c];return`<g transform="translate(${x*100} ${y*80})"><path fill="${o?'#a96f35':'#d99a3c'}" d="M4 66h92v26q0 12-12 12H16q-12 0-12-12z"/><rect x="4" y="3" width="92" height="76" rx="13" fill="${o?'#7fd066':man?'#fff':'#ffe08e'}"/><path d="M13 13q3-4 9-4h50" stroke="#fff" stroke-width="4" fill="none" opacity=".7"/>${o?'':`<g fill="${man?'#ffc3d0':'#eebd58'}" stroke="none"><circle cx="24" cy="62" r="3"/><circle cx="76" cy="26" r="3"/><circle cx="72" cy="64" r="2.500"/></g>`}</g>`};
+const buyum=(x,y,c)=>{const s={T:`<g transform="scale(.8)">${DAR}</g>`,o:TOSH}[c]||BINO[c];return s?`<g transform="translate(${x*100+50} ${y*80+(BINO[c]?36:56)})">${s}</g>`:''};
+const tolqin=(x,y)=>`<path d="M${x} ${y}q9-8 18 0t18 0" fill="none" stroke="#fff" stroke-width="5" opacity=".6"/>`;
+/* ---------- O‘yin ---------- */
+let b=0,n=0,W,H,M,P=[],K=0,N=2,cap=20,R,r0,band=0,run=0,yiq=0,xat=-1;
+const kut=ms=>new Promise(f=>setTimeout(f,ms));
+const at=(x,y)=>M[y]?.[x]??' ',ochiq=c=>'.><^v'.includes(c)||!!MAN[c];
+const xar=()=>b==2?X[2][n][0]:X[b][n];
+const joy=(x,y)=>[x*100+50,y*80+58];
+function qisqa(){// eng qisqa yechim: 1-bosqichda yo‘l, qolganida burilishlar bilan
+ const q=[[r0.x,r0.y,r0.d,'']],k=new Set;for(const[x,y,d,s]of q){if(MAN[at(x,y)])return s;const t=x+','+y+(b?','+d:'');if(k.has(t))continue;k.add(t);
+  for(const c of J[b].b){const e=c=='L'?(d+3)%4:c=='R'?(d+1)%4:c=='F'?d:+c;if(c=='L'||c=='R')q.push([x,y,e,s+c]);else{const u=x+D[e][0],v=y+D[e][1];if(ochiq(at(u,v)))q.push([u,v,e,s+c])}}}}
+let YECH='';
+function boshla(i,j){run++;band=0;b=i;n=j;M=xar();W=Math.max(...M.map(s=>s.length));H=M.length;P=[];K=0;N=1;yiq=0;xat=-1;cap=b==2?X[2][n][1]:20;
+ M.forEach((s,y)=>[...s].forEach((c,x)=>{if(BOSH.includes(c))r0={x,y,d:BOSH.indexOf(c)}}));YECH=qisqa();
+ $('menu').hidden=$('end').hidden=true;$('game').hidden=false;$('pul').className=b==2?'takr':'';$('nec').hidden=b!=2;$('yol').hidden=true;document.activeElement?.blur();
+ $('dala').innerHTML=`<svg viewBox="-24 -66 ${W*100+48} ${H*80+110}" stroke="#1b2350" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" role="img" aria-label="Robotning xaritasi: ${W} ga ${H} katak">${[[-150,40],[W*100+70,120],[-190,H*80-40],[W*100+130,H*80-20]].map(a=>tolqin(...a)).join('')}<g opacity=".45" fill="#bff7ef" stroke="none">${M.map((s,y)=>[...s].map((c,x)=>c==' '?'':`<rect x="${x*100-12}" y="${y*80+4}" width="124" height="112" rx="30"/>`).join('')).join('')}</g>${M.map((s,y)=>[...s].map((c,x)=>c==' '&&(x+y)%2?tolqin(x*100+32,y*80+52):'').join('')).join('')}${M.map((s,y)=>`<g class="q">${[...s].map((c,x)=>c==' '?'':plitka(x,y,c)).join('')}<g class="iz"></g>${[...s].map((c,x)=>buyum(x,y,c)).join('')}</g>`).join('')}</svg>`;
+ R=document.createElementNS('http://www.w3.org/2000/svg','g');qoy();
+ $('buy').innerHTML=[...J[b].b].map(c=>`<button data-c="${c}"><i style="background:${BUY[c][1]}">${svg(BUY[c][2])}</i>${BUY[c][0]}</button>`).join('');
+ $('klav').textContent=b==2?'Klaviaturada: strelkalar, 1–6 sonlar, Enter = yur, Backspace = o‘chir':'Klaviaturada: strelkalar, Enter = yur, Backspace = o‘chir';
+ $('dar').innerHTML=X[b].map((_,i)=>`<button data-n="${i}" class="${i==n?'shu':V.y[b][i]?'bor':''}" ${i>kel(b)&&i!=n?'disabled':''} aria-label="${i+1}-daraja${V.y[b][i]?', bajarilgan':''}" ${i==n?'aria-current="true"':''}>${i+1}</button>`).join('');
+ const g=`Robotni ${manzil()} olib bor!`;
+ xabar([[g+' Yongan tugmani bos.',g,'Endi tepaga ham yuramiz. '+g],['Robot qaragan tomoniga yuradi. Burilish uchun alohida buyruq ber.','Endi chapga burilamiz. '+g,'Robot qayoqqa qarab turibdi? '+g],['Qutiga bitta buyruq qo‘y, keyin necha marta takrorlashni tanla.','Qutiga zinaning bitta pog‘onasini yoz, robot uni takrorlaydi.',g+' Nima takrorlanyapti?']][b][n]||g);chiz()}
+const manzil=()=>MAN[[...M.join('')].find(c=>MAN[c])][0];
+const kel=i=>{const k=X[i].findIndex((_,j)=>!V.y[i][j]);return k<0?X[i].length:k};
+const xabar=t=>$('msg').textContent=t;
+let ry,rx,rd;
+function sur(){const d=D[rd],u=`<ellipse rx="36" ry="11" fill="#1b235038" stroke="none"/>`;
+ R.innerHTML=u+(b?`<path fill="#fff" d="M-13 9 0-9l13 18z" transform="translate(${d[0]*46} ${d[1]*(d[1]<0?126:19)-(d[1]?0:4)}) rotate(${rd*90})"/>`:'')+`<g class="tan">${rob(rd)}</g>`}
+function qoy(){({x:rx,y:ry,d:rd}=r0);if(!b)rd=2;sur();$('dala').querySelectorAll('.q')[ry].append(R);const[a,c]=joy(rx,ry);R.style.transform=`translate(${a}px,${c}px)`}
+function chiz(){
+ const j=i=>`<button data-i="${i}" class="${i==xat?'xat':''}" style="background:${BUY[P[i]][1]}" aria-label="${i+1}-buyruq: ${BUY[P[i]][0]}. O‘chirish">${svg(BUY[P[i]][2])}</button>`;
+ $('das').innerHTML=(P.map((_,i)=>(i==K&&!band?'<i></i>':'')+j(i)).join('')+(K==P.length&&!band&&P.length<cap?'<i></i>':''))+(b==2?'<span class="joy"></span>'.repeat(cap-P.length):'')+(P.length?'':b==2?'':'<p>Buyruqlar shu yerda turadi.</p>');
+ $('das').scrollTop=1e4;$('son').textContent=N+'×';$('son').setAttribute('aria-label',N+' marta');
+ $('yur').textContent=band?'To‘xtat':'Yur!';$('pul').classList.toggle('band',!!band);
+ for(const e of document.querySelectorAll('.pls'))e.classList.remove('pls');
+ if(n==0&&!band){const s=b==2?'F':YECH;const e=P.join('')==s?(b==2&&N<YECH.length?$('kop'):$('yur')):s.startsWith(P.join(''))?$('buy').querySelector(`[data-c="${s[P.length]}"]`):$('och');e.classList.add('pls')}}
+function qosh(c){if(band||!BUY[c])return;xat=-1;if(P.length>=cap){xabar(b==2?'Qutida joy qolmadi. Bittasini o‘chirib ko‘r.':'Buyruqlar juda ko‘p. Qisqaroq yo‘l top!');TOV.yoq();return}P.splice(K++,0,c);TOV.bos();chiz()}
+function ochir(i){if(band||i<0||i>=P.length)return;P.splice(i,1);K=i;xat=-1;ton(300,0,.08);chiz()}
+function marta(k){if(band||b!=2)return;N=Math.min(6,Math.max(1,k));xat=-1;TOV.bos();chiz()}
+function anim(kf,ms){R.animate(kf,{duration:ms,easing:'ease-in-out'})}
+async function yur(){
+ if(band){run++;band=0;qoy();xabar('To‘xtadi. Buyruqlarni o‘zgartirishing mumkin.');chiz();return}
+ if(!P.length){xabar('Avval robotga buyruq ber.');TOV.yoq();return}
+ const t=++run;band=1;xat=-1;qoy();chiz();const T=b==2?360:480,Q=$('dala').querySelectorAll('.q');xabar('Robot yo‘lda...');await kut(250);
+ for(let k=0;k<(b==2?N:1);k++)for(let i=0;i<P.length;i++){if(t!=run)return;
+  if(b==2)xabar(`${k+1}-marta`);
+  $('das').querySelectorAll('button').forEach((e,q)=>{e.classList.toggle('yon',q==i);if(q==i){const a=$('das');if(a.scrollHeight>a.clientHeight)e.scrollIntoView({block:'nearest'})}});
+  const c=P[i],[ax,ay]=joy(rx,ry);
+  if(c=='L'||c=='R'){rd=(rd+(c=='L'?3:1))%4;sur();ton(440,0,.07,'sine');anim([{transform:`translate(${ax}px,${ay}px) scale(.86,1)`},{transform:`translate(${ax}px,${ay}px)`}],T*.6);await kut(T);continue}
+  if(c!='F'){rd=+c;sur()}
+  const[dx,dy]=D[rd],u=rx+dx,v=ry+dy,g=at(u,v),[bx,by]=joy(u,v);
+  if(!ochiq(g)){TOV.yoq();anim([{transform:`translate(${ax}px,${ay}px)`},{transform:`translate(${ax+dx*26}px,${ay+dy*20}px)`,offset:.4},{transform:`translate(${ax}px,${ay}px)`}],T);
+   xat=i;yiq++;xabar(`Voy! ${i+1}-buyruqda oldidan ${g=='T'?'daraxt':g=='o'?'tosh':'suv'} chiqdi. Uni bosib o‘chir va boshqasini qo‘y.`);await kut(1300);if(t==run)qaytar();return}
+  if(dy>0)Q[v].append(R);R.style.transform=`translate(${bx}px,${by}px)`;anim([{transform:`translate(${ax}px,${ay}px)`},{transform:`translate(${(ax+bx)/2}px,${(ay+by)/2-9}px)`},{transform:`translate(${bx}px,${by}px)`}],T*.85);ton(560+(i%4)*60,0,.07);
+  rx=u;ry=v;await kut(T);if(t!=run)return;if(dy<0)Q[v].append(R);
+  if(MAN[g]){yutdi(k*P.length+i+1,t);return}}
+ if(t!=run)return;yiq++;TOV.kuy();xabar(b==2?'Hali yetmadi. Sonini yoki qutidagi buyruqlarni o‘zgartirib ko‘r.':'Buyruqlar tugadi, robot hali yetmadi. Yana buyruq qo‘sh.');await kut(1400);if(t==run)qaytar()}
+function qaytar(){band=0;qoy();chiz();if(yiq>1)$('yol').hidden=false}
+function yolKor(){let x=r0.x,y=r0.y,d=r0.d;const q=$('dala').querySelectorAll('.iz');q.forEach(e=>e.innerHTML='');for(const c of YECH){if(c=='L'||c=='R'){d=(d+(c=='L'?3:1))%4;continue}if(c!='F')d=+c;x+=D[d][0];y+=D[d][1];if(!MAN[at(x,y)])q[y].innerHTML+=`<circle cx="${x*100+50}" cy="${y*80+42}" r="13" fill="#e5264b" stroke="#fff" stroke-width="5"/>`}$('yol').hidden=true;xabar('Qizil nuqtalar bo‘ylab yurdir.')}
+async function yutdi(uz,t){rd=2;sur();const[a,c]=joy(rx,ry);TOV.yut();R.animate([{transform:`translate(${a}px,${c}px)`},{transform:`translate(${a}px,${c-34}px)`},{transform:`translate(${a}px,${c}px)`}],{duration:380,iterations:2,easing:'ease-out'});
+ V.y[b][n]=1;store(KEY,V);xabar('Yetib keldi!');await kut(1000);if(t!=run)return;band=0;
+ const ox=n==7,tam=kel(b)>7,ism2=manzil();
+ tugat(`<svg class="rob" viewBox="-60 -122 120 130" stroke="#1b2350" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${rob(2)}</svg><h2>${esc(kim(`robotni ${ism2} olib bordi!`,`robotni ${ism2} olib bording!`))}</h2><p>${b==2?`Qutida ${P.length} ta buyruq bor edi, robot ${uz} ta ish qildi.`:P.length==YECH.length?`${P.length} ta buyruq. Bu eng qisqa yo‘l!`:`${P.length} ta buyruq berding.`}${ox&&tam?` «${J[b].nom}» bosqichi tugadi!`:''}</p><div class="row">${ox?(b<2?`<button class="big" data-b="${b+1}">${J[b+1].nom} bosqichi</button>`:'<button class="big" data-b="m">Bosqichlar</button>'):'<button class="big" data-b="k">Keyingi</button>'}<button class="alt" data-b="q">Qayta o‘yna</button>${ox&&b>1?'':'<button class="alt" data-b="m">Bosqichlar</button>'}</div>`);
+ $('end').insertAdjacentHTML('afterbegin',[...Array(28).keys()].map(k=>`<i class="konf" style="left:${rnd(100)}%;background:${['#e5264b','#ffd21f','#17b3ad','#ff8412','#ff86bd'][k%5]};animation-delay:${-rnd(20)/10}s"></i>`).join(''))}
+function menu(){run++;band=0;$('game').hidden=$('end').hidden=true;$('menu').hidden=false;const k=[0,1,2].findIndex(i=>kel(i)<8);
+ $('bos').innerHTML=J.map((x,i)=>`<button data-x="${i}" ${i==Math.max(k,0)?'data-bir':''}><span class="bl">${[...(i==2?'F':x.b.slice(-2))].map(c=>`<i style="background:${BUY[c][1]}">${svg(BUY[c][2])}</i>`).join('')}${i==2?'<i style="background:#8a35c9;color:#fff;font-style:normal">5×</i>':''}</span><b>${x.nom}</b><small>${x.izoh}</small><em aria-label="8 tadan ${V.y[i].filter(Boolean).length} tasi bajarildi">${V.y[i].filter(Boolean).length} / 8</em></button>`).join('')}
+/* ---------- Bosh oyna rasmi ---------- */
+const mini=(x,y,k,m)=>`<g transform="translate(${x} ${y}) scale(${k})">${m.map((s,q)=>[...s].map((c,p)=>c==' '?'':plitka(p,q,c)).join('')+[...s].map((c,p)=>buyum(p,q,c)).join('')).join('')}</g>`;
+$('vit').innerHTML=`<svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" stroke="#1b2350" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><defs><linearGradient id="dn" x2="0" y2="1"><stop stop-color="#8deae2"/><stop offset="1" stop-color="#1fb3c6"/></linearGradient></defs><path fill="url(#dn)" stroke="none" d="M-900-900h3000v2600h-3000z"/>${[[70,200],[330,90],[560,40],[1080,330],[900,60],[40,430],[1110,560],[520,760]].map(a=>tolqin(...a)).join('')}${mini(-90,640,1.15,['T...o....To.','.oT...T....T'])}${mini(1010,60,.9,['TM','..'])}${mini(-40,40,.75,['oT','K.','..'])}</svg>`;
+$('s').innerHTML=`<svg viewBox="-75 -128 150 152" stroke="#1b2350" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" role="img" aria-label="Qizil robot"><g transform="translate(-65 -45) scale(1.3 .8)">${plitka(0,0,'.')}</g><ellipse rx="40" ry="10" fill="#1b235038" stroke="none"/><g class="suz">${rob(2)}</g></svg>`;
+ismMaydoni();
+/* ---------- Boshqarish ---------- */
+$('bos').onclick=e=>{const q=e.target.closest('button');if(q){const i=+q.dataset.x;boshla(i,kel(i)%8)}};
+$('dar').onclick=e=>{const q=e.target.closest('button');if(q)boshla(b,+q.dataset.n)};
+$('buy').onclick=e=>{const q=e.target.closest('button');if(q)qosh(q.dataset.c)};
+$('das').onclick=e=>{const q=e.target.closest('button');if(q)ochir(+q.dataset.i)};
+$('och').onclick=()=>ochir(K-1);$('yur').onclick=yur;$('yol').onclick=yolKor;$('chiq').onclick=menu;$('kam').onclick=()=>marta(N-1);$('kop').onclick=()=>marta(N+1);
+$('end').onclick=e=>{const q=e.target.dataset.b;if(!q)return;if(q=='m')menu();else if(q=='k')boshla(b,n+1);else if(q=='q')boshla(b,n);else boshla(+q,kel(+q)%8)};
+document.addEventListener('keydown',e=>{if($('game').hidden)return;if(e.key=='Escape'){menu();return}if(!$('end').hidden||e.ctrlKey||e.metaKey||e.altKey)return;
+ const c={ArrowUp:b?'F':'0',ArrowRight:b?'R':'1',ArrowDown:b?'':'2',ArrowLeft:b?'L':'3'}[e.key];
+ if(c!=null){e.preventDefault();if(c)qosh(c)}
+ else if(e.key=='Enter'){if($('top').contains(document.activeElement))return;e.preventDefault();if(!e.repeat)yur()}
+ else if(e.key=='Backspace'||e.key=='Delete'){e.preventDefault();ochir(K-1)}
+ else if(/^[1-6]$/.test(e.key))marta(+e.key);else if(e.key=='+'||e.key=='=')marta(N+1);else if(e.key=='-')marta(N-1)},true);
+menu();
+}
+</script>
+</body>
+</html>
