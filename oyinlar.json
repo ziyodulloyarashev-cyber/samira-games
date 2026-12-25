@@ -1,5 +1,33 @@
 [
  {
+  "id": "dunyo-sayohat",
+  "nom": "Dunyo sayohati",
+  "gap": "Samolyotda uch, davlatlarni top, bayroqlarini yig‘!",
+  "belgi": "🌍",
+  "kalit": "davlat bayroq poytaxt xarita geografiya samolyot samira"
+ },
+ {
+  "id": "laboratoriya",
+  "nom": "Laboratoriya",
+  "gap": "Nima bo‘lishini top, keyin tajribani o‘zing qil!",
+  "belgi": "🔬",
+  "kalit": "tajriba fizika kimyo biologiya tabiat fan samira"
+ },
+ {
+  "id": "soz",
+  "nom": "So‘z ovchisi",
+  "gap": "Harflar orasidan o‘zbekcha va inglizcha so‘zlarni top",
+  "belgi": "🔤",
+  "kalit": "soz harf ingliz lugat topish samira"
+ },
+ {
+  "id": "poyga",
+  "nom": "Bilim poygasi",
+  "gap": "To‘g‘ri javobli darvozadan o‘t, marraga birinchi yet!",
+  "belgi": "🏎️",
+  "kalit": "mashina poyga matematika ingliz rus tili savol samira"
+ },
+ {
   "id": "choqqi",
   "nom": "Bilim cho‘qqisi",
   "gap": "To‘g‘ri narvondan toqqa chiq, bayroq tik! 1–11-sinf",
