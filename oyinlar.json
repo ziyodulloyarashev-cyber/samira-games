@@ -1,5 +1,19 @@
 [
  {
+  "id": "bloklar",
+  "nom": "Bloklar",
+  "gap": "Bloklarni joyla, qatorni to‘ldir, sovg‘ani och!",
+  "belgi": "🧱",
+  "kalit": "blok block blast kubik samira"
+ },
+ {
+  "id": "quyish",
+  "nom": "Rang quyish",
+  "gap": "Bir xil ranglarni bitta shishaga yig‘!",
+  "belgi": "🧪",
+  "kalit": "rang suv shisha quyish color mantiq samira"
+ },
+ {
   "id": "raqamli",
   "nom": "Raqamli bo‘yash",
   "gap": "Raqamga qarab bo‘ya, chiroyli rasm chiqadi",
