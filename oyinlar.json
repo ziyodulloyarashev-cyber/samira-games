@@ -1,5 +1,12 @@
 [
  {
+  "id": "topagon",
+  "nom": "Topag‘on",
+  "gap": "Yashiringan quyon, narsa va qushlarni lupa bilan top!",
+  "belgi": "🔍",
+  "kalit": "yashirin qidir quyon qush narsa lupa find samira"
+ },
+ {
   "id": "bloklar",
   "nom": "Bloklar",
   "gap": "Bloklarni joyla, qatorni to‘ldir, sovg‘ani och!",
