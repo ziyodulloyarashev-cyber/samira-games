@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Samira Games</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="shrift.css">
 <style>
 :root{color-scheme:light;--ink:#1b2350;--sky:#7fd0f7;--snow:#fff;--hot:#e5264b}
 *{box-sizing:border-box;min-width:0}
@@ -302,6 +302,43 @@ let tg=null;
  else if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})
  // botdagi tugma: ?oyin=uy  -> shu o'yin darrov ochiladi
  const oyin=new URLSearchParams(location.search).get('oyin');if(G.some(g=>g[0]==oyin)){history.replaceState(null,'',location.pathname+'#'+oyin);route()}}
+/* Internetsiz o'ynash: hamma fayl bir marta yuklab olinadi, keyin sw.js ularni xotiradan beradi.
+   Telegramning o'zi internetsiz bot sahifasini ochmaydi, shuning uchun bot ichida bu sahifa brauzerda ochiladi (?ornat=1) */
+{let botda=false;try{botda=!!sessionStorage.getItem('__telegram__initParams')}catch{}
+ const XOTIRA='samira-games-2',oq=new URLSearchParams(location.search),ekranda=matchMedia('(display-mode:standalone)').matches||navigator.standalone;
+ if(botda||('serviceWorker' in navigator&&'caches' in window)){
+ $('games').insertAdjacentHTML('afterbegin','<div id="ofl" hidden><p><b>Internetsiz o‘ynash</b><span id="oflgap" role="status"></span></p><progress id="oflp" max="100" value="0" aria-label="Yuklanmoqda" hidden></progress><button id="oflb" class="big">Yuklab olish</button></div>');
+ document.head.insertAdjacentHTML('beforeend','<style>#ofl{max-width:1240px;margin:0 auto 20px;background:#ffd21f;border-radius:28px;padding:16px 22px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}#ofl p{flex:1 1 240px;font-size:18px;font-weight:500;line-height:1.3}#ofl b{display:block;font-size:24px;font-weight:800;line-height:1.15}#oflp{flex:1 1 200px;height:22px;accent-color:var(--hot)}</style>');
+ const gap=t=>$('oflgap').textContent=t;let taklif=null;
+ const tayyor=()=>{$('oflp').hidden=true;$('ofl').hidden=ekranda;
+  gap('Tayyor! Endi Wi-Fi va internetsiz ham ishlaydi. '+(taklif?'O‘yinlarni ekranga belgi qilib qo‘ying.':/iPhone|iPad/.test(navigator.userAgent)?'Pastdagi «Ulashish» tugmasini, keyin «Ekranga qo‘shish»ni bosing. Belgidan bir marta internet bilan kiring.':'Brauzer menyusidan (⋮) «Bosh ekranga qo‘shish»ni tanlang.'));
+  $('oflb').hidden=!taklif;$('oflb').textContent='Ekranga qo‘shish';$('oflb').onclick=async()=>{const t=taklif;taklif=null;await t.prompt();const r=await t.userChoice;r.outcome=='accepted'?$('ofl').hidden=true:tayyor()}};
+ if(botda){$('ofl').hidden=false;gap('Telegram internetsiz ochilmaydi. O‘yinlarni brauzerda yuklab oling, keyin ular Wi-Fi siz ham ishlaydi.');
+  $('oflb').onclick=()=>{const u=location.origin+location.pathname+'?ornat=1';try{tg?.platform=='android'?tg.openLink(u,{try_browser:'chrome'}):tg.openLink(u)}catch{tg?tg.openLink(u):open(u,'_blank')}}}
+ else{let tur=false,bitdi=false;
+  addEventListener('beforeinstallprompt',e=>{e.preventDefault();taklif=e;if(bitdi)tayyor()});
+  const bor=async()=>{const r=await(await caches.open(XOTIRA)).match('tayyor');return r?r.json():{}};
+  const royxat=async()=>(await fetch('fayllar.json?v='+Date.now())).json();
+  const yukla=async korsat=>{if(tur)return;tur=true;
+   if(korsat){$('ofl').hidden=false;$('oflb').hidden=true;$('oflp').hidden=false;gap('Yuklanmoqda, sahifani yopmang.')}
+   const c=await caches.open(XOTIRA),b=await bor();let xato=false;
+   const saqla=()=>c.put('tayyor',new Response(JSON.stringify(b)));
+   try{const l=await royxat(),f=Object.entries(l.f),jami=f.reduce((s,x)=>s+x[1][1],0),qator=f.filter(([n,x])=>b[n]!=x[0]);
+    let olindi=jami-qator.reduce((s,x)=>s+x[1][1],0);navigator.storage?.persist?.().catch(()=>{});
+    await Promise.all([1,2,3,4,5].map(async()=>{for(let x;!xato&&(x=qator.shift());){const [n,[h,z]]=x;
+     try{const r=await fetch(n+'?v='+h);if(!r.ok)throw 0;await c.put(n,new Response(await r.blob(),{headers:{'Content-Type':r.headers.get('Content-Type')||''}}));if(n=='index.html')await c.put('./',(await c.match(n)));
+      b[n]=h;olindi+=z;$('oflp').value=olindi/jami*100;if(korsat)gap('Yuklanmoqda: '+Math.floor(olindi/jami*100)+'%. Sahifani yopmang.')}catch{xato=true}}}));
+    for(const n in b)if(n!='*'&&!l.f[n]){delete b[n];await c.delete(n)}
+    if(!xato)b['*']=1}catch{xato=true}
+   await saqla().catch(()=>{});tur=false;
+   if(!xato){bitdi=true;if(korsat||!ekranda)tayyor()}
+   else if(korsat){$('oflp').hidden=true;$('oflb').hidden=false;$('oflb').textContent='Davom etish';gap('Internet uzildi. Ulangach, «Davom etish»ni bosing, qolganidan davom etadi.')}};
+  $('oflb').onclick=()=>yukla(true);
+  (async()=>{if(oq.has('ornat')){history.replaceState(null,'',location.pathname);yukla(true);$('ofl').scrollIntoView({block:'center'});return}
+   if((await bor())['*']){bitdi=true;if(!ekranda)tayyor();return yukla(false)} // yangi o'yinlar jimgina qo'shiladi
+   if(ekranda)return yukla(true);
+   $('ofl').hidden=false;try{gap('Bir marta yuklab oling ('+(await royxat()).mb+' MB), keyin Wi-Fi siz ham ishlaydi.')}catch{$('ofl').hidden=true}})().catch(()=>{})}}}
+
 }
 </script>
 </body>
