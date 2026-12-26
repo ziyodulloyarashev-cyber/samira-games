@@ -1,5 +1,12 @@
 [
  {
+  "id": "millioner",
+  "nom": "Millioner",
+  "gap": "15 savolga javob ber, milliongacha yet! Kattalarga ham",
+  "belgi": "💰",
+  "kalit": "milliyoner savol viktorina bilim kattalar million pul test samira"
+ },
+ {
   "id": "topagon",
   "nom": "Topag‘on",
   "gap": "Yashiringan quyon, narsa va qushlarni lupa bilan top!",
