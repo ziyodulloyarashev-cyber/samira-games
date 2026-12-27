@@ -1,5 +1,12 @@
 [
  {
+  "id": "shashka",
+  "nom": "Shashka",
+  "gap": "Kompyuterni yoki do‘stingni yut! Kattalarga ham",
+  "belgi": "♟️",
+  "kalit": "shashki damka taxta kattalar mantiq checkers ikki kishi samira"
+ },
+ {
   "id": "millioner",
   "nom": "Millioner",
   "gap": "15 savolga javob ber, milliongacha yet! Kattalarga ham",
