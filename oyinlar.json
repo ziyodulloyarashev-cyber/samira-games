@@ -42,17 +42,17 @@
  {
   "id": "topagon",
   "nom": "Topag‘on",
-  "gap": "Yashiringan quyon, narsa va qushlarni lupa bilan top!",
+  "gap": "Rasmga yashiringan narsalarni lupa bilan top!",
   "belgi": "🔍",
-  "kalit": "kattalar yashirin qidir quyon qush narsa lupa find samira",
+  "kalit": "kattalar yashirin qidir narsa lupa bog uy ormon bozor find samira",
   "yosh": "k"
  },
  {
   "id": "bloklar",
   "nom": "Bloklar",
-  "gap": "Bloklarni joyla, qatorni to‘ldir, sovg‘ani och!",
+  "gap": "Bloklarni joyla, qatorni to‘ldir, tuxumni yor!",
   "belgi": "🧱",
-  "kalit": "kattalar blok block blast kubik samira",
+  "kalit": "kattalar blok block blast kubik tuxum joja samira",
   "yosh": "k"
  },
  {

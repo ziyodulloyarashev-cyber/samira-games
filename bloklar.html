@@ -31,7 +31,7 @@ body{background:#3550b8;color:#fff}
 #kan:focus-visible{outline:3px solid #fff8;outline-offset:-4px}
 #hud{position:absolute;top:0;left:50%;translate:-50%;width:min(100%,560px);padding:10px 14px 0;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start;z-index:2;pointer-events:none}
 #hud button{pointer-events:auto;justify-self:end;grid-column:3}
-#rekord{display:flex;align-items:center;gap:8px;font-size:23px;font-weight:800;color:#ffd21f;min-height:52px;font-variant-numeric:tabular-nums}#rekord svg{width:34px}
+#rekord{display:flex;align-items:center;gap:8px;font-size:23px;font-weight:800;color:#ffd21f;min-height:52px;font-variant-numeric:tabular-nums}#rekord svg{width:30px}#rekord{display:grid;gap:3px}#rekord div{display:flex;align-items:center;gap:7px;line-height:1.1}#rekord div:empty{display:none}#jsan canvas{width:30px}
 #ochko{font-size:62px;font-weight:800;line-height:1;text-align:center;padding-top:2px;font-variant-numeric:tabular-nums;text-shadow:0 4px 0 #18214f66}
 #maq{display:flex;align-items:center;gap:8px 14px;justify-content:center;padding:0;min-height:44px}#hud:has(#maq) #orta{grid-area:2/1/3/4}
 #maq div{display:flex;align-items:center;gap:5px;background:#18214f66;border-radius:14px;padding:5px 12px 5px 8px;font-size:25px;font-weight:800;line-height:1}#maq canvas{width:34px}#maq .bor{color:#7dff9a}
@@ -84,7 +84,7 @@ const REJ={
 
 /* ---------- Holat ---------- */
 let sq=load(KALIT,{});if(!sq||typeof sq!='object')sq={};
-sq.rek??=0;sq.bosqich??=0;sq.jim??=false;sq.korgan??={};sq.oyin??={};
+sq.rek??=0;sq.joja??=0;sq.bosqich??=0;sq.jim??=false;sq.korgan??={};sq.oyin??={};
 if(sq.oyin.katta){sq.oyin.klassik??=sq.oyin.katta;delete sq.oyin.katta} // birinchi ko‘rinishdan qolgan o‘yin
 const MAYDONLAR=['maydon','toshlar','patnis','ochko','kombo','bosh','yulduzlar','rekUrdi','eskiRek','kerak','daraja'];
 let rej,n,maydon,toshlar,patnis,ochko,eskiRek,kombo,bosh,yulduzlar,rekUrdi,kerak={},daraja=0,tugadi=false;
@@ -115,6 +115,8 @@ function yangiPatnis(){const yordam=rej=='kichik'?.8:.55-.3*qiyinlik();let eng=n
  const r=mix([1,2,3,4,5,6,7]);patnis=eng.map((s,i)=>({s,r:r[i],t:{}}));
  // sarguzashtda bloklar ichida hali kerak bo‘lgan toshlar keladi
  if(rej=='sarg'){const tur=Object.keys(kerak).filter(k=>kerak[k]>0);if(tur.length)for(const p of patnis)if(Math.random()<.8){const k=mix(p.s.k.map((_,i)=>i)).slice(0,p.s.k.length>3?2:1),x=+tur[rnd(tur.length)];k.forEach(i=>p.t[i]=x)}}
+ // tuxum tugagan bo‘lsa, yangi bloklar tuxum bilan keladi: maydon bo‘m-bo‘sh bo‘lsa uchalasida, bo‘lmasa ikkitasida
+ if(!toshlar.includes(8))mix([0,1,2]).slice(0,maydon.some(Boolean)?2:3).forEach(i=>{const p=patnis[i];p.t[rnd(p.s.k.length)]=8});
  if(Math.random()<.45){const p=patnis[rnd(3)],i=rnd(p.s.k.length);p.t[i]??=5} // sovg‘a qutisi
  kelgan=performance.now()}
 const yurishBor=()=>patnis.some(p=>p&&joylar(maydon,p.s).length);
@@ -137,12 +139,34 @@ function otish(){const{r,c}=mol,yo=[];for(let j=0;j<n*n;j++)if(maydon[j]&&((j/n|
 // Portlagan kataklar: tosh hisobga uchadi, sovg‘a qutisi ochiladi
 function tergash(kat,o,rang){const now=performance.now();for(const j of kat){const R=j/n|0,C=j%n,kech=Math.hypot(R+.5-o[0],C+.5-o[1])*42,t=toshlar[j];ketgan.push({R,C,r:rang||maydon[j],t:now+60+kech});toshlar[j]=0;
   if(t==5){const k=Math.random()<.5?'s':'l';sq.asbob[k]++;uchir(j,k=='s'?6:7,250+kech,1000);yozuv.push({m:k=='s'?'Sovg‘a: strelka!':'Sovg‘a: lampa!',x:n/2,y:n-1.4,t:now+350,k:.85,r:'#ffd21f',uzoq:1.4});[988,1319,1568].forEach((f,i)=>ov(f,.35+i*.08,.18,'sine',.15))}
+  else if(t==8)tuxumOch(j,60+kech);
   else if(t&&kerak[t]!=null){if(kerak[t]>0)uchir(j,t,150+kech);kerak[t]=Math.max(0,kerak[t]-1)}}}
 function lampaYoq(){if(band||lampa)return;mol=null;if(!sq.asbob.l){xato();ayt('Lampa sovg‘adan chiqadi');yozuv.push({m:'Sovg‘ani portlat!',x:n/2,y:n/2,t:performance.now(),k:.8});uyg();return}
  const v=[];patnis.forEach((p,i)=>{if(p)for(const[r,c]of joylar(maydon,p.s)){const[b,t,y]=baho(maydon,p.s,r,c);v.push({b,i,r,c,y:t.son?tozala(y,t):y})}});v.sort((a,b)=>b.b-a.b);
  // qolgan bloklarga ham joy qoladigan yurish afzal
  const m=v.slice(0,30).find(e=>yechim(e.y,patnis.filter((p,i)=>p&&i!=e.i).map(p=>p.s))>=0)||v[0];if(!m){xato();return}
  sq.asbob.l--;ol=null;lampa={i:m.i,r:m.r,c:m.c};tan=m.i;oxirgi=performance.now();[784,1175].forEach((f,i)=>ov(f,i*.09,.2,'sine',.16));ayt('Lampa yaxshi joyni ko‘rsatdi');saqla();asbobChiz();uyg()}
+
+/* ---------- Tuxum (tosh turi 8): o‘yin maydondagi to‘rtta tuxum bilan boshlanadi, tugasa yangi bloklarda keladi (yangiPatnis).
+   Qatori portlasa yoriladi: ko‘pincha jo‘ja (sq.joja, tepada sanaladi), ba’zan strelka yoki lampa ---------- */
+let tuxumlar=[]; // yorilayotganlari {j,t,m}, m: 9 jo‘ja, 6 strelka, 7 lampa
+function tuxumlaBosh(){const bor=maydon.map((x,j)=>x&&!toshlar[j]?j:-1).filter(j=>j>=0);if(!bor.length)return;const j=bor[rnd(bor.length)],r=j/n|0,c=j%n;for(const[a,b]of[[r,c],[r,n-1-c],[n-1-r,c],[n-1-r,n-1-c]])if(maydon[a*n+b])toshlar[a*n+b]=8}
+function tuxumOch(j,kech){const x=Math.random(),m=!sq.joja||x<.7?9:x<.85?6:7,now=performance.now();if(m==9)sq.joja++;else sq.asbob[m==6?'s':'l']++;
+ tuxumlar.push({j,t:now+kech,m});uchir(j,m,kech+950,700);const e={m:m==9?'Jo‘ja chiqdi!':m==6?'Tuxumdan strelka!':'Tuxumdan lampa!',x:n/2,y:n-1.4,t:now+kech+300,k:.85,r:'#ffd21f',uzoq:1.3};if(!yozuv.some(y=>y.m==e.m&&y.t>now))yozuv.push(e);
+ [220,300].forEach((f,i)=>ov(f,kech/1000+i*.06,.05,'square',.07));(m==9?[1400,1760,1400,1960]:[784,988,1319]).forEach((f,i)=>ov(f,kech/1000+.25+i*.1,.09,'sine',.18))}
+function jojaChiz(h,x,y,s){h.save();h.translate(x,y);h.scale(s/100,s/100);h.lineJoin=h.lineCap='round';h.strokeStyle='#18214f';h.lineWidth=6;const el=(x,y,a,b,f,r=0)=>{h.beginPath();h.ellipse(x,y,a,b,r,0,7);h.fillStyle=f;h.fill();h.stroke()};
+ h.beginPath();h.moveTo(-14,38);h.lineTo(-14,48);h.lineTo(-22,48);h.moveTo(14,38);h.lineTo(14,48);h.lineTo(22,48);h.moveTo(-5,-40);h.lineTo(-9,-51);h.moveTo(3,-41);h.lineTo(5,-52);h.stroke();
+ el(0,0,40,41,'#ffd21f');el(-37,6,9,18,'#ffb400',.35);el(37,6,9,18,'#ffb400',-.35);const nuq=(x,y,r,f)=>{h.fillStyle=f;h.beginPath();h.arc(x,y,r,0,7);h.fill()};
+ for(const a of[-1,1]){nuq(a*24,4,6,'#ff9ecb');nuq(a*14,-10,6.5,'#18214f');nuq(a*14+2,-12,2.4,'#fff')}
+ h.beginPath();h.moveTo(-10,0);h.lineTo(10,0);h.lineTo(0,12);h.closePath();h.fillStyle='#ff8412';h.fill();h.stroke();h.restore()}
+// q: 0 = butun, 1 = tepa po‘choq, 2 = past po‘choq
+const YORIQ=[[-60,2],[-40,-10],[-26,6],[-10,-10],[6,6],[22,-10],[38,5],[60,-6]];
+function tuxumChiz(h,x,y,s,q){h.save();h.translate(x,y);h.scale(s/100,s/100);h.lineJoin=h.lineCap='round';
+ if(q){h.beginPath();YORIQ.forEach(([a,b])=>h.lineTo(a,b));h.lineTo(60,q==1?-80:80);h.lineTo(-60,q==1?-80:80);h.closePath();h.clip()}
+ const p=new Path2D('M0-62C30-62 48-14 48 12 48 42 28 60 0 60S-48 42-48 12C-48-14-30-62 0-62z');h.fillStyle='#fff6df';h.fill(p);h.save();h.clip(p);[[-22,-20,11],[22,-32,8],[30,12,12],[-4,26,12],[-38,24,9],[16,52,9]].forEach(([a,b,r],i)=>{h.fillStyle=i%2?'#38b6f0':'#ff6fa3';h.beginPath();h.arc(a,b,r,0,7);h.fill()});h.restore();
+ h.strokeStyle='#18214f';h.lineWidth=8;h.stroke(p);if(q){h.clip(p);h.beginPath();YORIQ.forEach(([a,b])=>h.lineTo(a,b));h.stroke()}h.restore()}
+function tuxumSahna(now){tuxumlar=tuxumlar.filter(e=>now-e.t<950);for(const e of tuxumlar){const o=(now-e.t)/950;if(o<0)continue;const x=bx+(e.j%n+.5)*u,y=by+((e.j/n|0)+.5)*u,s=u*1.25,k=Math.min(1,o/.35),p=kam?1:Math.max(.05,sakra(k)),z=Math.min(1,o/.7);
+ toshChiz(g,x,y-(kam?0:Math.abs(Math.sin(o*7))*u*.16),s*.95*p,e.m);if(o<.8){g.globalAlpha=1-o/.8;tuxumChiz(g,x,y+u*.12,s*.75,2);if(!kam){g.save();g.translate(x+z*u*.8,y-Math.sin(z*2.4)*u*.9);g.rotate(z*2.2);tuxumChiz(g,0,0,s*.75,1);g.restore()}g.globalAlpha=1}}}
 
 /* ---------- Sarguzasht: har bosqich rasmning bitta katagi, hammasi bo‘lsa mushuk chiqadi ---------- */
 const PIX=['q......q','qp....pq','qqqqqqqq','qkqqqqkq','qqqppqqq','oqqkkqqo','.oqqqqo.'],PR={q:'#ff8a1c',p:'#ff9ecb',k:'#35407e',o:'#fff2d6'};
@@ -155,21 +179,22 @@ let ol=null; // qo‘ldagi blok: {i,x,y,k,px,py,touch} yoki klaviaturada {i,r,c,
 let tan=0,klavA=false,band=false,kutish=[];
 const keyin=(f,t)=>kutish.push(setTimeout(f,t));
 const korsat=id=>{for(const x of['menu','xarita','game'])$(x).hidden=x!=id;$('end').hidden=true};
-function boshla(r,yangidan,d){kutish.forEach(clearTimeout);kutish=[];rej=r;n=REJ[r].n;const s=sq.oyin[r];ol=null;mol=null;lampa=null;klavA=false;kul=null;band=false;tugadi=false;ketgan=[];zarra=[];yozuv=[];konf=[];nur=[];uchqur=[];qoyilgan=[];
+function boshla(r,yangidan,d){kutish.forEach(clearTimeout);kutish=[];rej=r;n=REJ[r].n;const s=sq.oyin[r];ol=null;mol=null;lampa=null;tuxumlar=[];klavA=false;kul=null;band=false;tugadi=false;ketgan=[];zarra=[];yozuv=[];konf=[];nur=[];uchqur=[];qoyilgan=[];
  if(s&&!yangidan&&s.maydon?.length==n*n&&(r!='sarg'||s.daraja==d))({maydon,toshlar=Array(n*n).fill(0),patnis,ochko,kombo,bosh,yulduzlar,rekUrdi,eskiRek=sq.rek,kerak={},daraja=0}=s);
  else{ochko=0;kombo=0;bosh=0;yulduzlar=0;rekUrdi=false;eskiRek=sq.rek;daraja=r=='sarg'?d:0;kerak=r=='sarg'?vazifa(d):{};
-  [maydon,toshlar]=r=='kichik'?naqsh(0,[]):naqsh(r=='sarg'?3+Math.round(d/BOSQICH*2):3,r=='sarg'?Object.keys(kerak).map(Number):[]);yangiPatnis();saqla()}
+  [maydon,toshlar]=r=='kichik'?naqsh(1,[]):naqsh(r=='sarg'?3+Math.round(d/BOSQICH*2):3,r=='sarg'?Object.keys(kerak).map(Number):[]);tuxumlaBosh();yangiPatnis();saqla()}
  kelgan=performance.now();tan=patnis.findIndex(Boolean);korOchko=ochko;korsat('game');hisob();ayt(r=='kichik'?'Blokni maydonga olib bor':'Qatorlarni to‘ldir');olcha();$('kan').focus({preventScroll:true});oxirgi=performance.now();uyg();keyin(uyg,950);if(!yurishBor())yakun()}
 const ayt=t=>$('msg').textContent=t;
 const TOJ=svg('<path fill="#ffd21f" d="M12 78 6 30l24 18L50 14l20 34 24-18-6 48z"/>');
 function hisob(){asbobChiz();const uchgan=t=>uchqur.filter(e=>e.r==t).length;
  $('rekord').innerHTML=rej=='klassik'?`${TOJ}<span>${Math.max(sq.rek,ochko)}</span>`:rej=='sarg'?`${daraja+1}-bosqich`:'';
+ $('rekord').innerHTML=`<div>${$('rekord').innerHTML}</div><div id="jsan" aria-label="${sq.joja} ta jo‘ja"><span>${Math.max(0,sq.joja-uchgan('9'))}</span></div>`;$('jsan').prepend(toshRasm(9));
  $('orta').innerHTML=rej=='klassik'?`<div id="ochko" aria-label="${ochko} ochko">${korOchko}</div>`:rej=='sarg'?`<div id="maq">${Object.keys(kerak).map(k=>{const q=Math.max(0,kerak[k])+uchgan(k);return`<div data-t="${k}" class="${q?'':'bor'}">${q||'✓'}</div>`}).join('')}</div>`:`<div id="maq" class="yul" role="img" aria-label="${yulduzlar} ta yulduz, ${YUL} tadan"></div>`;
  if(rej=='sarg')for(const e of $('maq').children)e.prepend(toshRasm(+e.dataset.t));
  if(rej=='kichik')for(let i=0;i<YUL;i++){const c=toshRasm(1);if(i>=yulduzlar-uchgan(1))c.className='yoq';$('maq').append(c)}}
 // Tosh yoki yulduz katakdan tepadagi hisobga uchadi
 function uchir(j,tur,kech,uz=650){uchqur.push({uz,x:bx+(j%n+.5)*u,y:by+((j/n|0)+.5)*u,r:String(tur),t:performance.now()+kech})}
-function nishonJoy(e){const el=+e.r>5?$('asb').children[e.r-6]:rej=='sarg'?$('maq').querySelector(`[data-t="${e.r}"] canvas`):$('maq').children[Math.max(0,Math.min(YUL-1,yulduzlar-uchqur.filter(x=>x.r==1).length+uchqur.filter(x=>x.r==1).indexOf(e)))];const a=el?.getBoundingClientRect(),b=K.getBoundingClientRect();return a?[a.x-b.x+a.width/2,a.y-b.y+a.height/2]:[W/2,0]}
+function nishonJoy(e){const el=+e.r==9?$('jsan').firstChild:+e.r>5?$('asb').children[e.r-6]:rej=='sarg'?$('maq').querySelector(`[data-t="${e.r}"] canvas`):$('maq').children[Math.max(0,Math.min(YUL-1,yulduzlar-uchqur.filter(x=>x.r==1).length+uchqur.filter(x=>x.r==1).indexOf(e)))];const a=el?.getBoundingClientRect(),b=K.getBoundingClientRect();return a?[a.x-b.x+a.width/2,a.y-b.y+a.height/2]:[W/2,0]}
 const RK=['#fff','#7dff9a','#ffd21f','#ff9d3c','#ff7ad1'];
 function qoy(i,r,c){const p=patnis[i],now=performance.now();maydon=qoyib(maydon,p.s,r,c,p.r);patnis[i]=null;ol=null;lampa=null;oxirgi=now;sq.korgan[rej]=1;
  p.s.k.forEach(([a,b],k)=>{const j=(r+a)*n+c+b;qoyilgan[j]=now;toshlar[j]=p.t?.[k]||0});
@@ -198,7 +223,7 @@ function yakun(){if(patnis.every(x=>!x))yangiPatnis();if(rej=='klassik')sq.rek=M
 function qutqar(){band=false;mol=null;strelka();yozuv.push({m:'Strelkani ishlat!',x:n/2,y:1.2,t:performance.now(),k:.85,r:'#ffd21f',uzoq:2});uyg()}
 // Kichiklarda yutqazish yo‘q: joy qolmasa, eng to‘la qatorlar supurib tashlanadi
 function supurgi(){const now=performance.now();let k=0;while(k<2||!yurishBor()){let eng=-1,ev=0;for(let r=0;r<n;r++){const v=maydon.slice(r*n,r*n+n).filter(Boolean).length;if(v>ev)ev=v,eng=r}if(eng<0)break;
-  for(let c=0;c<n;c++){const j=eng*n+c;if(maydon[j])ketgan.push({R:eng,C:c,r:maydon[j],t:now+k*260+c*60});maydon[j]=0}k++}
+  for(let c=0;c<n;c++){const j=eng*n+c;if(maydon[j])ketgan.push({R:eng,C:c,r:maydon[j],t:now+k*260+c*60});maydon[j]=0;toshlar[j]=0}k++}
  yozuv.push({m:'Joy ochildi!',x:n/2,y:n/2,t:now+150,k:.85});[784,659,523,659,784].forEach((f,i)=>ov(f,i*.08,.1,'sine',.2));ayt('Joy ochildi, davom et!');band=false;oxirgi=now;saqla();uyg()}
 const tugma=(a,nom,c)=>`<button class="kub" style="--c:${c}" data-a="${a}">${nom}</button>`;
 const YUL3=`<div class="st">${yulduz(1).repeat(3)}</div>`;
@@ -230,7 +255,7 @@ function kub(g,s,r){const c=RANG[r],e=s*.17,z=s*.012;g.save();g.beginPath();g.ro
 const TOSH=[0,['#ffd21f','M50 6l13 28 31 4-23 21 6 31-27-15-27 15 6-31L6 38l31-4z','M50 20l8 20 20 3'],['#7fe9ff','M28 16h44l22 26-44 48L6 42z','M6 42h88M34 42l16 48 16-48-10-26M34 42l10-26'],['#ff5c93','M50 90Q4 58 8 34 14 10 36 14q10 2 14 14 4-12 14-14 22-4 28 20 4 24-42 56z','M24 36q2-10 12-10'],['#4be37a','M50 6l38 22v44L50 94 12 72V28z','M50 28l19 11v22L50 72 31 61V39zM50 6v22M88 28 69 39M88 72 69 61M50 94V72M12 72l19-11M12 28l19 11'],
  // 5 sovg‘a qutisi, 6 strelka, 7 lampa
  ['#ff4b6a','M10 34h80v18h-6v38H16V52h-6zM50 34Q20 30 24 14 34 2 50 34 66 2 76 14 80 30 50 34z','M50 36v52M16 52h68'],['#ffffff','M50 4l19 22H58v16h16V31l22 19-22 19V58H58v16h11L50 96 31 74h11V58H26v11L4 50l22-19v11h16V26H31z',''],['#ffd21f','M50 6a32 32 0 0 0-19 58q6 5 6 14h26q0-9 6-14A32 32 0 0 0 50 6zM38 84h24v8H38z','M32 36q3-13 15-15']];
-function toshChiz(h,x,y,s,t){const[c,a,b]=TOSH[t];h.save();h.translate(x-s/2,y-s/2);h.scale(s/100,s/100);h.lineJoin=h.lineCap='round';const p=new Path2D(a);h.strokeStyle='#18214f';h.lineWidth=15;h.stroke(p);h.fillStyle=c;h.fill(p);h.strokeStyle='#ffffffc0';h.lineWidth=5;h.stroke(new Path2D(b));h.restore()}
+function toshChiz(h,x,y,s,t){if(t==8)return tuxumChiz(h,x,y,s,0);if(t==9)return jojaChiz(h,x,y,s*1.1);const[c,a,b]=TOSH[t];h.save();h.translate(x-s/2,y-s/2);h.scale(s/100,s/100);h.lineJoin=h.lineCap='round';const p=new Path2D(a);h.strokeStyle='#18214f';h.lineWidth=15;h.stroke(p);h.fillStyle=c;h.fill(p);h.strokeStyle='#ffffffc0';h.lineWidth=5;h.stroke(new Path2D(b));h.restore()}
 const toshRasm=t=>{const c=document.createElement('canvas');c.width=c.height=90;toshChiz(c.getContext('2d'),45,45,78,t);return c};
 function chiz(x,y,s,r,t=0){const k=`${r}|${Math.round(s*D)}|${t}`;let c=sprit[k];if(!c){c=sprit[k]=document.createElement('canvas');const p=Math.max(2,Math.round(s*D)),h=c.getContext('2d');c.width=c.height=p;kub(h,p,r);if(t)toshChiz(h,p/2,p/2,p*.6,t)}g.drawImage(c,x,y,s,s)}
 const shaklChiz=(p,x,y,s)=>p.s.k.forEach(([a,b],i)=>chiz(x+b*s,y+a*s,s,p.r,p.t?.[i]));
@@ -278,6 +303,7 @@ function chizma(now){kadr=0;if($('game').hidden||!W)return;let davom=false;g.set
  // yordamchi qo‘l: birinchi marta yoki kichkintoy uzoq kutib qolsa
  const kutdi=now-oxirgi;if(!ol&&!band&&!mol&&!lampa&&$('end').hidden&&(sq.korgan[rej]?kutdi>8000&&kich:kutdi>900)){maslahat??=maslahatTop();if(maslahat&&patnis[maslahat.i]){davom=true;const m=maslahat,p=patnis[m.i],f=(now%2600)/2600,k=f<.15?0:f<.65?(f-.15)/.5:1,e=k<.5?2*k*k:1-(2-2*k)**2/2,[x0,y0]=uyaJoy(m.i),s=pu+(u-pu)*e,x=x0+(bx+m.c*u-x0)*e,y=y0+(by+m.r*u-y0)*e,o=f>.88?Math.max(0,1-(f-.88)/.12):1;
    g.globalAlpha=o*.8;if(k)shaklChiz(p,x,y,s);g.globalAlpha=o;qol(x+p.s.e*s/2,y+p.s.b*s/2,Math.min(u,64),f<.1?1+(.1-f)*2:1);g.globalAlpha=1}}else maslahat=null;
+ if(tuxumlar.length){davom=true;tuxumSahna(now)}
  // hisobga uchayotgan toshlar
  const oldin=uchqur.length;for(const e of uchqur){davom=true;const f=(now-e.t)/e.uz;if(f<0)continue;const[x,y]=e.n??=nishonJoy(e),k=f*f*(3-2*f);toshChiz(g,e.x+(x-e.x)*k,e.y+(y-e.y)*k-Math.sin(f*Math.PI)*u*.8,u*(.62+.5*Math.sin(f*Math.PI))*(1-.2*f),+e.r)}
  uchqur=uchqur.filter(e=>now-e.t<e.uz);if(uchqur.length<oldin){hisob();ov(1175,0,.12,'sine',.14)}
@@ -333,6 +359,7 @@ function chiqish(){kutish.forEach(clearTimeout);kutish=[];if(rej&&!tugadi)saqla(
 function menyu(){chiqish();korsat('menu');const o=sq.oyin,bor=x=>x?.maydon?.some(Boolean);
  const T=[['klassik','Klassik',bor(o.klassik)&&o.klassik.ochko?`Davom etish: ${o.klassik.ochko}`:sq.rek?`Rekord: ${sq.rek}`:'Ochko yig‘, rekord qil','#ff8a1c'],['sarg','Sarguzasht',sq.bosqich>=BOSQICH?'Rasm to‘liq!':`${sq.bosqich+1}-bosqich`,'#3cc24e'],['kichik','Kichkintoylar','Yulduz yig‘, yutqazish yo‘q','#ffc917']];
  $('rej').innerHTML=T.map(([r,nom,gap,c])=>`<button class="kub" style="--c:${c}" data-r="${r}"><i></i><div><b>${nom}</b><span>${gap}</span></div></button>`).join('');
+ if(sq.joja)$('rej').children[0].querySelector('span').textContent+=` · Jo‘ja: ${sq.joja}`;
  $('rej').querySelectorAll('i').forEach((e,i)=>i?e.append(toshRasm(i==1?2:1)):e.innerHTML=TOJ);$('rej').firstChild.focus({preventScroll:true})}
 function xarita(){chiqish();korsat('xarita');const b=sq.bosqich;$('xgap').textContent=b>=BOSQICH?'Mushuk to‘liq chiqdi! Istagan bosqichni yana o‘yna.':`Toshlarni yig‘, har bosqich rasmning bir bo‘lagini ochadi. ${b} / ${BOSQICH}`;
  const J={};YOL.forEach((x,i)=>J[x.r*8+x.c]=i);$('pix').innerHTML=PIX.flatMap((q,r)=>[...q].map((h,c)=>{const i=J[r*8+c];if(i==null)return'<i></i>';const o=i<b,hoz=i==b;return`<button data-d="${i}" class="kub${hoz?' hoz':''}" ${o||hoz?`style="--c:${hoz?'#3cc24e':PR[h]}"`:'disabled'} aria-label="${i+1}-bosqich${o?', o‘tilgan':hoz?', hozirgi':', yopiq'}">${o?'':i+1}</button>`})).join('');
