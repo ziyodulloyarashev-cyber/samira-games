@@ -1,5 +1,13 @@
 [
  {
+  "id": "mashina",
+  "nom": "Mashinani chiqar",
+  "gap": "Yo‘lni to‘sgan mashinalarni sur, qizil mashinani chiqar!",
+  "belgi": "🚗",
+  "kalit": "kattalar moshina avto park garaj jumboq mantiq rush hour parking samira",
+  "yosh": "k"
+ },
+ {
   "id": "ormon",
   "nom": "Harflar o‘rmoni",
   "gap": "Klaviaturani o‘n barmoq bilan o‘rgan, hayvon do‘stlar yig‘!",
