@@ -4,335 +4,383 @@
   "nom": "Harflar o‘rmoni",
   "gap": "Klaviaturani o‘n barmoq bilan o‘rgan, hayvon do‘stlar yig‘!",
   "belgi": "🌴",
-  "kalit": "klaviatura harf harflar yozish barmoq typing jungle orman ormon tez yozish samira"
+  "kalit": "klaviatura harf harflar yozish barmoq typing jungle orman ormon tez yozish samira",
+  "yosh": "mk"
  },
  {
   "id": "jojalar",
   "nom": "Jo‘jalar yugurishi",
   "gap": "Yaxshi darvozani tanla, to‘da ko‘paysin! 1–11-sinf",
   "belgi": "🐥",
-  "kalit": "joja jojalar yugurish yugur darvoza tulki matematika ona tili ingliz tabiat tarix geografiya savol test sinf samira"
+  "kalit": "joja jojalar yugurish yugur darvoza tulki matematika ona tili ingliz tabiat tarix geografiya savol test sinf samira",
+  "yosh": "m"
  },
  {
   "id": "shashka",
   "nom": "Shashka",
   "gap": "Kompyuterni yoki do‘stingni yut! Kattalarga ham",
   "belgi": "♟️",
-  "kalit": "shashki damka taxta kattalar mantiq checkers ikki kishi samira"
+  "kalit": "shashki damka taxta kattalar mantiq checkers ikki kishi samira",
+  "yosh": "mk"
  },
  {
   "id": "millioner",
   "nom": "Millioner",
   "gap": "15 savolga javob ber, milliongacha yet! Kattalarga ham",
   "belgi": "💰",
-  "kalit": "milliyoner savol viktorina bilim kattalar million pul test samira"
+  "kalit": "milliyoner savol viktorina bilim kattalar million pul test samira",
+  "yosh": "mk"
  },
  {
   "id": "topagon",
   "nom": "Topag‘on",
   "gap": "Yashiringan quyon, narsa va qushlarni lupa bilan top!",
   "belgi": "🔍",
-  "kalit": "yashirin qidir quyon qush narsa lupa find samira"
+  "kalit": "yashirin qidir quyon qush narsa lupa find samira",
+  "yosh": "bmk"
  },
  {
   "id": "bloklar",
   "nom": "Bloklar",
   "gap": "Bloklarni joyla, qatorni to‘ldir, sovg‘ani och!",
   "belgi": "🧱",
-  "kalit": "blok block blast kubik samira"
+  "kalit": "blok block blast kubik samira",
+  "yosh": "bmk"
  },
  {
   "id": "quyish",
   "nom": "Rang quyish",
   "gap": "Bir xil ranglarni bitta shishaga yig‘!",
   "belgi": "🧪",
-  "kalit": "rang suv shisha quyish color mantiq samira"
+  "kalit": "rang suv shisha quyish color mantiq samira",
+  "yosh": "mk"
  },
  {
   "id": "raqamli",
   "nom": "Raqamli bo‘yash",
   "gap": "Raqamga qarab bo‘ya, chiroyli rasm chiqadi",
   "belgi": "🖌️",
-  "kalit": "boyash rasm rang raqam samira"
+  "kalit": "boyash rasm rang raqam samira",
+  "yosh": "mk"
  },
  {
   "id": "gavvos",
   "nom": "G‘avvos",
   "gap": "Dengizga sho‘ng‘i, inglizcha so‘zlarni top!",
   "belgi": "🤿",
-  "kalit": "dengiz ingliz tili soz samira"
+  "kalit": "dengiz ingliz tili soz samira",
+  "yosh": "m"
  },
  {
   "id": "stansiya",
   "nom": "Kosmik stansiya",
   "gap": "Stansiyani ta’mirla, to‘qqiz olamga uch!",
   "belgi": "🛰️",
-  "kalit": "kosmos koinot sayyora raketa fizika astronomiya samira"
+  "kalit": "kosmos koinot sayyora raketa fizika astronomiya samira",
+  "yosh": "m"
  },
  {
   "id": "vaqt",
   "nom": "Vaqt mashinasi",
   "gap": "O‘tmishga uch, adashgan buyumlarni top!",
   "belgi": "⏳",
-  "kalit": "tarix vaqt davr samira"
+  "kalit": "tarix vaqt davr samira",
+  "yosh": "m"
  },
  {
   "id": "izquvar",
   "nom": "Izquvar",
   "gap": "Dalillarni top, gumondorni aniqla, sirni yech!",
   "belgi": "🕵️",
-  "kalit": "mantiq sir dalil detektiv samira"
+  "kalit": "mantiq sir dalil detektiv samira",
+  "yosh": "mk"
  },
  {
   "id": "tana",
   "nom": "Tana ichiga sayohat",
   "gap": "Kichkina kemada a’zolarga yordam ber, mikroblarni yeng!",
   "belgi": "🫀",
-  "kalit": "biologiya odam organ azo yurak mikrob samira"
+  "kalit": "biologiya odam organ azo yurak mikrob samira",
+  "yosh": "m"
  },
  {
   "id": "qala",
   "nom": "Qal’a himoyasi",
   "gap": "Misolni yech, minora qur, maxluqlardan saqla!",
   "belgi": "🏰",
-  "kalit": "qala matematika misol himoya minora samira"
+  "kalit": "qala matematika misol himoya minora samira",
+  "yosh": "m"
  },
  {
   "id": "shahar",
   "nom": "Shahar quruvchi",
   "gap": "Misolni yech, o‘z shahringni qur!",
   "belgi": "🏙️",
-  "kalit": "shahar matematika bino qurilish samira"
+  "kalit": "shahar matematika bino qurilish samira",
+  "yosh": "m"
  },
  {
   "id": "pazl",
   "nom": "Pazl",
   "gap": "Bo‘laklarni joyiga qo‘y, rasmni yig‘!",
   "belgi": "🧸",
-  "kalit": "puzzle pazl rasm bolak yigish bogcha samira"
+  "kalit": "puzzle pazl rasm bolak yigish bogcha samira",
+  "yosh": "b"
  },
  {
   "id": "dunyo-sayohat",
   "nom": "Dunyo sayohati",
   "gap": "Samolyotda uch, davlatlarni top, bayroqlarini yig‘!",
   "belgi": "🌍",
-  "kalit": "davlat bayroq poytaxt xarita geografiya samolyot samira"
+  "kalit": "davlat bayroq poytaxt xarita geografiya samolyot samira",
+  "yosh": "mk"
  },
  {
   "id": "laboratoriya",
   "nom": "Laboratoriya",
   "gap": "Nima bo‘lishini top, keyin tajribani o‘zing qil!",
   "belgi": "🔬",
-  "kalit": "tajriba fizika kimyo biologiya tabiat fan samira"
+  "kalit": "tajriba fizika kimyo biologiya tabiat fan samira",
+  "yosh": "m"
  },
  {
   "id": "soz",
   "nom": "So‘z ovchisi",
   "gap": "Harflar orasidan o‘zbekcha va inglizcha so‘zlarni top",
   "belgi": "🔤",
-  "kalit": "soz harf ingliz lugat topish samira"
+  "kalit": "soz harf ingliz lugat topish samira",
+  "yosh": "m"
  },
  {
   "id": "poyga",
   "nom": "Bilim poygasi",
   "gap": "To‘g‘ri javobli darvozadan o‘t, marraga birinchi yet!",
   "belgi": "🏎️",
-  "kalit": "mashina poyga matematika ingliz rus tili savol samira"
+  "kalit": "mashina poyga matematika ingliz rus tili savol samira",
+  "yosh": "m"
  },
  {
   "id": "choqqi",
   "nom": "Bilim cho‘qqisi",
   "gap": "To‘g‘ri narvondan toqqa chiq, bayroq tik! 1–11-sinf",
   "belgi": "⛰️",
-  "kalit": "tog cho‘qqi ona tili tabiat geografiya tarix savol test sinf samira"
+  "kalit": "tog cho‘qqi ona tili tabiat geografiya tarix savol test sinf samira",
+  "yosh": "m"
  },
  {
   "id": "ilon",
   "nom": "Bilimdon ilon",
   "gap": "Ilonni to‘g‘ri javobga olib bor! 1–11-sinf, 3 ta fan",
   "belgi": "🐍",
-  "kalit": "ilon matematika ingliz rus tili savol test sinf samira"
+  "kalit": "ilon matematika ingliz rus tili savol test sinf samira",
+  "yosh": "m"
  },
  {
   "id": "koprik",
   "nom": "Ko‘prik qurish",
   "gap": "Daryoni o‘lcha, taxtalarni ulab ko‘prik qur!",
   "belgi": "🌉",
-  "kalit": "kopri daryo taxta uzunlik olchash qoshish matematika quruvchi samira"
+  "kalit": "kopri daryo taxta uzunlik olchash qoshish matematika quruvchi samira",
+  "yosh": "m"
  },
  {
   "id": "sayohat",
   "nom": "O‘zbekiston bo‘ylab sayohat",
   "gap": "Shaharni xaritadan, mashhur joyni rasmdan top!",
   "belgi": "🗺️",
-  "kalit": "ozbekiston xarita shahar viloyat samarqand buxoro xiva toshkent geografiya samira"
+  "kalit": "ozbekiston xarita shahar viloyat samarqand buxoro xiva toshkent geografiya samira",
+  "yosh": "m"
  },
  {
   "id": "yozish",
   "nom": "Tez yozish",
   "gap": "Harflarni top, raketani sayyoralarga uchir!",
   "belgi": "⌨️",
-  "kalit": "klaviatura harf raketa yozuv kompyuter samira"
+  "kalit": "klaviatura harf raketa yozuv kompyuter samira",
+  "yosh": "mk"
  },
  {
   "id": "buyruq",
   "nom": "Robotga buyruq",
   "gap": "Buyruqlarni ketma-ket qo‘y, robot manzilga borsin!",
   "belgi": "🤖",
-  "kalit": "robot dasturlash kod buyruq strelka samira"
+  "kalit": "robot dasturlash kod buyruq strelka samira",
+  "yosh": "bm"
  },
  {
   "id": "musiqa",
   "nom": "Musiqa",
   "gap": "Kuyni tingla, pianinoda takrorla!",
   "belgi": "🎹",
-  "kalit": "pianino kuy qoshiq nota samira"
+  "kalit": "pianino kuy qoshiq nota samira",
+  "yosh": "bm"
  },
  {
   "id": "ferma",
   "nom": "Ferma",
   "gap": "Ekin ek, hosil yig‘, hayvonlarni boq!",
   "belgi": "🐄",
-  "kalit": "hayvon ekin sigir tovuq hosil bogdorchilik samira"
+  "kalit": "hayvon ekin sigir tovuq hosil bogdorchilik samira",
+  "yosh": "b"
  },
  {
   "id": "mantiq",
   "nom": "Mantiq",
   "gap": "Jumboqlarni yech, kalitlarni yig‘, xazinani och!",
   "belgi": "🧩",
-  "kalit": "jumboq topishmoq bosh qotirma aql samira"
+  "kalit": "jumboq topishmoq bosh qotirma aql samira",
+  "yosh": "bm"
  },
  {
   "id": "yol",
   "nom": "Yo‘l qoidasi",
   "gap": "Ko‘chadan to‘g‘ri o‘t, belgilarni tani",
   "belgi": "🚦",
-  "kalit": "yol mashina svetofor belgi kocha samira"
+  "kalit": "yol mashina svetofor belgi kocha samira",
+  "yosh": "bm"
  },
  {
   "id": "soglom",
   "nom": "Sog‘lom bola",
   "gap": "Tish va qo‘lingni yuv, mikroblarni yeng!",
   "belgi": "🦷",
-  "kalit": "soglom tish qol yuvish ovqat mikrob salomatlik samira"
+  "kalit": "soglom tish qol yuvish ovqat mikrob salomatlik samira",
+  "yosh": "b"
  },
  {
   "id": "oqish",
   "nom": "O‘qishni o‘rganamiz",
   "gap": "Harflardan so‘z yig‘, poyezd ovoz chiqarib o‘qiydi",
   "belgi": "📖",
-  "kalit": "oqish harf alifbo kitob soz ovoz samira"
+  "kalit": "oqish harf alifbo kitob soz ovoz samira",
+  "yosh": "b"
  },
  {
   "id": "soat",
   "nom": "Soat",
   "gap": "Soatni o‘qi, strelkasini to‘g‘rila",
   "belgi": "⏰",
-  "kalit": "vaqt soat kun tartibi samira"
+  "kalit": "vaqt soat kun tartibi samira",
+  "yosh": "bm"
  },
  {
   "id": "darslik-labirinti",
   "nom": "Darslik labirinti",
   "gap": "Maxluqdan qoch, bossni yeng! 1–10-sinf darsligi bo‘yicha",
   "belgi": "👾",
-  "kalit": "matematika hisob sinf maktab kitob maxluq boss algebra geometriya samira"
+  "kalit": "matematika hisob sinf maktab kitob maxluq boss algebra geometriya samira",
+  "yosh": "m"
  },
  {
   "id": "",
   "nom": "Ranglar",
   "gap": "Ranglarni top",
   "belgi": "🌈",
-  "kalit": "rang samira"
+  "kalit": "rang samira",
+  "yosh": "b"
  },
  {
   "id": "uy",
   "nom": "Home",
   "gap": "Uyni yig‘ishtir, pilesos qil, ko‘chani supur",
   "belgi": "🏠",
-  "kalit": "uy tozalash samira"
+  "kalit": "uy tozalash samira",
+  "yosh": "b"
  },
  {
   "id": "bekinmachoq",
   "nom": "Bekinmachoq",
   "gap": "Do‘stlar yashirindi, ularni top",
   "belgi": "🙈",
-  "kalit": "berkinmachoq samira"
+  "kalit": "berkinmachoq samira",
+  "yosh": "b"
  },
  {
   "id": "rasm",
   "nom": "Rasm chizish",
   "gap": "Raqamga qarab bo‘ya yoki o‘zing chiz",
   "belgi": "🎨",
-  "kalit": "rang boyash chizadi samira"
+  "kalit": "rang boyash chizadi samira",
+  "yosh": "b"
  },
  {
   "id": "oshxona",
   "nom": "Oshxona",
   "gap": "Mehmonni kut, taom pishir, hisobini ol",
   "belgi": "🍲",
-  "kalit": "ovqat taom restoran samira"
+  "kalit": "ovqat taom restoran samira",
+  "yosh": "b"
  },
  {
   "id": "moda",
   "nom": "Moda",
   "gap": "Samirani kiyintir, naqshini o‘zing bo‘ya",
   "belgi": "👗",
-  "kalit": "kiyim koylak samira"
+  "kalit": "kiyim koylak samira",
+  "yosh": "b"
  },
  {
   "id": "dokon",
   "nom": "Do‘kon",
   "gap": "Sanab ber, pulini hisobla, qaytimini ber",
   "belgi": "🛒",
-  "kalit": "pul hisob matematika magazin samira"
+  "kalit": "pul hisob matematika magazin samira",
+  "yosh": "bm"
  },
  {
   "id": "xotira",
   "nom": "Xotira",
   "gap": "Bir xil ikkita kartani eslab top",
   "belgi": "🃏",
-  "kalit": "karta rasm samira"
+  "kalit": "karta rasm samira",
+  "yosh": "bmk"
  },
  {
   "id": "yangi-yil",
   "nom": "Yangi yil",
   "gap": "Sovg‘alarni top, archani beza",
   "belgi": "🎄",
-  "kalit": "archa qor sovga samira"
+  "kalit": "archa qor sovga samira",
+  "yosh": "b"
  },
  {
   "id": "bilim-jangi",
   "nom": "Bilim jangi",
   "gap": "Ikki o‘quvchi bellashadi: kim tez va to‘g‘ri topadi?",
   "belgi": "⚡",
-  "kalit": "matematika hisob ingliz rus arab olimpiada test samira"
+  "kalit": "matematika hisob ingliz rus arab olimpiada test samira",
+  "yosh": "m"
  },
  {
   "id": "samira-labirinti",
   "nom": "Labirint",
   "gap": "To‘g‘ri javobli yo‘lni tanla, bosqichdan bosqichga o‘t",
   "belgi": "🧭",
-  "kalit": "matematika hisob ingliz rus arab labirinti samira"
+  "kalit": "matematika hisob ingliz rus arab labirinti samira",
+  "yosh": "m"
  },
  {
   "id": "bilimdon-samira",
   "nom": "Bilimdon",
   "gap": "Misol yech, yulduz yig‘, raketada uch",
   "belgi": "🚀",
-  "kalit": "matematika hisob robot raqam samira"
+  "kalit": "matematika hisob robot raqam samira",
+  "yosh": "m"
  },
  {
   "id": "olimpiada-labirinti",
   "nom": "Olimpiada",
   "gap": "Qiyinroq savollar, medal va kubok",
   "belgi": "🏆",
-  "kalit": "matematika ingliz labirinti samira"
+  "kalit": "matematika ingliz labirinti samira",
+  "yosh": "m"
  },
  {
   "id": "samira-quest",
   "nom": "Quest",
   "gap": "Mushuk bilan sarguzasht: sakra va o‘rgan",
   "belgi": "🐱",
-  "kalit": "ingliz rus arab matematika harf samira"
+  "kalit": "ingliz rus arab matematika harf samira",
+  "yosh": "m"
  }
 ]
