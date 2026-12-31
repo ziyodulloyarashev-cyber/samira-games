@@ -2,26 +2,26 @@
  {
   "id": "sudoku",
   "nom": "Sudoku bog‘i",
-  "gap": "Mevalarni ek, tulkidan o‘zib ket! Kattalarga ham",
+  "gap": "Mevalarni ek, tulkidan o‘zib ket!",
   "belgi": "🥕",
   "kalit": "sudoko raqam meva bog quyoncha tulki jumboq mantiq kattalar matematika katak samira",
-  "yosh": "mk"
+  "yosh": "k"
  },
  {
   "id": "penalti",
   "nom": "Penalti",
-  "gap": "Darvozabonni alda, gol ur! Kattalarga ham",
+  "gap": "Darvozabonni alda, gol ur!",
   "belgi": "⚽",
-  "kalit": "futbol top darvoza darvozabon gol sport kattalar football penalty samira",
-  "yosh": "mk"
+  "kalit": "futbol top darvoza darvozabon gol sport football penalty samira",
+  "yosh": "m"
  },
  {
   "id": "minora",
   "nom": "Baland minora",
   "gap": "Qavatlarni ustma-ust tashla, osmongacha qur!",
   "belgi": "🏗️",
-  "kalit": "bino uy qavat kran qurish baland tower bloxx kattalar hayvon samira",
-  "yosh": "bmk"
+  "kalit": "bino uy qavat kran qurish baland tower bloxx hayvon samira",
+  "yosh": "b"
  },
  {
   "id": "ormon",
@@ -29,7 +29,7 @@
   "gap": "Klaviaturani o‘n barmoq bilan o‘rgan, hayvon do‘stlar yig‘!",
   "belgi": "🌴",
   "kalit": "klaviatura harf harflar yozish barmoq typing jungle orman ormon tez yozish samira",
-  "yosh": "mk"
+  "yosh": "m"
  },
  {
   "id": "jojalar",
@@ -42,50 +42,50 @@
  {
   "id": "shashka",
   "nom": "Shashka",
-  "gap": "Kompyuterni yoki do‘stingni yut! Kattalarga ham",
+  "gap": "Kompyuterni yoki do‘stingni yut!",
   "belgi": "♟️",
   "kalit": "shashki damka taxta kattalar mantiq checkers ikki kishi samira",
-  "yosh": "mk"
+  "yosh": "k"
  },
  {
   "id": "millioner",
   "nom": "Millioner",
-  "gap": "15 savolga javob ber, milliongacha yet! Kattalarga ham",
+  "gap": "15 savolga javob ber, milliongacha yet!",
   "belgi": "💰",
   "kalit": "milliyoner savol viktorina bilim kattalar million pul test samira",
-  "yosh": "mk"
+  "yosh": "k"
  },
  {
   "id": "topagon",
   "nom": "Topag‘on",
   "gap": "Yashiringan quyon, narsa va qushlarni lupa bilan top!",
   "belgi": "🔍",
-  "kalit": "yashirin qidir quyon qush narsa lupa find samira",
-  "yosh": "bmk"
+  "kalit": "kattalar yashirin qidir quyon qush narsa lupa find samira",
+  "yosh": "k"
  },
  {
   "id": "bloklar",
   "nom": "Bloklar",
   "gap": "Bloklarni joyla, qatorni to‘ldir, sovg‘ani och!",
   "belgi": "🧱",
-  "kalit": "blok block blast kubik samira",
-  "yosh": "bmk"
+  "kalit": "kattalar blok block blast kubik samira",
+  "yosh": "k"
  },
  {
   "id": "quyish",
   "nom": "Rang quyish",
   "gap": "Bir xil ranglarni bitta shishaga yig‘!",
   "belgi": "🧪",
-  "kalit": "rang suv shisha quyish color mantiq samira",
-  "yosh": "mk"
+  "kalit": "kattalar rang suv shisha quyish color mantiq samira",
+  "yosh": "k"
  },
  {
   "id": "raqamli",
   "nom": "Raqamli bo‘yash",
   "gap": "Raqamga qarab bo‘ya, chiroyli rasm chiqadi",
   "belgi": "🖌️",
-  "kalit": "boyash rasm rang raqam samira",
-  "yosh": "mk"
+  "kalit": "kattalar boyash rasm rang raqam samira",
+  "yosh": "k"
  },
  {
   "id": "gavvos",
@@ -117,7 +117,7 @@
   "gap": "Dalillarni top, gumondorni aniqla, sirni yech!",
   "belgi": "🕵️",
   "kalit": "mantiq sir dalil detektiv samira",
-  "yosh": "mk"
+  "yosh": "m"
  },
  {
   "id": "tana",
@@ -157,7 +157,7 @@
   "gap": "Samolyotda uch, davlatlarni top, bayroqlarini yig‘!",
   "belgi": "🌍",
   "kalit": "davlat bayroq poytaxt xarita geografiya samolyot samira",
-  "yosh": "mk"
+  "yosh": "m"
  },
  {
   "id": "laboratoriya",
@@ -221,7 +221,7 @@
   "gap": "Harflarni top, raketani sayyoralarga uchir!",
   "belgi": "⌨️",
   "kalit": "klaviatura harf raketa yozuv kompyuter samira",
-  "yosh": "mk"
+  "yosh": "m"
  },
  {
   "id": "buyruq",
@@ -229,7 +229,7 @@
   "gap": "Buyruqlarni ketma-ket qo‘y, robot manzilga borsin!",
   "belgi": "🤖",
   "kalit": "robot dasturlash kod buyruq strelka samira",
-  "yosh": "bm"
+  "yosh": "m"
  },
  {
   "id": "musiqa",
@@ -237,7 +237,7 @@
   "gap": "Kuyni tingla, pianinoda takrorla!",
   "belgi": "🎹",
   "kalit": "pianino kuy qoshiq nota samira",
-  "yosh": "bm"
+  "yosh": "b"
  },
  {
   "id": "ferma",
@@ -253,7 +253,7 @@
   "gap": "Jumboqlarni yech, kalitlarni yig‘, xazinani och!",
   "belgi": "🧩",
   "kalit": "jumboq topishmoq bosh qotirma aql samira",
-  "yosh": "bm"
+  "yosh": "m"
  },
  {
   "id": "yol",
@@ -261,7 +261,7 @@
   "gap": "Ko‘chadan to‘g‘ri o‘t, belgilarni tani",
   "belgi": "🚦",
   "kalit": "yol mashina svetofor belgi kocha samira",
-  "yosh": "bm"
+  "yosh": "b"
  },
  {
   "id": "soglom",
@@ -285,7 +285,7 @@
   "gap": "Soatni o‘qi, strelkasini to‘g‘rila",
   "belgi": "⏰",
   "kalit": "vaqt soat kun tartibi samira",
-  "yosh": "bm"
+  "yosh": "m"
  },
  {
   "id": "darslik-labirinti",
@@ -349,7 +349,7 @@
   "gap": "Sanab ber, pulini hisobla, qaytimini ber",
   "belgi": "🛒",
   "kalit": "pul hisob matematika magazin samira",
-  "yosh": "bm"
+  "yosh": "b"
  },
  {
   "id": "xotira",
@@ -357,7 +357,7 @@
   "gap": "Bir xil ikkita kartani eslab top",
   "belgi": "🃏",
   "kalit": "karta rasm samira",
-  "yosh": "bmk"
+  "yosh": "b"
  },
  {
   "id": "yangi-yil",
