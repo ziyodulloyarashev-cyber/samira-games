@@ -1,5 +1,12 @@
 [
  {
+  "id": "ormon",
+  "nom": "Harflar o‘rmoni",
+  "gap": "Klaviaturani o‘n barmoq bilan o‘rgan, hayvon do‘stlar yig‘!",
+  "belgi": "🌴",
+  "kalit": "klaviatura harf harflar yozish barmoq typing jungle orman ormon tez yozish samira"
+ },
+ {
   "id": "jojalar",
   "nom": "Jo‘jalar yugurishi",
   "gap": "Yaxshi darvozani tanla, to‘da ko‘paysin! 1–11-sinf",
