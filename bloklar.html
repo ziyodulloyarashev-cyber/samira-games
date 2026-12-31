@@ -75,7 +75,7 @@ const kam=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const yasa=s=>{const k=[];s.split('/').forEach((q,r)=>[...q].forEach((h,c)=>h=='x'&&k.push([r,c])));return{k,b:Math.max(...k.map(a=>a[0]))+1,e:Math.max(...k.map(a=>a[1]))+1}};
 const aylan=s=>{const q=s.split('/'),o=[];for(let c=0;c<q[0].length;c++)o.push(q.map(r=>r[c]).reverse().join(''));return o.join('/')};
 const oila=(s,ogir,kozgu)=>{const t=new Set();for(let a of kozgu?[s,s.split('/').map(q=>[...q].reverse().join('')).join('/')]:[s])for(let i=0;i<4;i++){t.add(a);a=aylan(a)}return{ogir,t:[...t].map(yasa)}};
-const KATTA=[oila('x',.5),oila('xx',1.6),oila('xxx',2.6),oila('xxxx',2.4),oila('xxxxx',1.6),oila('xx/xx',2.8),oila('xxx/xxx',1.9),oila('xxx/xxx/xxx',1.2),oila('xx/x.',2),oila('xxx/x..',3,1),oila('xxx/.x.',2.2),oila('.xx/xx.',1.6,1),oila('xxx/x../x..',1.8),oila('.x/x.',.7)];
+const KATTA=[oila('x',1),oila('xx',2.6),oila('xxx',2.6),oila('xxxx',2.4),oila('xxxxx',.5),oila('xx/xx',3),oila('xxx/xxx',1),oila('xxx/xxx/xxx',.25),oila('xx/x.',3),oila('xxx/x..',2.4,1),oila('xxx/.x.',1.6),oila('.xx/xx.',.9,1),oila('xxx/x../x..',.5),oila('.x/x.',.7)];
 const REJ={
  kichik:{n:6,oila:[oila('x',2),oila('xx',4),oila('xxx',4),oila('xx/xx',3),oila('xx/x.',4),oila('xxx/x..',1,1)]},
  klassik:{n:8,oila:KATTA},
@@ -104,19 +104,19 @@ function yechim(m,uch){let qadam=0;const yur=(m,qol)=>{if(!qol.length)return 0;i
   for(let i=0;i<qol.length;i++){const s=qol[i];const js=joylar(m,s).map(([r,c])=>baho(m,s,r,c)).sort((a,b)=>b[0]-a[0]).slice(0,7);
    for(const[,t,y]of js){const z=yur(t.son?tozala(y,t):y,qol.filter((_,j)=>j!=i));if(z>=0)return z+t.son}}return -1};
  return yur(m,uch)}
-const qiyinlik=()=>rej=='klassik'?Math.min(1,ochko/4000):rej=='sarg'?daraja/BOSQICH*.9:0;
+const qiyinlik=()=>rej=='klassik'?Math.min(.5,ochko/20000):rej=='sarg'?daraja/BOSQICH*.4:0;
 function tanla(){const O=REJ[rej].oila,q=qiyinlik();
  const og=O.map(o=>o.ogir*(o.t[0].k.length>=5?1+q*.7:o.t[0].k.length<=2?1-q*.4:1));let x=Math.random()*og.reduce((a,b)=>a+b);
  const o=O.find((_,i)=>(x-=og[i])<0)||O[1];return o.t[rnd(o.t.length)]}
 /* Maydonni butunlay bo‘shatadigan uchlikni topadi: hamma to‘la katakni yopadigan qator va ustunlar tanlanadi,
-   ulardagi bo‘sh joy ko‘pi bilan uchta shaklga bo‘linadi. Javob: [{s,j:[qator,ustun]}...] yoki null */
-function rejaTop(m){const qop=[],bor=new Set();let q=0;const yop=(Q,U)=>{if(++q>3000||Q.length+U.length>7)return;const j=m.findIndex((x,j)=>x&&!Q.includes(j/n|0)&&!U.includes(j%n));
-  if(j<0){const k=[...Q].sort()+'|'+[...U].sort();if(bor.has(k))return;bor.add(k);const b=[];for(let i=0;i<n*n;i++)if(!m[i]&&(Q.includes(i/n|0)||U.includes(i%n)))b.push(i);if(b.length<=(n==6?12:27))qop.push(b);return}
+   ulardagi bo‘sh joy ko‘pi bilan `nechta` shaklga bo‘linadi. Javob: qo‘yish tartibida [{s,j:[qator,ustun]}...] yoki null */
+function rejaTop(m,nechta=3,joy=n==6?12:27){const qop=[],bor=new Set(),tugash=performance.now()+(nechta>3?40:25);let q=0;const yop=(Q,U)=>{if(++q>1500||Q.length+U.length>7)return;const j=m.findIndex((x,j)=>x&&!Q.includes(j/n|0)&&!U.includes(j%n));
+  if(j<0){const k=[...Q].sort()+'|'+[...U].sort();if(bor.has(k))return;bor.add(k);const b=[];for(let i=0;i<n*n;i++)if(!m[i]&&(Q.includes(i/n|0)||U.includes(i%n)))b.push(i);if(b.length<=joy)qop.push(b);return}
   if(Q.length+U.length<7){yop([...Q,j/n|0],U);yop(Q,[...U,j%n])}};yop([],[]);
- const O=mix(REJ[rej].oila.flatMap(o=>o.t));let qadam=0;
+ const O=mix(REJ[rej].oila.flatMap(o=>o.t)).sort((a,b)=>nechta>3?b.k.length-a.k.length:0);let qadam=0;
  for(const b of qop.sort((a,b)=>a.length-b.length).slice(0,80)){const S=new Set(b);
-  const bol=(S,ol)=>{if(!S.size)return rejaTartib(m,ol)?ol:null;if(ol.length>2||++qadam>6000)return null;const f=Math.min(...S),r=f/n|0,c=f%n;
-   for(const s of O){if(s.k.length>S.size||ol.length==2&&s.k.length!=S.size)continue;const[a0,b0]=s.k[0],R=r-a0,C=c-b0;if(R<0||C<0||R+s.b>n||C+s.e>n)continue;const y=s.k.map(([a,b])=>(R+a)*n+C+b);if(!y.every(i=>S.has(i)))continue;
+  const bol=(S,ol)=>{if(!S.size)return rejaTartib(m,ol);if(ol.length>=nechta||++qadam>6000||performance.now()>tugash)return null;const f=Math.min(...S),r=f/n|0,c=f%n;
+   for(const s of O){if(s.k.length>S.size||ol.length==nechta-1&&s.k.length!=S.size)continue;const[a0,b0]=s.k[0],R=r-a0,C=c-b0;if(R<0||C<0||R+s.b>n||C+s.e>n)continue;const y=s.k.map(([a,b])=>(R+a)*n+C+b);if(!y.every(i=>S.has(i)))continue;
     const T=new Set(S);y.forEach(i=>T.delete(i));const z=bol(T,[...ol,{s,j:[R,C]}]);if(z)return z}return null};
   const z=bol(S,[]);if(z)return z}return null}
 // Rejadagi bloklarni qaysi tartibda qo‘ysa maydon bo‘shaydi? Tartibni qaytaradi
@@ -128,14 +128,16 @@ function boshNaqsh(){toshlar=Array(n*n).fill(0);const O=REJ[rej].oila.slice(1).f
   if(P.length<3||toliq(m).son||!rejaTartib(m,P))continue;maydon=m;const R=mix([1,2,3,4,5,6,7]);patnis=mix(P).map((p,i)=>({...p,r:R[i],t:{}}));kelgan=performance.now();rejaAyt();return}
  [maydon,toshlar]=naqsh(3,[]);yangiPatnis()}
 const rejaAyt=()=>yozuv.push({m:'Hammasini yo‘qotsa bo‘ladi!',x:n/2,y:n-.6,t:performance.now()+700,k:.62,r:'#7dff9a',uzoq:2});
-// Doim yechimi bor uchlik beriladi. Ba’zida qator portlatadigani tanlanadi: qiyinlashgan sari kamroq
-function yangiPatnis(tortli){const yordam=rej=='kichik'?.8:.55-.3*qiyinlik();let eng=null,ev=-1,topildi=0;const necha=Math.random()<yordam?5:1;
- for(let i=0;i<40&&topildi<necha;i++){const u=[tanla(),tanla(),tanla()],v=yechim(maydon,u);if(v<0)continue;topildi++;if(v>ev)ev=v,eng=u}
+// Shu uchlikni yaxshi qo‘yganda maydon qanchalik band qoladi: bloklar soni va ular yoyilgan qatorlar (kam bo‘lsa yaxshi)
+function qoladi(m,uch){let eng=99;for(let k=0;k<3;k++){let y=m;for(let i=0;i<3&&y;i++){const s=uch[(i+k)%3];let z=null,ev=-1;for(const[r,c]of joylar(y,s)){const b=baho(y,s,r,c);if(b[0]>ev)ev=b[0],z=b}y=z&&(z[1].son?tozala(z[2],z[1]):z[2])}if(!y)continue;const Q=new Set(),U=new Set();let v=0;y.forEach((x,j)=>{if(x){v++;Q.add(j/n|0);U.add(j%n)}});eng=Math.min(eng,v+2*Math.min(Q.size,U.size))}return eng}
+/* O‘yin oson bo‘lsin: 1) uch blokda hammasini yo‘qotsa bo‘lsa, shunisi beriladi; 2) bo‘lmasa olti blokda (ikki patnisda) yo‘qotadigan
+   yo‘lning boshi; 3) bo‘lmasa bo‘shliqlarga eng mos, maydonni eng ko‘p kamaytiradigan uchlik. Doim qo‘yib bo‘ladi */
+function yangiPatnis(tortli){let eng=null,ev=99,joyi=[],reja=null;const bor=maydon.some(Boolean);
+ if(!tortli&&bor){reja=rejaTop(maydon);const y=reja||rejaTop(maydon,6,n==6?20:42);if(y){eng=y.slice(0,3).map(p=>p.s);joyi=y.slice(0,3).map(p=>p.j);while(eng.length<3)eng.push(yasa(rnd(2)?'x':'xx'))}}
+ if(!eng)for(let i=0,k=0;i<60&&k<20;i++){const u=[tanla(),tanla(),tanla()],v=qoladi(maydon,u);if(v==99)continue;k++;if(v<ev)ev=v,eng=u}
  if(!eng){const bir=yasa('x');eng=[bir,bir,bir]}
- // vaqti-vaqti bilan maydonni butunlay bo‘shatadigan uchlik keladi, yoniga tasodifiy blok qo‘shilishi mumkin
- const reja=maydon.some(Boolean)&&Math.random()<(rej=='kichik'?.5:.9)?rejaTop(maydon):null;let joyi=[];if(reja){eng=reja.map(p=>p.s);joyi=reja.map(p=>p.j);while(eng.length<3)eng.push(tanla())}
  if(tortli){const T=mix(REJ[rej].oila.filter(o=>o.t[0].k.length==4).map(o=>o.t[rnd(o.t.length)]));eng=[yasa('xx/xx'),T[0],T[1]??T[0]]} // hamma blok yo‘q bo‘lgach: to‘rttali bloklar
- const r=mix([1,2,3,4,5,6,7]);patnis=mix(eng.map((s,i)=>({s,r:r[i],t:{},j:joyi[i]})));if(reja)rejaAyt();
+ const r=mix([1,2,3,4,5,6,7]);patnis=mix(eng.map((s,i)=>({s,r:r[i],t:{},j:joyi[i],o:i})));if(reja)rejaAyt();
  // sarguzashtda bloklar ichida hali kerak bo‘lgan toshlar keladi
  if(rej=='sarg'){const tur=Object.keys(kerak).filter(k=>kerak[k]>0);if(tur.length)for(const p of patnis)if(Math.random()<.8){const k=mix(p.s.k.map((_,i)=>i)).slice(0,p.s.k.length>3?2:1),x=+tur[rnd(tur.length)];k.forEach(i=>p.t[i]=x)}}
  if(Math.random()<.45){const p=patnis[rnd(3)],i=rnd(p.s.k.length);p.t[i]??=5} // sovg‘a qutisi
@@ -156,7 +158,7 @@ function strelka(){if(band)return;if(mol){mol=null;asbobChiz();uyg();return}if(!
  oxirgi=performance.now();ov(700,0,.08);ayt('Strelka: joyni tanla va OK bos');asbobChiz();uyg()}
 function otish(){const{r,c}=mol,yo=[];for(let j=0;j<n*n;j++)if(maydon[j]&&((j/n|0)==r||j%n==c))yo.push(j);if(!yo.length){xato();return}
  const now=performance.now();mol=null;sq.asbob.s--;oxirgi=now;silkin=now;nur.push({q:r,t:now,r:5},{c,t:now,r:5});tergash(yo,[r+.5,c+.5],0);for(const j of yo)maydon[j]=0;ochko+=yo.length;if(rej=='klassik')yozuv.push({m:'+'+yo.length,x:c+.5,y:r+.5,t:now+80,k:.7});
- [880,660,440].forEach((f,i)=>ov(f,i*.05,.12,'sawtooth',.07));tan=patnis.findIndex(Boolean);yakun()}
+ [880,660,440].forEach((f,i)=>ov(f,i*.05,.12,'sawtooth',.07));tan=patnis.findIndex(Boolean);yakun(1)}
 // Portlagan kataklar: tosh hisobga uchadi, sovg‘a qutisi ochiladi
 function tergash(kat,o,rang){const now=performance.now();for(const j of kat){const R=j/n|0,C=j%n,kech=Math.hypot(R+.5-o[0],C+.5-o[1])*42,t=toshlar[j];ketgan.push({R,C,r:rang||maydon[j],t:now+60+kech});toshlar[j]=0;
   if(t==5){const k=Math.random()<.5?'s':'l';sq.asbob[k]++;uchir(j,k=='s'?6:7,250+kech,1000);yozuv.push({m:k=='s'?'Sovg‘a: strelka!':'Sovg‘a: lampa!',x:n/2,y:n-1.4,t:now+350,k:.85,r:'#ffd21f',uzoq:1.4});[988,1319,1568].forEach((f,i)=>ov(f,.35+i*.08,.18,'sine',.15))}
@@ -213,13 +215,15 @@ function qoy(i,r,c){const p=patnis[i],now=performance.now();maydon=qoyib(maydon,
   ayt(`${t.son} ta qator portladi${kombo>1?', kombo '+kombo:''}!`);
  }else{bosh++;if(bosh>=3)kombo=0}
  ochko+=qosh;if(rej=='klassik'&&eskiRek&&ochko>eskiRek&&!rekUrdi){rekUrdi=true;yozuv.push({m:'Yangi rekord!',x:n/2,y:n-1.2,t:now+700,k:.85,r:'#ffd21f'});sochiq(60);[659,784,1047].forEach((f,i)=>ov(f,.5+i*.1,.2))}
- if(patnis.every(x=>!x))yangiPatnis();tan=patnis[i]?i:patnis.findIndex(Boolean);yakun()}
+ if(patnis.every(x=>!x))yangiPatnis();tan=patnis[i]?i:patnis.findIndex(Boolean);yakun(t.son)}
+// Portlashdan keyin juda oz blok qolsa (6 tagacha, kichkintoylarda 4 tagacha), ular ham o‘zi portlaydi: hammasini yo‘q qilish osonlashadi
+function ozQoldi(){const yo=[];maydon.forEach((x,j)=>x&&yo.push(j));if(!yo.length||yo.length>(n==6?4:6))return;tergash(yo,[n/2,n/2],0);for(const e of ketgan.slice(-yo.length))e.t+=260;for(const j of yo)maydon[j]=0;ov(988,.4,.15,'sine',.16)}
 // Maydon bo‘m-bo‘sh: hamma bloklar boshqa ko‘rinishga o‘tadi (tuxum, lego, yaltiroq) va uchta to‘rt katakli blok chiqadi
 function topToza(){const now=performance.now();korinish=(korinish+1)%KOR.length;if(rej=='klassik')ochko+=300;yangiPatnis(true);tan=0;lampa=null;almash=now+500;kelgan=now+900;yozuv=[];
  yozuv.push({m:rej=='klassik'?'Hammasi yo‘q! +300':'Hammasi yo‘q bo‘ldi!',x:n/2,y:n*.2,t:now+250,k:.95,r:'#ffd21f',uzoq:1.9},{m:KOR[korinish][0]+' bloklar!',x:n/2,y:n*.9,t:now+800,k:.95,uzoq:1.7});
  keyin(()=>{korin=korinish;sochiq(90)},500);[523,659,784,1047,1319,1568].forEach((f,i)=>ov(f,.3+i*.09,.2,'triangle',.18));ayt('Hammasi yo‘q bo‘ldi! Endi '+KOR[korinish][0].toLowerCase()+' bloklar')}
 // Har yurishdan keyin: yutdimi, joy qoldimi
-function yakun(){if(!maydon.some(Boolean))topToza();
+function yakun(portladi){if(portladi)ozQoldi();if(!maydon.some(Boolean))topToza();
  if(patnis.every(x=>!x))yangiPatnis();if(rej=='klassik')sq.rek=Math.max(sq.rek,ochko);hisob();
  if(rej=='kichik'&&yulduzlar>=YUL||rej=='sarg'&&Object.values(kerak).every(x=>x<=0)){tugadi=true;band=true;if(rej=='sarg')sq.bosqich=Math.max(sq.bosqich,daraja+1);keyin(yutuq,1500)}
  else if(!yurishBor()){band=true;if(sq.asbob.s)keyin(qutqar,900);else if(rej=='kichik')keyin(supurgi,700);else{tugadi=true;ayt('Joy qolmadi');keyin(tamom,650)}}
@@ -281,7 +285,7 @@ function nishon(){if(!ol)return null;const s=patnis[ol.i].s;if(ol.klav)return si
  const c=(ol.x-bx)/u,r=(ol.y-by)/u;let eng=null,ev=rej=='kichik'?1.1:.86;for(let R=Math.floor(r)-1;R<=r+2;R++)for(let C=Math.floor(c)-1;C<=c+2;C++){const d=Math.hypot(R-r,C-c);if(d<ev&&sigadi(maydon,s,R,C))ev=d,eng=[R,C]}return eng}
 let maslahat=null;
 function maslahatTop(){let e=null,ev=-1;patnis.forEach((p,i)=>{if(p)for(const[r,c]of joylar(maydon,p.s)){const v=baho(maydon,p.s,r,c)[0];if(v>ev)ev=v,e={i,r,c}}});return e}
-const rejaYur=()=>{const y=rejaTartib(maydon,patnis.filter(p=>p?.j));return y?.length?{i:patnis.indexOf(y[0]),r:y[0].j[0],c:y[0].j[1]}:null};
+const rejaYur=()=>{const y=rejaTartib(maydon,patnis.filter(p=>p?.j)),p=y?.[0]||patnis.filter(p=>p?.j).sort((a,b)=>a.o-b.o).find(p=>sigadi(maydon,p.s,...p.j));return p?{i:patnis.indexOf(p),r:p.j[0],c:p.j[1]}:null};
 let kadr=0;const uyg=()=>{if(!kadr)kadr=requestAnimationFrame(chizma)};
 function chizma(now){kadr=0;if($('game').hidden||!W)return;let davom=false;g.setTransform(D,0,0,D,0,0);g.clearRect(0,0,W,H);
  if(rej=='klassik'&&korOchko!=ochko){korOchko+=Math.ceil((ochko-korOchko)/9);const e=$('ochko');if(e)e.textContent=korOchko;davom=true}
