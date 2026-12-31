@@ -1,5 +1,29 @@
 [
  {
+  "id": "sudoku",
+  "nom": "Sudoku bog‘i",
+  "gap": "Mevalarni ek, tulkidan o‘zib ket! Kattalarga ham",
+  "belgi": "🥕",
+  "kalit": "sudoko raqam meva bog quyoncha tulki jumboq mantiq kattalar matematika katak samira",
+  "yosh": "mk"
+ },
+ {
+  "id": "penalti",
+  "nom": "Penalti",
+  "gap": "Darvozabonni alda, gol ur! Kattalarga ham",
+  "belgi": "⚽",
+  "kalit": "futbol top darvoza darvozabon gol sport kattalar football penalty samira",
+  "yosh": "mk"
+ },
+ {
+  "id": "minora",
+  "nom": "Baland minora",
+  "gap": "Qavatlarni ustma-ust tashla, osmongacha qur!",
+  "belgi": "🏗️",
+  "kalit": "bino uy qavat kran qurish baland tower bloxx kattalar hayvon samira",
+  "yosh": "bmk"
+ },
+ {
   "id": "ormon",
   "nom": "Harflar o‘rmoni",
   "gap": "Klaviaturani o‘n barmoq bilan o‘rgan, hayvon do‘stlar yig‘!",

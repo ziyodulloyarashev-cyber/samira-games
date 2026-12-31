@@ -90,7 +90,7 @@ const T=document.title.trim().replace(/^Samira Games.*/,'Samira Games');
 const TOR='@media(max-width:760px){.fs-past,.fs-yer{display:none!important}}'; // telefonda sinflar ro‘yxati pastgacha tushadi
 const J=Object.assign({m:'#menu',t:'#top',u:'',past:1,shox:1,o:1,i:'',n:12},{
  'Samira Home':{u:'#room',yy:1,css:'#room:has(#pol) .fs-uch{display:none}'},'Samira Yangi yil':{yoq:1},'Samira Rasm chizadi':{m:'',css:'#rasmlar{padding-top:36px}'},
- 'Shashka':{m:'#bezak',t:'',past:0,css:'#bezak .shox{width:clamp(90px,15vw,210px)}@media(max-height:560px){#bezak .shox{display:none}}'},'Samira Oshxona':{t:''},'Samira Xotira':{past:0,t:''},'Samira Moda':{past:0,t:''},'Samira Do‘kon':{past:0,t:''},
+ 'Sudoku':{m:'#bezak',t:'',past:0,css:'#bezak .shox{width:clamp(90px,15vw,210px)}@media(max-height:560px){#bezak .shox{display:none}}'},'Shashka':{m:'#bezak',t:'',past:0,css:'#bezak .shox{width:clamp(90px,15vw,210px)}@media(max-height:560px){#bezak .shox{display:none}}'},'Samira Oshxona':{t:''},'Samira Xotira':{past:0,t:''},'Samira Moda':{past:0,t:''},'Samira Do‘kon':{past:0,t:''},
  'Samira Bilim jangi':{m:'#home',t:'',u:'#arena',past:0,yy:1,css:'.fs-orqa .shox{width:clamp(80px,15vw,220px)}'},'Samira labirinti':{m:'#menu,#map',t:'#game>header',u:'#scene',n:8,yy:1,o:0,css:TOR+'#map .shox{width:clamp(70px,9vw,120px)}'},'Samira Olimpiada':{t:'#game>header',u:'#scene',n:8,o:0,css:TOR},
  'Bilimdon Samira':{m:'',t:'',i:'#scene',u:'#scene'},'Samira Quest':{m:'',t:'',i:'#map',u:'#world,#game',yy:1},'Samira Games':{m:'',t:'',u:'#sky',n:18,yy:1,css:'.fs-uch{z-index:1}'}}[T]);
 const past=t=>{const r=t=='o'?[...PAST].reverse():PAST;return `<div class="fs-past ${t}">${r.map(([s,v,k])=>S(s,v).replace('<svg',`<svg style="width:calc(var(--u)*${k})"`)).join('')}</div>`};
