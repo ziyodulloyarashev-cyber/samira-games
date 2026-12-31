@@ -1,5 +1,13 @@
 [
  {
+  "id": "penalti",
+  "nom": "Penalti",
+  "gap": "Darvozabonni alda, gol ur!",
+  "belgi": "⚽",
+  "kalit": "futbol top darvoza darvozabon gol sport football penalty samira",
+  "yosh": "m"
+ },
+ {
   "id": "mashina",
   "nom": "Mashinani chiqar",
   "gap": "Yo‘lni to‘sgan mashinalarni sur, qizil mashinani chiqar!",
