@@ -1,6 +1,14 @@
 [
  {
-  "id": "sakrab&n=d7a3ed1c",
+  "id": "baliqcha&n=9b0283ac",
+  "nom": "Baliqcha",
+  "gap": "Baliqchani yedir, kattakon bo‘lib o‘ssin!",
+  "belgi": "🐠",
+  "kalit": "baliq dengiz akula suv osti meduza bogcha fish samira",
+  "yosh": "b"
+ },
+ {
+  "id": "sakrab&n=9b0283ac",
   "nom": "Sakrab o‘tish",
   "gap": "Yugur, sakra, savolga javob berib eshikni och!",
   "belgi": "🏃",
@@ -8,7 +16,7 @@
   "yosh": "m"
  },
  {
-  "id": "sabzi&n=d7a3ed1c",
+  "id": "sabzi&n=9b0283ac",
   "nom": "Sabzi yig‘ish",
   "gap": "Quyoncha bilan savatga sabzi yig‘!",
   "belgi": "🥕",
@@ -16,7 +24,7 @@
   "yosh": "b"
  },
  {
-  "id": "otish&n=d7a3ed1c",
+  "id": "otish&n=9b0283ac",
   "nom": "Yo‘ldan o‘tish",
   "gap": "Jo‘jani yo‘ldan eson-omon o‘tkaz!",
   "belgi": "🐔",
@@ -24,7 +32,7 @@
   "yosh": "b"
  },
  {
-  "id": "sudoku&n=d7a3ed1c",
+  "id": "sudoku&n=9b0283ac",
   "nom": "Sudoku bog‘i",
   "gap": "Mevalarni ek, tulkidan o‘zib ket!",
   "belgi": "🔢",
@@ -32,7 +40,7 @@
   "yosh": "k"
  },
  {
-  "id": "poyezd&n=d7a3ed1c",
+  "id": "poyezd&n=9b0283ac",
   "nom": "Poyezdcha",
   "gap": "Hayvonlarni poyezdchada uyiga olib bor!",
   "belgi": "🚂",
@@ -40,7 +48,7 @@
   "yosh": "b"
  },
  {
-  "id": "xazina&n=d7a3ed1c",
+  "id": "xazina&n=9b0283ac",
   "nom": "Xazina koni",
   "gap": "Yer ostidan xazina qazib ol, savollarga javob ber!",
   "belgi": "⛏️",
@@ -48,7 +56,7 @@
   "yosh": "m"
  },
  {
-  "id": "meva&n=d7a3ed1c",
+  "id": "meva&n=9b0283ac",
   "nom": "Meva qo‘shish",
   "gap": "Ikki bir xil mevani qo‘sh, tarvuzgacha yet!",
   "belgi": "🍉",
@@ -56,7 +64,7 @@
   "yosh": "k"
  },
  {
-  "id": "mashina&n=d7a3ed1c",
+  "id": "mashina&n=9b0283ac",
   "nom": "Mashinani chiqar",
   "gap": "Yo‘lni to‘sgan mashinalarni sur, qizil mashinani chiqar!",
   "belgi": "🚗",
@@ -64,7 +72,7 @@
   "yosh": "k"
  },
  {
-  "id": "ormon&n=d7a3ed1c",
+  "id": "ormon&n=9b0283ac",
   "nom": "Harflar o‘rmoni",
   "gap": "Klaviaturani o‘n barmoq bilan o‘rgan, hayvon do‘stlar yig‘!",
   "belgi": "🌴",
@@ -72,7 +80,7 @@
   "yosh": "m"
  },
  {
-  "id": "jojalar&n=d7a3ed1c",
+  "id": "jojalar&n=9b0283ac",
   "nom": "Jo‘jalar yugurishi",
   "gap": "Yaxshi darvozani tanla, to‘da ko‘paysin! 1–11-sinf",
   "belgi": "🐥",
@@ -80,7 +88,7 @@
   "yosh": "m"
  },
  {
-  "id": "shashka&n=d7a3ed1c",
+  "id": "shashka&n=9b0283ac",
   "nom": "Shashka",
   "gap": "Kompyuterni yoki do‘stingni yut!",
   "belgi": "♟️",
@@ -88,7 +96,7 @@
   "yosh": "k"
  },
  {
-  "id": "millioner&n=d7a3ed1c",
+  "id": "millioner&n=9b0283ac",
   "nom": "Millioner",
   "gap": "15 savolga javob ber, milliongacha yet!",
   "belgi": "💰",
@@ -96,7 +104,7 @@
   "yosh": "k"
  },
  {
-  "id": "topagon&n=d7a3ed1c",
+  "id": "topagon&n=9b0283ac",
   "nom": "Topag‘on",
   "gap": "Rasmga yashiringan narsalarni lupa bilan top!",
   "belgi": "🔍",
@@ -104,7 +112,7 @@
   "yosh": "k"
  },
  {
-  "id": "bloklar&n=d7a3ed1c",
+  "id": "bloklar&n=9b0283ac",
   "nom": "Bloklar",
   "gap": "Tuxumchali, tortli yoki legoli bloklarni tanla va o‘yna!",
   "belgi": "🧱",
@@ -112,7 +120,7 @@
   "yosh": "k"
  },
  {
-  "id": "quyish&n=d7a3ed1c",
+  "id": "quyish&n=9b0283ac",
   "nom": "Rang quyish",
   "gap": "Bir xil ranglarni bitta shishaga yig‘!",
   "belgi": "🧪",
@@ -120,7 +128,7 @@
   "yosh": "k"
  },
  {
-  "id": "raqamli&n=d7a3ed1c",
+  "id": "raqamli&n=9b0283ac",
   "nom": "Raqamli bo‘yash",
   "gap": "Raqamga qarab bo‘ya, chiroyli rasm chiqadi",
   "belgi": "🖌️",
@@ -128,7 +136,7 @@
   "yosh": "k"
  },
  {
-  "id": "gavvos&n=d7a3ed1c",
+  "id": "gavvos&n=9b0283ac",
   "nom": "G‘avvos",
   "gap": "Dengizga sho‘ng‘i, inglizcha so‘zlarni top!",
   "belgi": "🤿",
@@ -136,7 +144,7 @@
   "yosh": "m"
  },
  {
-  "id": "stansiya&n=d7a3ed1c",
+  "id": "stansiya&n=9b0283ac",
   "nom": "Kosmik stansiya",
   "gap": "Stansiyani ta’mirla, to‘qqiz olamga uch!",
   "belgi": "🛰️",
@@ -144,7 +152,7 @@
   "yosh": "m"
  },
  {
-  "id": "vaqt&n=d7a3ed1c",
+  "id": "vaqt&n=9b0283ac",
   "nom": "Vaqt mashinasi",
   "gap": "O‘tmishga uch, adashgan buyumlarni top!",
   "belgi": "⏳",
@@ -152,7 +160,7 @@
   "yosh": "m"
  },
  {
-  "id": "izquvar&n=d7a3ed1c",
+  "id": "izquvar&n=9b0283ac",
   "nom": "Izquvar",
   "gap": "Dalillarni top, gumondorni aniqla, sirni yech!",
   "belgi": "🕵️",
@@ -160,7 +168,7 @@
   "yosh": "m"
  },
  {
-  "id": "tana&n=d7a3ed1c",
+  "id": "tana&n=9b0283ac",
   "nom": "Tana ichiga sayohat",
   "gap": "Kichkina kemada a’zolarga yordam ber, mikroblarni yeng!",
   "belgi": "🫀",
@@ -168,7 +176,7 @@
   "yosh": "m"
  },
  {
-  "id": "qala&n=d7a3ed1c",
+  "id": "qala&n=9b0283ac",
   "nom": "Qal’a himoyasi",
   "gap": "Misolni yech, minora qur, maxluqlardan saqla!",
   "belgi": "🏰",
@@ -176,7 +184,7 @@
   "yosh": "m"
  },
  {
-  "id": "shahar&n=d7a3ed1c",
+  "id": "shahar&n=9b0283ac",
   "nom": "Shahar quruvchi",
   "gap": "Misolni yech, o‘z shahringni qur!",
   "belgi": "🏙️",
@@ -184,7 +192,7 @@
   "yosh": "m"
  },
  {
-  "id": "pazl&n=d7a3ed1c",
+  "id": "pazl&n=9b0283ac",
   "nom": "Pazl",
   "gap": "Bo‘laklarni joyiga qo‘y, rasmni yig‘!",
   "belgi": "🧸",
@@ -192,7 +200,7 @@
   "yosh": "b"
  },
  {
-  "id": "dunyo-sayohat&n=d7a3ed1c",
+  "id": "dunyo-sayohat&n=9b0283ac",
   "nom": "Dunyo sayohati",
   "gap": "Samolyotda uch, davlatlarni top, bayroqlarini yig‘!",
   "belgi": "🌍",
@@ -200,7 +208,7 @@
   "yosh": "m"
  },
  {
-  "id": "laboratoriya&n=d7a3ed1c",
+  "id": "laboratoriya&n=9b0283ac",
   "nom": "Laboratoriya",
   "gap": "Nima bo‘lishini top, keyin tajribani o‘zing qil!",
   "belgi": "🔬",
@@ -208,7 +216,7 @@
   "yosh": "m"
  },
  {
-  "id": "soz&n=d7a3ed1c",
+  "id": "soz&n=9b0283ac",
   "nom": "So‘z ovchisi",
   "gap": "Harflar orasidan o‘zbekcha va inglizcha so‘zlarni top",
   "belgi": "🔤",
@@ -216,7 +224,7 @@
   "yosh": "m"
  },
  {
-  "id": "poyga&n=d7a3ed1c",
+  "id": "poyga&n=9b0283ac",
   "nom": "Bilim poygasi",
   "gap": "To‘g‘ri javobli darvozadan o‘t, marraga birinchi yet!",
   "belgi": "🏎️",
@@ -224,7 +232,7 @@
   "yosh": "m"
  },
  {
-  "id": "choqqi&n=d7a3ed1c",
+  "id": "choqqi&n=9b0283ac",
   "nom": "Bilim cho‘qqisi",
   "gap": "To‘g‘ri narvondan toqqa chiq, bayroq tik! 1–11-sinf",
   "belgi": "⛰️",
@@ -232,7 +240,7 @@
   "yosh": "m"
  },
  {
-  "id": "ilon&n=d7a3ed1c",
+  "id": "ilon&n=9b0283ac",
   "nom": "Bilimdon ilon",
   "gap": "Ilonni to‘g‘ri javobga olib bor! 1–11-sinf, 3 ta fan",
   "belgi": "🐍",
@@ -240,7 +248,7 @@
   "yosh": "m"
  },
  {
-  "id": "koprik&n=d7a3ed1c",
+  "id": "koprik&n=9b0283ac",
   "nom": "Ko‘prik qurish",
   "gap": "Daryoni o‘lcha, taxtalarni ulab ko‘prik qur!",
   "belgi": "🌉",
@@ -248,7 +256,7 @@
   "yosh": "m"
  },
  {
-  "id": "sayohat&n=d7a3ed1c",
+  "id": "sayohat&n=9b0283ac",
   "nom": "O‘zbekiston bo‘ylab sayohat",
   "gap": "Shaharni xaritadan, mashhur joyni rasmdan top!",
   "belgi": "🗺️",
@@ -256,7 +264,7 @@
   "yosh": "m"
  },
  {
-  "id": "yozish&n=d7a3ed1c",
+  "id": "yozish&n=9b0283ac",
   "nom": "Tez yozish",
   "gap": "Harflarni top, raketani sayyoralarga uchir!",
   "belgi": "⌨️",
@@ -264,7 +272,7 @@
   "yosh": "m"
  },
  {
-  "id": "buyruq&n=d7a3ed1c",
+  "id": "buyruq&n=9b0283ac",
   "nom": "Robotga buyruq",
   "gap": "Buyruqlarni ketma-ket qo‘y, robot manzilga borsin!",
   "belgi": "🤖",
@@ -272,7 +280,7 @@
   "yosh": "m"
  },
  {
-  "id": "musiqa&n=d7a3ed1c",
+  "id": "musiqa&n=9b0283ac",
   "nom": "Musiqa",
   "gap": "Kuyni tingla, pianinoda takrorla!",
   "belgi": "🎹",
@@ -280,7 +288,7 @@
   "yosh": "b"
  },
  {
-  "id": "ferma&n=d7a3ed1c",
+  "id": "ferma&n=9b0283ac",
   "nom": "Ferma",
   "gap": "Ekin ek, hosil yig‘, hayvonlarni boq!",
   "belgi": "🐄",
@@ -288,7 +296,7 @@
   "yosh": "b"
  },
  {
-  "id": "mantiq&n=d7a3ed1c",
+  "id": "mantiq&n=9b0283ac",
   "nom": "Mantiq",
   "gap": "Jumboqlarni yech, kalitlarni yig‘, xazinani och!",
   "belgi": "🧩",
@@ -296,7 +304,7 @@
   "yosh": "m"
  },
  {
-  "id": "yol&n=d7a3ed1c",
+  "id": "yol&n=9b0283ac",
   "nom": "Yo‘l qoidasi",
   "gap": "Ko‘chadan to‘g‘ri o‘t, belgilarni tani",
   "belgi": "🚦",
@@ -304,7 +312,7 @@
   "yosh": "b"
  },
  {
-  "id": "soglom&n=d7a3ed1c",
+  "id": "soglom&n=9b0283ac",
   "nom": "Sog‘lom bola",
   "gap": "Tish va qo‘lingni yuv, mikroblarni yeng!",
   "belgi": "🦷",
@@ -312,7 +320,7 @@
   "yosh": "b"
  },
  {
-  "id": "oqish&n=d7a3ed1c",
+  "id": "oqish&n=9b0283ac",
   "nom": "O‘qishni o‘rganamiz",
   "gap": "Harflardan so‘z yig‘, poyezd ovoz chiqarib o‘qiydi",
   "belgi": "📖",
@@ -320,7 +328,7 @@
   "yosh": "b"
  },
  {
-  "id": "soat&n=d7a3ed1c",
+  "id": "soat&n=9b0283ac",
   "nom": "Soat",
   "gap": "Soatni o‘qi, strelkasini to‘g‘rila",
   "belgi": "⏰",
@@ -328,7 +336,7 @@
   "yosh": "m"
  },
  {
-  "id": "darslik-labirinti&n=d7a3ed1c",
+  "id": "darslik-labirinti&n=9b0283ac",
   "nom": "Darslik labirinti",
   "gap": "Maxluqdan qoch, bossni yeng! 1–10-sinf darsligi bo‘yicha",
   "belgi": "👾",
@@ -344,7 +352,7 @@
   "yosh": "b"
  },
  {
-  "id": "uy&n=d7a3ed1c",
+  "id": "uy&n=9b0283ac",
   "nom": "Home",
   "gap": "Uyni yig‘ishtir, pilesos qil, ko‘chani supur",
   "belgi": "🏠",
@@ -352,7 +360,7 @@
   "yosh": "b"
  },
  {
-  "id": "bekinmachoq&n=d7a3ed1c",
+  "id": "bekinmachoq&n=9b0283ac",
   "nom": "Bekinmachoq",
   "gap": "Do‘stlar yashirindi, ularni top",
   "belgi": "🙈",
@@ -360,7 +368,7 @@
   "yosh": "b"
  },
  {
-  "id": "rasm&n=d7a3ed1c",
+  "id": "rasm&n=9b0283ac",
   "nom": "Rasm chizish",
   "gap": "Raqamga qarab bo‘ya yoki o‘zing chiz",
   "belgi": "🎨",
@@ -368,7 +376,7 @@
   "yosh": "b"
  },
  {
-  "id": "oshxona&n=d7a3ed1c",
+  "id": "oshxona&n=9b0283ac",
   "nom": "Oshxona",
   "gap": "Mehmonni kut, taom pishir, hisobini ol",
   "belgi": "🍲",
@@ -376,7 +384,7 @@
   "yosh": "b"
  },
  {
-  "id": "moda&n=d7a3ed1c",
+  "id": "moda&n=9b0283ac",
   "nom": "Moda",
   "gap": "Samirani kiyintir, naqshini o‘zing bo‘ya",
   "belgi": "👗",
@@ -384,7 +392,7 @@
   "yosh": "b"
  },
  {
-  "id": "dokon&n=d7a3ed1c",
+  "id": "dokon&n=9b0283ac",
   "nom": "Do‘kon",
   "gap": "Sanab ber, pulini hisobla, qaytimini ber",
   "belgi": "🛒",
@@ -392,7 +400,7 @@
   "yosh": "b"
  },
  {
-  "id": "xotira&n=d7a3ed1c",
+  "id": "xotira&n=9b0283ac",
   "nom": "Xotira",
   "gap": "Bir xil ikkita kartani eslab top",
   "belgi": "🃏",
@@ -400,7 +408,7 @@
   "yosh": "b"
  },
  {
-  "id": "yangi-yil&n=d7a3ed1c",
+  "id": "yangi-yil&n=9b0283ac",
   "nom": "Yangi yil",
   "gap": "Sovg‘alarni top, archani beza",
   "belgi": "🎄",
@@ -408,7 +416,7 @@
   "yosh": "b"
  },
  {
-  "id": "bilim-jangi&n=d7a3ed1c",
+  "id": "bilim-jangi&n=9b0283ac",
   "nom": "Bilim jangi",
   "gap": "Ikki o‘quvchi bellashadi: kim tez va to‘g‘ri topadi?",
   "belgi": "⚡",
@@ -416,7 +424,7 @@
   "yosh": "m"
  },
  {
-  "id": "samira-labirinti&n=d7a3ed1c",
+  "id": "samira-labirinti&n=9b0283ac",
   "nom": "Labirint",
   "gap": "To‘g‘ri javobli yo‘lni tanla, bosqichdan bosqichga o‘t",
   "belgi": "🧭",
@@ -424,7 +432,7 @@
   "yosh": "m"
  },
  {
-  "id": "bilimdon-samira&n=d7a3ed1c",
+  "id": "bilimdon-samira&n=9b0283ac",
   "nom": "Bilimdon",
   "gap": "Misol yech, yulduz yig‘, raketada uch",
   "belgi": "🚀",
@@ -432,7 +440,7 @@
   "yosh": "m"
  },
  {
-  "id": "olimpiada-labirinti&n=d7a3ed1c",
+  "id": "olimpiada-labirinti&n=9b0283ac",
   "nom": "Olimpiada",
   "gap": "Qiyinroq savollar, medal va kubok",
   "belgi": "🏆",
@@ -440,7 +448,7 @@
   "yosh": "m"
  },
  {
-  "id": "samira-quest&n=d7a3ed1c",
+  "id": "samira-quest&n=9b0283ac",
   "nom": "Quest",
   "gap": "Mushuk bilan sarguzasht: sakra va o‘rgan",
   "belgi": "🐱",
