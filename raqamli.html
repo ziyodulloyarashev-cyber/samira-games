@@ -55,7 +55,7 @@ body{background:#fff}
 <div id="asbob"></div><div id="xat" class="yoq" aria-live="polite"></div></div>
 <div id="past"><div id="ranglar" role="group" aria-label="Ranglar"></div><div id="tayyor" hidden></div></div></div>
 <script src="umumiy.js?n=8ec34c42"></script>
-<script src="raqamli-rasm.js?n=5c94674a"></script>
+<script src="raqamli-rasm.js?n=4379b59d"></script>
 <script src="raqamli-cheksiz.js?n=c670d968"></script>
 <script>
 /* Raqamli bo‘yash. Rasmlar raqamli-rasm.js da (raqamli-manba/yasa.py yasaydi): RASMLAR=[{id,nom,v,rang,b:[[rang,yo‘l,x,y,radius]]}] */
@@ -81,8 +81,8 @@ for(const[i,A]of Object.entries(YILLI)){const R=RASMLAR.find(r=>r.id==i);if(!R)c
 const CHT={K:[2e5,1],M:[3e5,1],U:[4e5,1],y:[YB,1]},chq=i=>(i/5|0)*8+3+i%5; // turi tugamaydigan bo‘limlar: [boshi, qadami]; «Cheksiz»da mashina, uy, kiyim yo‘q
 const YKAT=[0,1,2,3].map(i=>'c'+(YB+5000+i)); // 2027 ning o‘zi
 const CH=R=>/^c\d/.test(R.id);
-const TUR={qorqiz:'y',bugu:'yj',kamin:'y',malika:'e',suvparisi:'e',dostlar:'j',yangiyil:'y',qishuyi:'ytU',kosmos:'s',registon:'s',mushuk:'j',arslon:'j',togkoli:'t',kapalak:'jt',toshbaqa:'j',tovus:'j',boyqush:'j',sharlar:'t',sozana:'n',tulki:'j',toti:'j',kit:'qj',dinozavr:'j',guldasta:'qt',shirinlik:'',qasr:'e',mandala:'qn'};
-const yangi=['yangiyil','qorqiz','bugu','kamin','malika','suvparisi','dostlar','tulki','qasr','toti','shirinlik','dinozavr','kit','guldasta','mandala'],TART=[...yangi.map(i=>RASMLAR.find(r=>r.id==i)),...RASMLAR.filter(r=>!yangi.includes(r.id))];
+const TUR={qorqiz:'y',bugu:'yj',kamin:'y',malika:'e',suvparisi:'e',dostlar:'j',qish:'e',otliq:'e',jangchi:'e',balmalika:'e',oymalika:'e',gulmalika:'e',chol:'e',kitobxon:'e',rassom:'e',oshpaz:'e',yangiyil:'y',qishuyi:'ytU',kosmos:'s',registon:'s',mushuk:'j',arslon:'j',togkoli:'t',kapalak:'jt',toshbaqa:'j',tovus:'j',boyqush:'j',sharlar:'t',sozana:'n',tulki:'j',toti:'j',kit:'qj',dinozavr:'j',guldasta:'qt',shirinlik:'',qasr:'e',mandala:'qn'};
+const yangi=['yangiyil','qorqiz','bugu','kamin','malika','suvparisi','dostlar','qish','otliq','jangchi','balmalika','oymalika','gulmalika','chol','kitobxon','rassom','oshpaz','tulki','qasr','toti','shirinlik','dinozavr','kit','guldasta','mandala'],TART=[...yangi.map(i=>RASMLAR.find(r=>r.id==i)),...RASMLAR.filter(r=>!yangi.includes(r.id))];
 const top1=id=>id[0]=='c'&&+id.slice(1)>=0?CHEKSIZ(+id.slice(1)):RASMLAR.find(r=>r.id==id);
 const sirli=r=>TUR[r.id]?.includes('q')&&holat(r).t.length<r.b.length,nomi=r=>sirli(r)?'Sirli rasm':r.nom;
 V.ch=V.ch>0?V.ch:16;if(!BOLIM.some(b=>b[0]==V.bl))V.bl='h';
