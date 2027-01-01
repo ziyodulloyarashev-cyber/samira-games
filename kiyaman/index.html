@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nima kiyaman?</title>
+<meta name="claude:search" content="Kiyim tanlash o‘yini: o‘z kiyimlaringni rasmga olasan, sahifa faqat shulardan mos obraz tuzadi, qo‘g‘irchoqqa kiydiradi va yil kalendariga qo‘yadi. A personal digital wardrobe and outfit planner: add photos of your own garments, get matching outfits by weather and place, see them on a drawn doll, save them and plan every day of the year. Butter yellow and white. Touch, mouse or arrow keys.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=Unbounded:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#ffe08a;--ink:#2b1630;--hot:#e2432a;--wh:#fff;--soft:#fff4d2;--plum:#5b2350}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.4 Onest,"Segoe UI",sans-serif;overflow:hidden;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+button,input,select{font:inherit;color:inherit;border:0}button{cursor:pointer;min-height:44px;background:none;padding:0;touch-action:manipulation}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Unbounded,Onest,sans-serif;font-weight:700;line-height:1.1}
+img{display:block;-webkit-user-drag:none}
+:focus-visible{outline:4px solid var(--hot);outline-offset:2px}
+.b{background:var(--ink);color:#fff;border-radius:14px;padding:8px 18px;font-weight:600}
+.b.h{background:var(--hot)}.b.o{background:var(--wh);color:var(--ink)}.b.s{background:var(--soft);color:var(--ink)}
+header{display:flex;align-items:center;min-height:64px;padding:10px 20px}
+header h1{font-size:24px;white-space:nowrap}
+nav{display:flex;gap:4px;position:fixed;right:20px;top:10px}
+nav button{padding:6px 16px;border-radius:14px;font-weight:600;display:flex;align-items:center;gap:8px}
+nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav [aria-current=page]{background:var(--ink);color:#fff}
+main{flex:1;min-height:0;overflow:auto;padding:4px 20px 20px}
+#tan{height:100%;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;max-width:1320px;margin:auto}
+#chap{display:flex;flex-direction:column;gap:10px;min-height:0}
+#top,.qat{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ch{background:#fff9;border-radius:99px;padding:6px 15px;font-weight:600}.ch[aria-pressed=true]{background:var(--ink);color:#fff}
+#vaz{background:var(--plum);color:#fff;border-radius:16px;padding:10px 16px;display:flex;gap:12px;align-items:center}
+#vaz svg{width:42px;flex:none}#vaz p{flex:1;line-height:1.3}#vaz button{text-decoration:underline;text-underline-offset:3px}
+#qator{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;overflow-y:auto;border-radius:20px}
+.r{position:relative;background:var(--wh);border-radius:20px;flex:var(--f) 1 0;min-height:var(--m);overflow:hidden}
+.r.on{box-shadow:inset 0 0 0 4px var(--ink)}
+.sl{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-inline:calc(50% - var(--w)/2)}
+.sl::-webkit-scrollbar{display:none}
+.sl>div{flex:0 0 var(--w);scroll-snap-align:center;display:grid;place-items:center;padding:8px 6px;height:100%;cursor:pointer}
+.sl img{max-width:100%;max-height:100%;object-fit:contain;transform:scale(.68);opacity:.4;transition:transform .18s,opacity .18s;filter:drop-shadow(0 3px 4px #2b163030)}
+.sl .c img{transform:none;opacity:1}
+.sl>div{grid-template-rows:minmax(0,1fr)}
+.ar{position:absolute;top:max(28px,calc(50% - 23px));width:46px;height:46px;border-radius:50%;background:var(--soft);display:grid;place-items:center;z-index:2}
+.ar svg{width:22px;fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.ar.l{left:10px}.ar.g{right:10px}
+.nm{position:absolute;left:12px;top:5px;font-size:14px;line-height:20px;white-space:nowrap;background:#fffc;border-radius:8px;padding:0 4px;font-weight:600;z-index:3;pointer-events:none;}
+#ong{display:flex;flex-direction:column;gap:10px;min-height:0}
+#doska{flex:1;min-height:0;display:grid;place-items:center;container-type:size}
+.kol{position:relative;aspect-ratio:600/860;border-radius:20px;overflow:hidden;background:#fff}
+#doska .kol{width:min(100cqw,calc(100cqh*600/860))}
+.kol img{position:absolute;transform:translate(-50%,-50%) rotate(var(--a));filter:drop-shadow(0 4px 5px #2b163038)}
+#doska .kol img{cursor:grab;touch-action:none}.kol img.t{outline:3px dashed var(--hot);outline-offset:4px}
+.fon{display:flex;gap:6px}.fon button{width:34px;min-height:34px;border-radius:50%;border:3px solid #fff}.fon [aria-pressed=true]{border-color:var(--ink)}
+.ik{background:var(--wh);border-radius:12px;min-width:44px;padding:4px 10px;font-weight:700}
+.bet{max-width:1240px;margin:auto}.bet>h2{font-size:clamp(24px,3.4vw,34px);margin:8px 0 6px}.bet>p{max-width:62ch;margin-bottom:14px}
+.to{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.to button{background:var(--wh);border-radius:20px;padding:16px;text-align:left;display:grid;grid-template-columns:54px minmax(0,1fr);gap:4px 14px;align-items:center}
+.to svg.ob{width:54px;grid-row:span 2}.to b{font-size:18px;line-height:1.2}.to span{font-size:15px}
+.yu{display:flex;gap:3px}.yu svg{width:22px}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px;margin-top:12px}
+.gr button{background:var(--wh);border-radius:18px;padding:10px;display:grid;grid-template-rows:120px auto;gap:8px;text-align:center;font-size:14px;font-weight:600;line-height:1.2;place-items:center}
+.gr img{max-width:100%;max-height:120px}.gr .q{background:#fff8}.gr .q img{filter:brightness(0);opacity:.16}
+.ob2{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px;margin-top:10px}
+.ob2>button,.hf>button{text-align:left;font-weight:600}.kol{width:100%}.ob2 span{display:block;padding:8px 4px 0}
+.hf{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:12px}
+.hf .kun{aspect-ratio:600/860;border-radius:20px;background:#fff8;display:grid;place-items:center;font:700 40px Unbounded}
+.hf b{display:block;padding:0 4px 6px}.hf .bug b{color:var(--hot)}
+#oy{position:fixed;inset:0;background:#2b1630cc;display:grid;place-items:center;padding:14px;z-index:9;overflow:auto}
+#oy>div{background:var(--wh);border-radius:24px;padding:22px;width:min(560px,100%);max-height:100%;overflow:auto}
+#oy h2{font-size:26px;margin-bottom:10px}#oy .qat{margin-top:16px}
+#oy input[type=text],#oy select{width:100%;height:48px;border-radius:12px;background:var(--soft);padding:0 14px;font-size:17px;user-select:text;-webkit-user-select:text;margin-top:4px}
+.nat{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:center}.nat .yu svg{width:42px}
+.nat li{margin:8px 0;list-style:none;padding-left:28px;position:relative}.nat ul{margin:8px 0 0;padding:0}
+.nat li::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:#d9cfd8}.nat li.ha::before{background:#2f9e5f}
+.sov{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:16px;padding:12px;margin-top:14px}.sov img{height:84px;max-width:96px;object-fit:contain}
+#rk{max-width:100%;max-height:250px;margin:10px auto;background:repeating-conic-gradient(#eee 0 25%,#fff 0 50%) 0/20px 20px;display:block;border-radius:12px}
+.mo{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:start}
+.men{background:var(--wh);border-radius:24px;padding:16px;display:grid;gap:12px}
+.men .ri{height:min(250px,32vh);display:grid;place-items:center;grid-template-rows:minmax(0,1fr)}.men .ri img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 4px 5px #2b163038)}
+.men .b{font-size:18px;padding:12px;min-height:56px}.men p{font-size:15px}
+.rg{display:flex;align-items:center;gap:8px;font-weight:600}.rg i{width:24px;height:24px;border-radius:50%;box-shadow:0 0 0 2px #2b163022;flex:none}
+.uch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:12px}.uch button{text-align:left}.uch span{display:block;padding:8px 4px 0;font-size:15px;line-height:1.3}
+.sq{display:flex;gap:8px;overflow-x:auto;padding:4px}.sq button{flex:0 0 64px;height:64px;background:var(--soft);border-radius:14px;padding:6px;display:grid;place-items:center}.sq img{max-width:52px;max-height:52px}.sq [aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--ink)}
+.tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:8px 0 12px}.tr button{background:var(--soft);border-radius:12px;font-weight:600;font-size:13.5px;line-height:1.15;padding:6px 2px}.tr [aria-pressed=true]{background:var(--ink);color:#fff}
+.kol .nam{opacity:.28;filter:grayscale(1)}
+.bori{display:flex;flex-wrap:wrap;gap:6px}.bori span{background:var(--soft);border-radius:99px;padding:3px 11px;font-size:14px;font-weight:600}.bori .yq{background:none;box-shadow:inset 0 0 0 2px #2b163033}
+.bosh{background:var(--wh);border-radius:28px;max-width:560px;margin:max(10px,5vh) auto;padding:28px 24px;display:grid;gap:14px;justify-items:center;text-align:center}.bosh svg{width:min(190px,45%)}.bosh h2{font-size:clamp(23px,4vw,32px)}.bosh .b{font-size:19px;min-height:60px;padding:12px 28px}.kich{text-decoration:underline;text-underline-offset:4px;font-size:15px}
+.yoqq{display:flex;flex-wrap:wrap;gap:8px}.yoqq button{flex:1 1 150px;border-radius:16px;min-height:54px;border:3px dashed #2b163055;font-weight:600}
+.qg img{filter:drop-shadow(0 2px 3px #2b163040)}
+.yil{display:flex;align-items:center;gap:10px;margin:8px 0 4px}.yil h2{font-size:clamp(24px,3.4vw,34px);margin-right:auto}.yil svg{width:22px;fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.yil :disabled{opacity:.35;cursor:default}
+.oylar{position:relative;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:4px 0}.oylar button{flex:none}
+.oyk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:10px}.oyk i{font-style:normal;font-weight:700;text-align:center}
+.oyk button{position:relative;aspect-ratio:600/860;border-radius:16px;background:#fff8;overflow:hidden;min-height:0}.oyk b{position:absolute;left:5px;top:4px;z-index:2;min-width:28px;height:28px;line-height:28px;border-radius:99px;font-size:16px;text-align:center}
+.oyk .kol{position:absolute;inset:0;border-radius:0}.oyk .bug{box-shadow:0 0 0 4px var(--hot)}.oyk .bug b{background:var(--hot);color:#fff}
+.tel{display:none}
+@media(max-width:800px){
+header{padding:10px 14px 6px;min-height:0}header h1{font-size:20px}header p{margin-left:auto;font-weight:600}
+main{padding:2px 12px 12px}.mo{grid-template-columns:minmax(0,1fr);gap:14px}.men .ri{height:150px}.uch{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-12px;padding:0 12px 6px}.uch button{flex:0 0 62%;scroll-snap-align:center}body{flex-direction:column}
+nav{order:3;position:static;background:var(--wh);padding:5px 6px calc(5px + env(safe-area-inset-bottom));justify-content:space-between;gap:0}
+nav button{flex:1;flex-direction:column;gap:0;font-size:13px;letter-spacing:-.02em;padding:4px 0;min-height:50px}
+#tan{display:block}#chap,#ong{height:100%}#ong{display:none}#tan.k #chap{display:none}#tan.k #ong{display:flex}
+.tel{display:block}.ch{padding:5px 12px;font-size:15px}#top{gap:6px}#top.qat{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;flex:none}#top>*{flex:none}
+.hf{grid-template-columns:repeat(3,minmax(0,1fr))}.gr{grid-template-columns:repeat(3,minmax(0,1fr))}.gr button{grid-template-rows:84px auto;font-size:13px}.gr img{max-height:84px}
+.ob2{grid-template-columns:repeat(2,minmax(0,1fr))}.nat{grid-template-columns:minmax(0,1fr)}.nat .kol{width:120px;margin:auto}.nm{font-size:13px}
+}
+@media(max-width:800px){.oyk{gap:4px}.oyk button{border-radius:10px}.oyk b{left:2px;top:2px;min-width:22px;height:22px;line-height:22px;font-size:13px}}
+@media(min-width:801px){.oyk{max-width:860px;margin-inline:auto}.yil,.oylar,.bet>.yil+p{max-width:860px;margin-inline:auto}.oylar{display:grid;grid-template-columns:repeat(12,auto);gap:4px}.oylar button{padding:6px 2px;font-size:15px}.oyk button{aspect-ratio:1/1.12}.oyk .kol{inset:0 auto 0 50%;width:auto;height:100%;transform:translateX(-50%)}}
+@media(max-height:520px){#qator .r{min-height:110px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style><link rel="icon" href="icon.png"><meta name="theme-color" content="#ffe08a">
+<script async src="https://telegram.org/js/telegram-web-app.js" onload="try{const t=Telegram.WebApp;t.ready();t.expand();if(t.isVersionAtLeast('7.7'))t.disableVerticalSwipes();if(t.isVersionAtLeast('6.1')){t.setHeaderColor('#ffe08a');t.setBackgroundColor('#ffe08a')}}catch(e){}"></script>
+</head><body>
+<header><h1>Nima kiyaman?</h1></header>
+<nav id="nav" aria-label="Bo‘limlar"></nav>
+<main id="main"></main>
+<div id="oy" hidden role="dialog" aria-modal="true"><div id="oyi"></div></div>
+<script>
+{
+const BOR=[]; // o'yin kiyimlari yo'q: faqat foydalanuvchining o'z rasmlari (eskisi arxiv/kiyaman-chizilgan da)
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const TUR={t:'Tepa',p:'Past',d:'Ko‘ylak',o:'Ustki',s:'Oyoq kiyim',b:'Sumka',h:'Bosh kiyim',a:'Taqinchoq'};
+const SOVGA=[];
+const FON=['#ffffff','#f6cdd9','#cfe6f7','#ffd257','#cdb9e8','#2b1630'];
+// obraz so'ralgan joylar: w = iliqlik oralig'i, u = joyi, suv = ho'l kun
+const VAZ=[
+['quyosh','Parkda sayr','Issiq kun, +30°. Yengil narsa kerak.',0,3,'k'],
+['bulut','Maktabga','Salqin tong, +14°. Darsga boramiz.',4,8,'m'],
+['quyosh','Tug‘ilgan kun','Iliq oqshom, +24°. Bayramona bo‘lsin!',0,4,'b'],
+['yomgir','Yomg‘irli ko‘cha','Yomg‘ir quyyapti, +15°. Ho‘l bo‘lmaylik.',3,9,'k',1],
+['quyosh','Sport mashg‘uloti','Zalda yuguramiz, +20°.',0,4,'s'],
+['qor','Qorda o‘yin','Qor yog‘yapti, -6°. Juda issiq kiyinamiz.',10,99,'k',1],
+['quyosh','Ko‘l bo‘yida','Jazirama, +35°. Dam olish kuni.',0,2,'d'],
+['bulut','Teatrga','Kuz kechasi, +10°. Chiroyli va iliq.',4,10,'b'],
+['yomgir','Yomg‘irda maktabga','Yomg‘ir, +12°. Daftarlar ham quruq qolsin.',4,10,'m',1],
+['quyosh','Navro‘z bayrami','Bahor quyoshi, +20°. Milliy bayram.',0,5,'b'],
+['bulut','Do‘stlar bilan kino','Bulutli, +16°. O‘zingga qulay kiyin.',3,7,'k'],
+['qor','Qishda maktabga','Sovuq, -3°. Maktabga piyoda boramiz.',9,99,'m',1],
+['quyosh','Birinchi sentabr','Quyoshli, +25°. Yangi o‘quv yili.',0,4,'m'],
+['bulut','Stadionda yugurish','Shamol bor, +9°. Muzlab qolmaylik.',5,10,'s'],
+['qor','Yangi yil kechasi','Tashqarida qor, -2°. Bayramga boramiz.',8,99,'b',1],
+['quyosh','Toqqa sayohat','Yozgi dam olish, +22°.',0,4,'d']];
+const yul=f=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.500 7 .8-5.200 4.800 1.400 7L12 17.600 5.800 21.100l1.400-7L2 9.300l7-.8Z" fill="${f?'#f2a900':'#e6dce4'}"/></svg>`;
+const yulduz=n=>`<div class="yu" role="img" aria-label="${n} yulduz">${[0,1,2].map(i=>yul(i<n)).join('')}</div>`;
+const OB={quyosh:'<circle cx="32" cy="32" r="14" fill="#ffb52b"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M14 14l5 5M45 45l5 5M50 14l-5 5M19 45l-5 5" stroke="#ffb52b" stroke-width="5" stroke-linecap="round"/>',bulut:'<path d="M16 48a11 11 0 0 1 0-22a16 16 0 0 1 30-3a13 13 0 0 1 2 25Z" fill="#9db4cf"/>',yomgir:'<path d="M16 38a10 10 0 0 1 0-20a16 16 0 0 1 30-3a12 12 0 0 1 2 23Z" fill="#7f97b5"/><path d="M20 46l-3 9M33 46l-3 9M46 46l-3 9" stroke="#3f9be0" stroke-width="5" stroke-linecap="round"/>',qor:'<path d="M32 6v52M9.500 19l45 26M54.500 19l-45 26M25 10l7 7 7-7M25 54l7-7 7 7" stroke="#5db3e6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'};
+const ob=n=>`<svg class="ob" viewBox="0 0 64 64" aria-hidden="true">${OB[n]}</svg>`;
+const oq=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+const BOL=[['mos','Rasmdan','M4 8h4l2-3h4l2 3h4v11H4ZM12 10a3.500 3.500 0 1 0 .01 0'],['tanlash','Tanlash','M12 8a2.500 2.500 0 1 1 2.500-2.500M12 8v3M12 11L2.500 18.500H21.500Z'],['topshiriq','Topshiriq','M12 3l2.700 5.800 6.300.7-4.700 4.300 1.300 6.200-5.600-3.200L6.400 20l1.300-6.200L3 9.500l6.300-.7Z'],['shkaf','Shkaf','M5 3h14v17H5ZM12 3v17M9.500 11v2M14.500 11v2M7 20v2M17 20v2'],['obrazlar','Obrazlar','M4 4h7v9H4ZM13 4h7v5h-7ZM13 12h7v8h-7ZM4 16h7v4H4Z'],['reja','Reja','M4 6h16v14H4ZM4 10h16M8 3v4M16 3v4']];
+const KL='nima-kiyaman-v1';
+let S={tur:'tp',qosh:{s:1},cur:{t:'t1',p:'p1',d:'d1',o:'o1',s:'s1',b:'b1',h:'h1',a:'a1'},joy:{},fon:0,obraz:[],kun:{},yul:{},sov:[],man:'t9',ozim:1,qog:1,qn:0,mos:{},hav:1,joyi:'k'};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KL)||'{}'))}catch(e){}
+const saqla=()=>{try{localStorage.setItem(KL,JSON.stringify(S))}catch(e){}};
+let OZ=[],vaz=null,bol='mos',qat=0,tanl=null,kolOch=false,filtr='t',db=null;
+const src=o=>o.img;
+const hamma=()=>OZ.slice().reverse().concat(BOR),top1=id=>hamma().find(o=>o.id===id);
+const yopiq=id=>SOVGA.includes(id)&&!S.sov.includes(id);
+const bor=c=>(S.ozim?OZ.slice().reverse():hamma()).filter(o=>o.c===c&&!yopiq(o.id));
+const OZW={t:[0,1,3],p:[0,1,2],d:[0,1,3],o:[2,4,5],s:[0,2,4],b:[0,0,0],h:[0,1,2],a:[0,0,2]},vazn=o=>o.oz?OZW[o.c][o.qal??1]:o.c==='p'?Math.min(o.w,2):o.w;
+const qatorlar=()=>[...(S.tur==='d'?['d']:['t','p']),'s',...['o','b','h','a'].filter(c=>S.qosh[c])].filter(c=>bor(c).length);
+const korin=()=>`<button class="ch" data-qg="1" aria-pressed="${!!S.qog}">Kiyib turgani</button><button class="ch" data-qg="0" aria-pressed="${!S.qog}">Yoyilgani</button>${S.qog?'<button class="ch" data-qg="2">Boshqa qo‘g‘irchoq</button>':''}`;
+const bosh=()=>`<div class="bosh"><svg viewBox="0 0 120 96" aria-hidden="true"><path d="M10 24h24l9-14h34l9 14h24v62H10Z" fill="#5b2350"/><circle cx="60" cy="54" r="23" fill="#fff4d2"/><circle cx="60" cy="54" r="14" fill="#2b1630"/><circle cx="55" cy="49" r="4" fill="#fff"/></svg><h2>Kiyimlaringni rasmga ol</h2><p>Kofta, shim, ko‘ylak, oyoq kiyim. Har birini yerga yoyib, odamsiz rasmga ol. Bir nechta rasmni birdan tanlasa bo‘ladi. Obrazlar faqat shu kiyimlardan tuziladi.</p><button class="b h" id="qoshr">Kiyimlarimni qo‘shish</button></div>`;
+function tuzat(){for(const c in TUR){const B=bor(c);if(B.length&&!B.some(o=>o.id===S.cur[c])){S.cur[c]=B[0].id;delete S.joy[c]}}if(S.ozim){const n=c=>bor(c).length;if(S.tur==='tp'&&!n('t')&&!n('p')&&n('d'))S.tur='d';else if(S.tur==='d'&&!n('d'))S.tur='tp'}}
+// ---- terish
+function joylar(q){const u=q.includes('o'),d=q.includes('d');return{t:[u?185:290,u?225:215,.78],d:[u?190:290,u?350:345,.98],p:[u?235:290,545,.84],o:[u?418:400,u?250:260,.8],s:[d?300:290,d?740:775,.72],b:[495,u?600:470,.56],h:[95,u?58:70,.4],a:[522,u?56:90,.36]}}
+function qism(){const q=qatorlar(),J=joylar(q);return['p','t','d','o','s','b','h','a'].filter(c=>q.includes(c)).sort((a,b)=>(S.joy[a]?.[4]||0)-(S.joy[b]?.[4]||0)).map(c=>{const j=S.joy[c],o=top1(S.cur[c]);let[x,y,s]=J[c];
+ if(!j&&o.kh*s>(c==='d'?600:c==='p'?380:c==='s'?140:c==='o'?420:330))s=(c==='d'?600:c==='p'?380:c==='s'?140:c==='o'?420:330)/o.kh;
+ if(!j&&c==='p')y=(q.includes('o')?372:362)+o.kh*s/2;if(!j&&(c==='h'||c==='a'))y=Math.max(y,o.kh*s/2+16);if(!j&&c==='d')y=40+Math.max(o.kh*s,300)/2;
+ return[S.cur[c],...(j?j.slice(0,3):[x,y,s]),j?j[3]:0,c]}).map((z,_,Z)=>{if(z[5]!=='s'||S.joy.s)return z;
+ const m=Z.find(v=>'pd'.includes(v[5])),o=top1(z[0]);if(!S.joy[m[5]])z[2]=Math.min(m[2]+top1(m[0]).kh*m[3]/2+28+o.kh*z[3]/2,846-o.kh*z[3]/2);return z}).map((z,_,Z)=>{
+ if(Object.keys(S.joy).length)return z;const e=Math.max(...Z.map(v=>v[2]+top1(v[0]).kh*v[3]/2));return[z[0],z[1],z[2]+Math.max(0,(830-e)/2),...z.slice(3)]})}
+function kol(q,f,cls='',yoq=[]){return`<div class="kol ${cls}" style="background:${FON[f]||FON[0]}">${q.map(([id,x,y,s,r,c])=>{const o=top1(id);return o?`<img src="${src(o)}" alt="${esc(o.n)}" data-c="${c||''}" ${yoq.includes(c)?'class="nam"':''} draggable="false" style="left:${x/6}%;top:${y/8.6}%;width:${o.kw*s/6}%;--a:${r}deg">`:''}).join('')}</div>`}
+// ---- qo'g'irchoq: kiyimlar bilan bir xil o'lchovda chizilgan (x=200 o'rta, yelka y=70, bel y=295)
+const QK=.82,QX=x=>300+(x-200)*QK,QY=y=>205+y*QK;
+const mirr=s=>s+`<g transform="translate(400)scale(-1,1)">${s}</g>`;
+const SOCH=[
+ {t:'#f3c9a5',s:'#2a1a18',o:'<path d="M118-60Q110-150 200-150Q290-150 282-60L292 40Q262 62 250 20H150Q138 62 108 40Z"/><path d="M118 20q-22 40-8 80t-10 84q22 8 34-10q14-44 0-80t8-70ZM282 20q22 40 8 80t10 84q-22 8-34-10q-14-44 0-80t-8-70Z"/>',b:'<path d="M126-44Q120-136 200-138Q280-136 274-44Q262-92 200-100Q138-92 126-44Z"/><path d="M200-138v38" stroke="#0005" stroke-width="3"/>',q:''},
+ {t:'#e8b48c',s:'#6b3a1e',o:'<path d="M112-50Q104-152 200-152Q296-152 288-50Q300 26 262 34H138Q100 26 112-50Z"/>',b:'<path d="M122-30Q116-138 200-140Q284-138 278-30Q270-62 262-78Q230-66 200-68Q170-66 138-78Q130-62 122-30Z"/>',q:''},
+ {t:'#d99e73',s:'#1d1614',o:'<path d="M122-50Q116-148 200-148Q284-148 278-50L272-20H128Z"/>',b:'<path d="M124-46Q112-150 196-150Q290-154 276-46Q268-86 250-98Q214-84 176-104Q140-92 124-46Z"/>',q:''},
+ {t:'#f7d8bd',s:'#b9692f',o:'<circle cx="200" cy="-160" r="40"/><path d="M120-50Q112-146 200-146Q288-146 280-50Q286-14 268 0H132Q114-14 120-50Z"/>',b:'<path d="M126-40Q118-136 200-138Q282-136 274-40Q262-84 226-106Q176-78 126-40Z"/>',q:''}];
+const guruh=s=>`<svg viewBox="0 0 600 860" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"><g transform="translate(${300-200*QK} 205)scale(${QK})">${s}</g></svg>`;
+function tanaS(n,oyoq){const d=SOCH[n],t=d.t;return guruh(`<g fill="${d.s}">${d.o}</g>${mirr(`<path d="M272 92Q322 112 330 190L346 322" stroke="${t}" stroke-width="36" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="349" cy="346" r="21" fill="${t}"/><path d="M240 320L234 690" stroke="${t}" stroke-width="54" fill="none" stroke-linecap="round"/>${oyoq?'':`<path d="M208 690Q208 672 234 672Q262 676 270 704Q270 722 238 722Q208 722 208 690Z" fill="${t}"/>`}<path d="M199 20H222V62Q240 70 280 76Q292 100 274 150Q262 210 268 262Q276 300 274 330H199Z" fill="${t}"/>`)}${mirr('<path d="M199 120Q222 118 232 68L252 72Q256 120 274 140Q262 210 268 262Q278 320 280 372H214L200 350H199Z" fill="#fff"/><path d="M199 120Q222 118 232 68M214 372H280" stroke="#d9cfe0" stroke-width="3" fill="none"/>')}<path d="M178 34Q200 52 222 34V46Q200 62 178 46Z" fill="#0002"/>`)}
+function boshS(n){const d=SOCH[n];return guruh(`<circle cx="126" cy="-44" r="15" fill="${d.t}"/><circle cx="274" cy="-44" r="15" fill="${d.t}"/><path d="M126-64Q126-134 200-134Q274-134 274-64Q274 32 200 34Q126 32 126-64Z" fill="${d.t}"/><g fill="${d.s}">${d.b}</g>${d.q}<g fill="#2b1630"><ellipse cx="170" cy="-38" rx="8" ry="11"/><ellipse cx="230" cy="-38" rx="8" ry="11"/></g><circle cx="173" cy="-42" r="3" fill="#fff"/><circle cx="233" cy="-42" r="3" fill="#fff"/><path d="M157-58q12-9 24-3M219-61q12-6 24 3" stroke="${d.s}" stroke-width="4.500" fill="none" stroke-linecap="round"/><path d="M184-4Q200 11 216-4" stroke="#b5413a" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="150" cy="-14" r="12" fill="#f0746b" opacity=".35"/><circle cx="250" cy="-14" r="12" fill="#f0746b" opacity=".35"/><path d="M198-22q4 5 0 8" stroke="#0003" stroke-width="3" fill="none" stroke-linecap="round"/>`)}
+// kiyim qo'g'irchoqning qayeriga tushadi: [x,y,masshtab]
+function joyQ(o,q){const w=o.kw,h=o.kh,c=o.c,n=(cx,ty,k)=>[QX(cx),QY(ty)+h*k*QK/2,k*QK],sig=(H,W)=>Math.min(H/h,W/w);
+ const A={a1:[200,-62,.37],a2:[200,26,.62],a3:[200,38,.5],a4:[346,290,.2],a5:[200,-34,.84],a6:[20,80,.72],a7:[200,0,1],a8:[54,300,.2]}[o.id];if(o.id==='a7')return[QX(200),QY(346),.5*QK];if(A)return n(...A);
+ if(!o.oz){if('tdo'.includes(c))return[QX(o.kx+w/2),QY(o.ky+h/2),QK];if(c==='p')return[QX(200),QY(o.ky+h/2+256),QK]}
+ if('to'.includes(c)){const ys=o.ys||0,ta=(1-ys)*h,ht=c==='t'?264:ta/w>1?390:280,k=Math.min(ht/ta,(c==='t'?384:404)/w);return n(200,(c==='t'?74:70)-ys*h*k,k)}if(c==='d')return n(200,46,sig(500,380));
+ if(c==='p')return n(200,284,h/w>1.45?sig(432,260):sig(250,250));
+ if(c==='s'){const k=Math.min(226/w,230/h);return n(198,752-h*k,k)}
+ if(c==='h'){if(o.id==='h7')return n(262,-160,.4);const W=o.id==='h3'?270:o.id==='h1'?214:190,k=Math.min(W/w,150/h);return n(o.id==='h1'?184:200,(o.id==='h3'?-74:-66)-h*k,k)}
+ if(c==='b'){const k=Math.min(150/w,210/h);return n(376,318,k)}
+ const k=Math.min(90/w,110/h);return n(40,330,k)}
+const TART=['s','p','t','d','o'],UST=['b','h','a'];
+function qogQism(q){const L=q.map(z=>[top1(z[0]),z[5]]).filter(x=>x[0]);return[...TART,...UST].map(c=>L.find(x=>x[1]===c)).filter(Boolean).map(([o,c])=>{const m=S.mos[o.id];return[o.id,...(m?m.slice(0,4):[...joyQ(o),0]),c]})}
+function rasmT([id,x,y,s,r,c]){const o=top1(id);return`<img src="${src(o)}" alt="${esc(o.n)}" data-c="${c}" draggable="false" style="left:${x/6}%;top:${y/8.6}%;width:${o.kw*s/6}%;--a:${r}deg">`}
+function qog(q,f,n){const Q=qogQism(q),P=C=>Q.filter(z=>C.includes(z[5])).map(rasmT).join(''),bo=Q.some(z=>z[5]==='s');return`<div class="kol qg" style="background:${FON[f]||FON[0]}">${tanaS(n,bo)}${P(TART)}${boshS(n)}${P(UST)}</div>`}
+// saqlangan obraz ham, taklif ham shu orqali chiziladi
+const chiz=o=>o.qn!=null?qog(o.q,o.fon,o.qn):kol(o.q,o.fon);
+const hozir=()=>S.qog?qog(qism(),S.fon,S.qn):kol(qism(),S.fon);
+// ---- baho
+function baho(v,ids){const L=ids.map(top1),[, , ,lo,hi,u,suv]=v,w=L.reduce((a,o)=>a+vazn(o),0),R=[];
+ const ozB=L.some(o=>o.oz);
+ let m='',ok=true;const yq=[!L.some(o=>o.c==='d')&&['t','p'].find(c=>!L.some(o=>o.c===c)),!L.some(o=>o.c==='s')&&'s'].find(Boolean);if(yq)return[[false,`${TUR[yq]} yetishmaydi. Uni ham rasmga ol.`],[false,'Obraz to‘liq bo‘lsin.'],[false,'Keyin ranglarni ko‘ramiz.']];
+ if(w<lo){ok=false;m='Sovuq qotib qolamiz. Qalinroq kiyim yoki ustki kiyim qo‘sh.'}
+ else if(w>hi){ok=false;const q=L.slice().sort((a,b)=>vazn(b)-vazn(a))[0];m=`Terlab ketamiz. «${q.n}» juda issiq.`}
+ if(ok&&suv){const qor=v[0]==='qor',s=L.find(o=>o.c==='s');if(!s.oz&&!s.suv){ok=false;m=`«${s.n}» ho‘l bo‘ladi. Suv o‘tmaydigan oyoq kiyim tanla.`}else if(!qor&&!ozB&&!L.some(o=>o.suv&&o.c!=='s')){ok=false;m='Tepamiz ho‘l bo‘ladi. Plash yoki soyabon ol.'}}
+ R.push([ok,ok?'Ob-havoga mos.':m]);
+ const y=L.find(o=>!o.oz&&'tpdso'.includes(o.c)&&!(o.u.includes(u)||suv&&o.suv));
+ R.push([!y,y?`«${y.n}» bu joyga to‘g‘ri kelmaydi.`:'Joyiga mos.']);
+ const r=[];for(const o of L)if(o.r!=='n'&&!r.some(h=>Math.min(Math.abs(h-o.r),360-Math.abs(h-o.r))<=40))r.push(o.r);
+ R.push([r.length<=2,r.length<=2?'Ranglar bir-biriga yarashgan.':'Yorqin ranglar ko‘p bo‘lib ketdi. Bittasini oq, qora yoki jinsi rangga almashtir.']);return R}
+const idlar=()=>qatorlar().map(c=>S.cur[c]);
+const tas=a=>a[Math.random()*a.length|0];
+function tasodif(){const v=vaz?null:tas(VAZ);let eng=null;
+ for(let i=0;i<500;i++){const t={tur:Math.random()<.3?'d':'tp',qosh:{s:1,...Object.fromEntries(['o','b','h','a'].map(c=>[c,bor(c).length&&(vaz?S.qosh[c]:Math.random()<(c==='a'?.35:.5))?1:0]))},cur:{...S.cur}};
+  if(vaz)t.tur=S.tur;if(S.ozim&&(t.tur==='d'?!bor('d').length:!bor('t').length||!bor('p').length))t.tur=S.tur;for(const c in TUR)if(bor(c).length)t.cur[c]=tas(bor(c)).id;const ids=[...(t.tur==='d'?['d']:['t','p']),'s',...['o','b','h','a'].filter(c=>t.qosh[c])].filter(c=>bor(c).length).map(c=>t.cur[c]);
+  const b=baho(v||VAZ[0],ids);if(vaz?b[2][0]:b.every(x=>x[0])){eng=t;break}eng=eng||t}
+ Object.assign(S,eng);S.joy={};saqla();chizTanlash()}
+// ---- ekranlar
+function nav(){$('nav').innerHTML=BOL.map(([i,n,d])=>`<button data-b="${i}" ${i===bol?'aria-current="page"':''}>${oq(d)}${n}</button>`).join('')}
+function och(b){bol=b;nav();$('main').scrollTop=0;({mos:chizMos,tanlash:chizTanlash,topshiriq:chizVaz,shkaf:chizShkaf,obrazlar:chizObraz,reja:chizReja})[b]()}
+const VZ={t:[1.25,128],p:[1.35,138],d:[2.4,230],s:[.72,84],o:[1.1,120],b:[.85,96],h:[.72,84],a:[.72,84]};
+function chizTanlash(){tuzat();tanl=null;const q=qatorlar();if(!q.length){$('main').innerHTML=bosh();$('qoshr').focus();return}const yq=S.ozim?[...(S.tur==='d'?['d']:['t','p']),'s'].filter(c=>!bor(c).length):[];qat=Math.min(qat,q.length-1);
+ $('main').innerHTML=`<div id="tan" class="${kolOch?'k':''}"><section id="chap">${vaz?`<div id="vaz">${ob(vaz[0])}<p><b>${vaz[1]}.</b> ${vaz[2]}</p><button id="voz">Chiqish</button></div>`:''}
+ <div id="top" class="qat"><button class="ch" data-t="tp" aria-pressed="${S.tur==='tp'}">Tepa va past</button>${bor('d').length?`<button class="ch" data-t="d" aria-pressed="${S.tur==='d'}">Ko‘ylak</button>`:''}${['o','b','h','a'].filter(c=>bor(c).length).map(c=>`<button class="ch" data-q="${c}" aria-pressed="${!!S.qosh[c]}">${S.qosh[c]?'':'+ '}${TUR[c]}</button>`).join('')}</div>
+ <div id="qator">${q.map((c,i)=>`<div class="r ${i===qat?'on':''}" data-i="${i}" style="--f:${VZ[c][0]};--m:${VZ[c][1]}px"><span class="nm"></span><button class="ar l" tabindex="-1" aria-label="${TUR[c]}: oldingisi">${oq('M15 4L7 12L15 20')}</button><button class="ar g" tabindex="-1" aria-label="${TUR[c]}: keyingisi">${oq('M9 4L17 12L9 20')}</button><div class="sl" tabindex="0" role="listbox" aria-label="${TUR[c]}">${bor(c).map(o=>`<div role="option" data-id="${o.id}"><img src="${src(o)}" alt="${esc(o.n)}" draggable="false"></div>`).join('')}</div></div>`).join('')}</div>${yq.length?`<div class="yoqq">${yq.map(c=>`<button data-rasm="1">+ ${TUR[c]} rasmga olish</button>`).join('')}</div>`:''}
+ <div class="qat"><button class="b o" id="tas">Tasodifiy</button>${vaz?'<button class="b h" data-tek>Tayyor!</button>':''}<button class="b tel" id="kor" style="margin-left:auto">Terish va saqlash</button></div></section>
+ <section id="ong"><div class="qat">${korin()}</div><div id="doska"></div><div class="qat" id="asbob"></div><div class="qat"><button class="b s tel" id="ort">Orqaga</button><div class="fon">${FON.map((f,i)=>`<button data-f="${i}" style="background:${f}" aria-label="Fon ${i+1}" aria-pressed="${S.fon===i}"></button>`).join('')}</div>${kutKun?`<b>${kunNomi(kutKun)} uchun</b>`:''}<button class="b" id="saq" style="margin-left:auto">Saqlash</button></div></section></div>`;
+ joyla();doska();const r=document.querySelectorAll('.sl')[qat];if(r&&!kolOch)r.focus({preventScroll:true})}
+function joyla(){document.querySelectorAll('.r').forEach((r,i)=>{const c=qatorlar()[i],sl=r.querySelector('.sl'),w=Math.round(Math.min(Math.max(r.clientHeight*({s:1.5,h:1.25,a:1.1,d:.72,p:.95}[c]||1.12),90),r.clientWidth*.5));r.style.setProperty('--w',w+'px');sl._w=w;sl._i=i;
+ sur(sl,bor(c).findIndex(o=>o.id===S.cur[c]),false);if(!sl._k){sl._k=1;sl.onscroll=()=>{const n=Math.round(sl.scrollLeft/sl._w);belgi(sl,n);clearTimeout(sl._t);sl._t=setTimeout(()=>{const o=bor(c)[Math.round(sl.scrollLeft/sl._w)];if(o&&sl.isConnected&&sl.clientWidth&&o.id!==S.cur[c]){S.cur[c]=o.id;saqla();doska()}},110)}}})}
+function belgi(sl,n){if(sl._n===n)return;sl.children[sl._n]?.classList.remove('c');const e=sl.children[n];if(!e)return;e.classList.add('c');sl._n=n;sl.parentNode.querySelector('.nm').textContent=e.firstChild.alt}
+function sur(sl,n,y=true){sl.scrollTo({left:n*sl._w,behavior:y?'smooth':'instant'});belgi(sl,n)}
+function yon(i,d){const c=qatorlar()[i],B=bor(c),n=(B.findIndex(o=>o.id===S.cur[c])+d+B.length)%B.length,sl=document.querySelectorAll('.sl')[i];S.cur[c]=B[n].id;saqla();sur(sl,n,Math.abs(n*sl._w-sl.scrollLeft)<sl._w*3);doska()}
+function faol(i){qat=i;document.querySelectorAll('.r').forEach((r,j)=>r.classList.toggle('on',i===j))}
+function doska(){const D=$('doska');if(!D)return;D.innerHTML=hozir();D.querySelectorAll('img').forEach(m=>{m.tabIndex=0;if(m.dataset.c===tanl)m.classList.add('t')});
+ $('asbob').innerHTML=tanl?`<button class="ik" data-a="kat" aria-label="Kattalashtirish">+</button><button class="ik" data-a="kic" aria-label="Kichraytirish">−</button><button class="ik" data-a="bur">Burish</button>${S.qog?"":'<button class="ik" data-a="old">Oldinga</button>'}<button class="ik" data-a="qay">${S.qog?"Joyiga qaytarish":"Qayta terish"}</button>`:`<p>${S.qog?'Kiyim qiyshiq tursa, bosib sudra yoki kattalashtir.':'Kiyimni sudrab, xohlagan joyingga qo‘y.'}</p>`}
+function joyOl(c){if(S.qog){const id=S.cur[c];if(!S.mos[id])S.mos[id]=[...joyQ(top1(id)),0];return S.mos[id]}if(!S.joy[c]){const q=qism().find(x=>x[5]===c);S.joy[c]=[q[1],q[2],q[3],q[4],0]}return S.joy[c]}
+function asbob(a){if(a==='qay'){if(S.qog)delete S.mos[S.cur[tanl]];else S.joy={};tanl=null}else{const j=joyOl(tanl);if(a==='kat')j[2]=Math.min(j[2]*1.12,2);if(a==='kic')j[2]=Math.max(j[2]/1.12,.15);if(a==='bur')j[3]=(j[3]+15)%360;if(a==='old')j[4]=Math.max(0,...Object.values(S.joy).map(x=>x[4]))+1}saqla();doska()}
+function tekshir(){const i=VAZ.indexOf(vaz),b=baho(vaz,idlar()),n=b.filter(x=>x[0]).length,yangi=n===3&&(S.yul[i]||0)<3;let sov=null;
+ S.yul[i]=Math.max(S.yul[i]||0,n);if(yangi){sov=SOVGA.find(yopiq);if(sov)S.sov.push(sov)}saqla();
+ const o=sov&&!S.ozim&&top1(sov),k=VAZ.findIndex((_,j)=>j!==i&&(S.yul[j]||0)<3);
+ oyna(`<div class="nat">${hozir()}<div><h2>${['Yana urinib ko‘ramiz','Boshlanishi yaxshi','Juda yaqin!','Ajoyib obraz!'][n]}</h2>${yulduz(n)}<ul>${b.map(x=>`<li class="${x[0]?'ha':''}">${esc(x[1])}</li>`).join('')}</ul></div></div>${o?`<div class="sov"><img src="${src(o)}" alt=""><p><b>Sovg‘a: ${o.n}</b><br>Shkafingga qo‘shildi.</p></div>`:''}<div class="qat">${n===3?`${k>=0?`<button class="b h" data-v="${k}">Keyingi topshiriq</button>`:''}<button class="b s" id="osaq">Obrazni saqlash</button>`:'<button class="b h" id="yop">Almashtiraman</button>'}<button class="b s" data-b="topshiriq">Topshiriqlar</button></div>`)}
+function chizVaz(){const y=Object.values(S.yul).reduce((a,b)=>a+b,0);$('main').innerHTML=`<div class="bet"><h2>Topshiriqlar</h2><p>Ob-havo va joyga mos obraz tuz. O‘z kiyimlaringdan tanlaysan. Yulduzlar: ${y} / ${VAZ.length*3}</p><div class="to">${VAZ.map((v,i)=>`<button data-v="${i}">${ob(v[0])}<b>${v[1]}</b>${yulduz(S.yul[i]||0)}<span style="grid-column:1/-1">${v[2]}</span></button>`).join('')}</div></div>`}
+function chizShkaf(){if(S.ozim&&!OZ.length){$('main').innerHTML=bosh();$('qoshr').focus();return}const B=(S.ozim?OZ.slice().reverse():hamma()).filter(o=>o.c===filtr);$('main').innerHTML=`<div class="bet"><h2>Shkaf</h2><p>Kiyimni bossang, uni kiyib ko‘rasan. O‘z kiyimingning rasmi faqat shu qurilmada qoladi.</p><div class="qat" style="margin-bottom:8px"><button class="b h" id="qoshr">Yana kiyim qo‘shish</button></div><div class="qat">${Object.entries(TUR).map(([c,n])=>`<button class="ch" data-k="${c}" aria-pressed="${c===filtr}">${n}</button>`).join('')}</div><div class="gr">${B.map(o=>yopiq(o.id)?`<button class="q" data-b="topshiriq"><img src="${src(o)}" alt=""><span>Sovg‘a</span></button>`:`<button data-kiy="${o.id}"><img src="${src(o)}" alt=""><span>${esc(o.n)}</span></button>`).join('')||'<p>Bu turdan hali kiyiming yo‘q.</p>'}</div></div>`}
+function chizObraz(){$('main').innerHTML=`<div class="bet"><h2>Obrazlarim</h2>${S.obraz.length?`<div class="ob2">${S.obraz.slice().reverse().map(o=>`<button data-o="${o.id}">${chiz(o)}<span>${esc(o.n)}</span></button>`).join('')}</div>`:'<p>Hali obraz yo‘q. «Tanlash» bo‘limida obraz tuzib, «Saqlash»ni bos.</p><button class="b" data-b="tanlash">Obraz tuzish</button>'}</div>`}
+const kk=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const OYL=['yanvar','fevral','mart','aprel','may','iyun','iyul','avgust','sentabr','oktabr','noyabr','dekabr'],KUN=['Yakshanba','Dushanba','Seshanba','Chorshanba','Payshanba','Juma','Shanba'];
+const YIL0=2027;let yil=Math.max(YIL0,new Date().getFullYear()),oy=new Date().getFullYear()<YIL0?0:new Date().getMonth(),kutKun=null;
+const ochOy=d=>{yil=Math.max(YIL0,d.getFullYear());oy=d.getFullYear()<YIL0?0:d.getMonth()};
+const kunNomi=k=>{const[y,m,d]=k.split('-').map(Number);return`${d}-${OYL[m-1]}, ${KUN[new Date(y,m-1,d,12).getDay()].toLowerCase()}`};
+function chizReja(){const bugun=kk(new Date()),n=new Date(yil,oy+1,0,12).getDate(),bosh0=(new Date(yil,oy,1,12).getDay()+6)%7;let bor0=0;
+ const H=Array.from({length:n},(_,i)=>{const k=kk(new Date(yil,oy,i+1,12)),o=S.obraz.find(o=>o.id===S.kun[k]);if(o)bor0++;return`<button data-kun="${k}" class="${k===bugun?'bug':''}" ${o?`style="background:${FON[o.fon]||FON[0]}"`:''} aria-label="${kunNomi(k)}${o?': '+esc(o.n):''}"><b>${i+1}</b>${o?chiz(o):''}</button>`}).join('');
+ $('main').innerHTML=`<div class="bet"><div class="yil"><h2>${OYL[oy][0].toUpperCase()+OYL[oy].slice(1)} ${yil}</h2><button class="ik" data-oy="-1" aria-label="Oldingi oy" ${yil===YIL0&&!oy?'disabled':''}>${oq('M15 4L7 12L15 20')}</button><button class="ik" data-oy="1" aria-label="Keyingi oy" ${oy===11&&yil>=Math.max(YIL0,new Date().getFullYear())?'disabled':''}>${oq('M9 4L17 12L9 20')}</button></div><p>${bor0?`${n} kundan ${bor0} tasiga obraz qo‘yilgan.`:'Kunni bosib, o‘sha kuni nima kiyishingni tanla.'}</p><div class="oylar">${OYL.map((o,i)=>`<button class="ch" data-om="${i}" aria-pressed="${i===oy}">${o[0].toUpperCase()+o.slice(1)}</button>`).join('')}</div><div class="oyk"><i>Du</i><i>Se</i><i>Ch</i><i>Pa</i><i>Ju</i><i>Sh</i><i>Ya</i>${'<span></span>'.repeat(bosh0)}${H}</div></div>`;
+ const t=document.querySelector('.oylar [aria-pressed=true]');t.parentNode.scrollLeft=t.offsetLeft-t.parentNode.clientWidth/2+t.offsetWidth/2}
+// ---- rasmdagi kiyimga mos obraz
+const HAV=[['quyosh','Issiq',0,3],['bulut','Salqin',4,9],['qor','Sovuq',10,99],['yomgir','Yomg‘ir',3,10]],JOY=[['k','Sayr'],['m','Maktab'],['b','Bayram'],['s','Sport']];
+const RANG=[[15,'qizil'],[42,'to‘q sariq'],[70,'sariq'],[165,'yashil'],[195,'havorang'],[255,'ko‘k'],[295,'binafsha'],[340,'pushti'],[361,'qizil']],rangN=h=>RANG.find(r=>h<r[0])[1];
+const fq=(a,b)=>{const d=Math.abs(a-b);return Math.min(d,360-d)};
+let taklif=[];
+function topMos(){const X=S.man==='*',FQ=S.ozim;let M=X?OZ[0]:top1(S.man);const ozi=c=>OZ.some(o=>o.c===c)||M.c===c,H=HAV[S.hav],u=S.joyi,suv=S.hav>1,L=[];
+ const u1=(c,f)=>{if(FQ){const O=OZ.filter(o=>o.c===c&&o.id!==M.id);return O.length?tas(O):null}const B=bor(c).filter(o=>o.id!==M.id&&(FQ?!o.oz:1)&&(o.oz||f(o)));return B.length?tas(B):null};
+ for(let i=0;i<900;i++){if(X)M=tas(OZ);const tur=M.c==='d'?'d':'tp'.includes(M.c)?'tp':FQ?(!ozi('d')?'tp':!ozi('t')&&!ozi('p')?'d':Math.random()<.4?'d':'tp'):Math.random()<.35?'d':'tp',C=[...(tur==='d'?['d']:['t','p']),'s'];
+  if(S.hav===2||Math.random()<[.03,.35,1,.8][S.hav])C.push('o');if(Math.random()<.65)C.push('b');if(Math.random()<[.4,.3,.8,.1][S.hav])C.push('h');if(Math.random()<[.4,.3,.6,.7][S.hav])C.push('a');if(FQ)for(const c of ['o','b','h','a'])if(C.includes(c)&&!ozi(c))C.splice(C.indexOf(c),1);if(!C.includes(M.c))C.push(M.c);
+  const cur={};let b=0,w=0,bad=0;
+  for(const c of C){const H0=S.hav,iss=o=>{const j=o.u.includes(u);
+   if(c==='h'||c==='a')return H0===0?!o.w&&!o.suv:H0===2?o.w>0||o.id==='a4':H0===3?!!o.suv||c==='h'&&o.w<2:!o.suv&&o.id!=='a7';
+   if(c==='o')return H0===2?o.w>2&&(j||o.w>4):H0===3?!!o.suv:o.w<5&&!o.suv&&j;
+   if(c==='s')return H0===0?o.w<2&&j:H0===1?o.w>0&&o.w<4&&o.suv!==2&&j:H0===2?!!o.suv&&o.w>2:!!o.suv&&o.w<4;
+   if(c==='p')return j&&(H0===0?o.w<2:o.w>0);if(c==='t'||c==='d')return j&&(H0===0?o.w<2:H0===2?o.w>0:true);return j};const o=c===M.c?M:u1(c,iss);if(!o)continue;cur[c]=o;
+   w+=vazn(o);if(o===M)continue;if(o.oz&&(S.hav===0&&o.qal===2||S.hav===2&&o.qal===0))b-=3;
+   if(!o.oz){if(o.u.includes(u)||suv&&o.suv)b+=1;else b-=c==='h'||c==='a'?2:4}else b+=2.5}
+  if(w<H[2])b-=(H[2]-w)*1.5;if(w>H[3])b-=(w-H[3])*2;
+  if(suv){if(cur.s&&cur.s!==M&&!cur.s.suv&&!cur.s.oz)b-=5;if(S.hav===3&&!Object.values(cur).some(o=>o.c!=='s'&&(o.suv||o.c==='o'&&o.oz)))b-=5}
+  const g=M.r==='n'?[]:[M.r];let bir=0,qar=0;for(const o of Object.values(cur)){if(o===M)continue;if(o.r==='n'){b+=.9;continue}const d=g.length?Math.min(...g.map(h=>fq(h,o.r))):null;if(d===null){g.push(o.r);b+=1.2;qar=2}else if(d<=40){b+=1;bir=1}else if(g.length<2&&fq(g[0],o.r)>=130){g.push(o.r);b+=.8;qar=1}else{g.push(o.r);b-=3.5}}
+  L.push({M,b:b/Math.sqrt(C.length)+Math.random()*.5,tur,cur,g,bir,qar})}
+ L.sort((a,b)=>b.b-a.b);taklif=[];const bo=new Set();
+ const kalit=x=>['t','p','d','s','o'].map(c=>x.cur[c]?.id).join();for(const q of [1,0])for(const x of L){if(taklif.length>2)break;if(taklif.some(y=>kalit(y)===kalit(x)))continue;const A=['t','p','d','s','o'].filter(c=>x.cur[c]&&x.cur[c]!==M).map(c=>x.cur[c].id);if(q&&A.some(i=>bo.has(i)))continue;A.forEach(i=>bo.add(i));taklif.push(x)}
+ taklif=taklif.map(x=>{const esk=S,cur={...S.cur};for(const c in x.cur)cur[c]=x.cur[c].id;S={...S,ozim:0,tur:x.tur,cur,joy:{},qosh:Object.fromEntries(Object.keys(x.cur).map(c=>[c,1]))};const q=qism();S=esk;
+  const M=x.M,r=M.rn||(M.r==='n'?'':rangN(M.r)),K=r&&r[0].toUpperCase()+r.slice(1);
+  const izoh=M.r==='n'?(x.g.length?`Sokin rangga bitta yorqin rang yarashadi: ${rangN(x.g[0])}.`:'Hammasi sokin rangda, tinch ko‘rinadi.'):x.qar===1?`${K} va ${rangN(x.g[1])}: qarama-qarshi ranglar bir-birini ochadi.`:x.bir?`${K} rangga yaqin tuslar tanlandi.`:`Sokin ranglar ${r} rangni ko‘rsatib turadi.`;const yoq=FQ?[...(x.tur==='d'?['d']:['t','p']),'s'].filter(c=>!x.cur[c]):[];return{q:q.filter(z=>x.cur[z[5]]),yoq,izoh:yoq.length?`${yoq.map(c=>({t:'Tepa kiyiming',p:'Past kiyiming',d:'Ko‘ylaging',s:'Oyoq kiyiming'}[c]||TUR[c])).join(' va ').replace(/ va (.)/,(m,a)=>' va '+a.toLowerCase())} hali yo‘q. Uni ham rasmga ol.`:izoh}})}
+function chizMos(yangi=true){if(S.man==='*'&&!OZ.length)S.man='t9';if(S.man!=='*'&&(!top1(S.man)||yopiq(S.man)||S.ozim&&OZ.length&&!top1(S.man).oz))S.man=OZ.length?'*':'t9';if(S.ozim&&!OZ.length){$('main').innerHTML=bosh();$('qoshr').focus();return}if(yangi)topMos();const M=S.man==='*'?OZ[OZ.length-1]:top1(S.man),O=OZ.slice().reverse();
+ $('main').innerHTML=`<div class="bet"><div class="mo"><section class="men"><button class="b h" id="qoshr">${O.length?'Yana kiyim qo‘shish':'Kiyimlarimni rasmga olaman'}</button>${S.man==='*'?'<p>Bitta kiyimni bossang, unga mosini topaman.</p>':`<div class="ri"><img src="${src(M)}" alt="${esc(M.n)}"></div>`}${S.man==='*'?'':M.oz?`<div class="rg"><i style="background:${esc(M.rc||'#ccc')}"></i>${esc(M.n)}</div>`:''}${O.length?`<div class="sq"><button data-man="*" aria-pressed="${S.man==='*'}" style="font-weight:600;font-size:14px;flex-basis:84px">Hammasi</button>${O.map(o=>`<button data-man="${o.id}" aria-pressed="${o.id===S.man}" aria-label="${esc(o.n)}"><img src="${o.img}" alt=""></button>`).join('')}</div>`:'<p>Ko‘ylak, shim, tufli… har birini yerga yoyib, odamsiz rasmga ol. Bir nechta rasmni birdan tanlasa ham bo‘ladi. Obrazni o‘z kiyimlaringdan tuzaman.</p>'}${O.length?`<div class="bori">${['t','p','d','s','o'].map(c=>{const n=OZ.filter(o=>o.c===c).length;return`<span class="${n?'':'yq'}">${TUR[c]}: ${n}</span>`}).join('')}</div>`:''}</section>
+ <section><h2 style="font-size:clamp(21px,2.6vw,30px);margin-bottom:10px">O‘z kiyimlaringdan obrazlar</h2><div class="qat">${HAV.map((h,i)=>`<button class="ch" data-hv="${i}" aria-pressed="${i===S.hav}">${h[1]}</button>`).join('')}</div><div class="qat" style="margin-top:8px">${JOY.map(([k,n])=>`<button class="ch" data-jy="${k}" aria-pressed="${k===S.joyi}">${n}</button>`).join('')}</div>
+ <div class="uch">${taklif.map((x,i)=>`<button data-tk="${i}">${S.qog?qog(x.q,0,S.qn):kol(x.q,0)}<span>${x.izoh}</span></button>`).join('')}</div><div class="qat" style="margin-top:12px"><button class="b" id="yana">Yana boshqasini top</button>${korin()}</div></section></div></div>`}
+function kiyOb(o){S.qosh={s:1};S.joy={};o.q.forEach(([id,x,y,s,r,c],n)=>{if(!top1(id))return;S.cur[c]=id;S.joy[c]=[x,y,s,r,n];if(c==='d')S.tur='d';else if('tp'.includes(c))S.tur='tp';else S.qosh[c]=1});S.fon=o.fon||0;if(o.izoh==null){S.qog=o.qn!=null?1:0;if(o.qn!=null)S.qn=o.qn}saqla();vaz=null;qat=0;och('tanlash')}
+function rangTop(C){const d=C.getContext('2d').getImageData(0,0,C.width,C.height).data,B=Array.from({length:24},()=>[0,0,0,0]),N=[0,0,0,0];let j=0,r1=0;
+ for(let i=0;i<d.length;i+=16){if(d[i+3]<250)continue;const r=d[i],g=d[i+1],b=d[i+2],x=Math.max(r,g,b),n=Math.min(r,g,b),s=x?(x-n)/x:0;j++;let h=0;if(x>n){h=x===r?(g-b)/(x-n)%6:x===g?(b-r)/(x-n)+2:(r-g)/(x-n)+4;h=(h*60+360)%360}
+  const jig=h>8&&h<48&&(x<150||s<.42);const k=s>.24&&x>45&&!jig?B[h/15|0]:N;if(k!==N)r1++;k[0]++;k[1]+=r;k[2]+=g;k[3]+=b}
+ const ort=k=>[1,2,3].map(i=>Math.round(k[i]/(k[0]||1)));
+ if(r1>j*.34){let m=0,en=-1;B.forEach((k,i)=>{const t=k[0]+(B[(i+1)%24][0]+B[(i+23)%24][0])*.6;if(t>en){en=t;m=i}});const [r,g,b]=ort(B[m][0]?B[m]:N);return{r:m*15+7,rn:rangN(m*15+7),rc:`rgb(${r},${g},${b})`}}
+ const[r,g,b]=ort(N),x=Math.max(r,g,b),n=Math.min(r,g,b);return{r:'n',rn:x-n>34&&r>b?(x<160?'jigarrang':'och jigarrang'):x>198?'oq':x<75?'qora':'kulrang',rc:`rgb(${r},${g},${b})`}}
+// ---- oyna
+let oldF=null;
+function oyna(h){oldF=document.activeElement;$('oyi').innerHTML=h;$('oy').hidden=false;($('oyi').querySelector('input[type=text]')||$('oyi').querySelector('button'))?.focus()}
+function yop(){$('oy').hidden=true;$('oyi').innerHTML='';if(oldF?.isConnected)oldF.focus({preventScroll:true})}
+function saqOyna(){oyna(`<h2>Obrazni saqlash</h2><div style="width:150px;margin:auto">${hozir()}</div><label>Nomi<input type="text" id="nom" maxlength="30" value="${S.obraz.length+1}-obraz"></label><div class="qat"><button class="b h" id="nsaq">Saqlash</button><button class="b s" id="yop">Bekor</button></div>`);$('nom').select()}
+function obOyna(id){const o=S.obraz.find(x=>x.id===id);oyna(`<div class="nat">${chiz(o)}<div><h2>${esc(o.n)}</h2><p>${o.q.map(x=>esc(top1(x[0])?.n||'')).filter(Boolean).join(', ')}</p></div></div><div class="qat"><button class="b h" data-kiyo="${id}">Kiyib ko‘rish</button><button class="b" data-bugun="${id}">Bugunga qo‘yish</button><button class="b s" data-och="${id}">O‘chirish</button><button class="b s" id="yop">Yopish</button></div>`)}
+function kunOyna(k){oyna(`<h2>${kunNomi(k)}</h2><p style="margin-bottom:10px">Shu kuni nima kiyaman?</p>${S.obraz.length?`<div class="ob2">${S.obraz.slice().reverse().map(o=>`<button data-kq="${k}|${o.id}">${chiz(o)}<span>${esc(o.n)}</span></button>`).join('')}</div>`:'<p>Hali saqlangan obraz yo‘q. Obraz tuzib saqlasang, shu kunga qo‘yiladi.</p>'}<div class="qat">${S.kun[k]?`<button class="b s" data-kq="${k}|0">Bo‘shatish</button>`:''}<button class="b h" data-ky="${k}">Yangi obraz tuzish</button><button class="b s" id="yop">Yopish</button></div>`)}
+// ---- o'z rasmi
+let asl=null;
+let rtur='t',rqal=1,navb=[],jami=0;
+function rasmOyna(){let f=$('fay');if(!f){f=document.createElement('input');f.type='file';f.id='fay';f.accept='image/*';f.hidden=true;f.multiple=true;document.body.append(f)}f.value='';f.click()}
+function rasmKor(){oyna(`<h2>Bu qanaqa kiyim?${jami>1?` ${jami-navb.length}/${jami}`:''}</h2><canvas id="rk"></canvas><p id="tsor" hidden style="color:var(--hot);font-weight:600">Avval turini tanla.</p><div class="tr">${Object.entries(TUR).map(([c,n])=>`<button data-rt="${c}" aria-pressed="false">${n}</button>`).join('')}</div><div class="tr" style="grid-template-columns:repeat(3,minmax(0,1fr))">${['Yupqa','O‘rtacha','Qalin'].map((n,i)=>`<button data-ql="${i}" aria-pressed="false">${n}</button>`).join('')}</div><label>Atrofi yaxshi kesilmagan bo‘lsa, sur<input type="range" id="kuch" min="0" max="120" value="38" style="width:100%"></label><div class="qat"><button class="b h" id="rsaq">${navb.length?'Keyingisi':'Shkafga qo‘shish'}</button><button class="b s" id="otk">Kerak emas</button></div>`)}
+function turBelgi(){document.querySelectorAll('[data-rt]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.rt===rtur));document.querySelectorAll('[data-ql]').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.ql===rqal));$('rsaq').style.opacity=rtur?1:.45}
+function keyin(){if(navb.length)rasmOl(navb.shift());else{yop();vaz=null;och('mos')}}
+async function rasmOl(f){const im=new Image(),u=URL.createObjectURL(f);im.src=u;try{await im.decode()}catch(e){oyna('<h2>Bu rasm ochilmadi</h2><p>Boshqa rasm tanla (JPG yoki PNG).</p><div class="qat"><button class="b h" id="boshqa">Boshqa rasm</button><button class="b s" id="otk">O‘tkazib yuborish</button></div>');return}
+ const k=Math.min(1,560/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=im.naturalWidth*k;c.height=im.naturalHeight*k;const x=c.getContext('2d');x.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);asl=x.getImageData(0,0,c.width,c.height);rasmKor();masofa();for(const t of [asl.t,asl.t*.6|0,0]){$('kuch').value=t;kes();if(!$('rk')._bosh&&$('rk')._ul>.07)break}rqal=1;rtur='';turBelgi()}
+// fonni chetdagi ranglardan tekislik qilib topamiz (yorug'lik notekis bo'lsa ham), keyin undan farqli joy kiyim bo'ladi
+function masofa(){const w=asl.width,h=asl.height,d=asl.data,I=[];for(let x=0;x<w;x+=2)for(const y of[1,h-2])I.push(y*w+x);for(let y=0;y<h;y+=2)for(const x of[1,w-2])I.push(y*w+x);
+ const med=[0,1,2].map(k=>{const a=I.map(i=>d[i*4+k]).sort((p,q)=>p-q);return a[a.length>>1]});let J=I,F=null;
+ for(let t=0;t<3;t++){const f0=F,qol=i=>{const u=i%w/w-.5,v=(i/w|0)/h-.5;let s=0;for(let k=0;k<3;k++){const m=f0?f0[k][0]+f0[k][1]*u+f0[k][2]*v:med[k];s+=(d[i*4+k]-m)**2}return s<(f0?2400:9000)};J=I.filter(qol);if(J.length<I.length*.25)J=I;
+  F=[0,1,2].map(k=>{let n=0,su=0,sv=0,uu=0,vv=0,uv=0,z=0,zu=0,zv=0;for(const i of J){const u=i%w/w-.5,v=(i/w|0)/h-.5,c=d[i*4+k];n++;su+=u;sv+=v;uu+=u*u;vv+=v*v;uv+=u*v;z+=c;zu+=c*u;zv+=c*v}
+   const M=[[n,su,sv,z],[su,uu+.001,uv,zu],[sv,uv,vv+.001,zv]];for(let a=0;a<3;a++)for(let b=0;b<3;b++)if(a!==b){const q=M[b][a]/M[a][a];for(let c=a;c<4;c++)M[b][c]-=q*M[a][c]}return M.map((r,a)=>r[3]/r[a])})}
+ const D=new Float32Array(w*h);for(let i=0;i<w*h;i++){const u=i%w/w-.5,v=(i/w|0)/h-.5,e=[0,1,2].map(k=>d[i*4+k]-(F[k][0]+F[k][1]*u+F[k][2]*v)),l=(e[0]+e[1]+e[2])/3,ch=Math.hypot(e[0]-l,e[1]-l,e[2]-l);D[i]=Math.hypot(ch*1.5,(l<0?.75:1)*l*1.5)}
+ // eng yaxshi chegara (Otsu)
+ const H=new Array(128).fill(0);for(const x of D)H[Math.min(127,x|0)]++;let jam=0;H.forEach((n,i)=>jam+=n*i);let n0=0,s0=0,en=0,t=30;H.forEach((n,i)=>{n0+=n;s0+=n*i;const n1=w*h-n0;if(!n0||!n1)return;const q=n0*n1*(s0/n0-(jam-s0)/n1)**2;if(q>en){en=q;t=i}});
+ asl.D=D;asl.t=Math.round(Math.max(12,Math.min(40,t*.8)))}
+function kes(){const w=asl.width,h=asl.height,N=w*h,d=new Uint8ClampedArray(asl.data),t=+$('kuch').value,D=asl.D;let m=new Uint8Array(N).fill(1);
+ if(t){const q=[],qo=i=>{if(m[i]&&D[i]<t){m[i]=0;q.push(i)}};for(let x=0;x<w;x++){qo(x);qo((h-1)*w+x)}for(let y=0;y<h;y++){qo(y*w);qo(y*w+w-1)}
+  const oq=()=>{while(q.length){const i=q.pop(),x=i%w;if(x)qo(i-1);if(x<w-1)qo(i+1);if(i>=w)qo(i-w);if(i<N-w)qo(i+w)}};oq();
+  // ichidagi katta teshiklar (qo'ltiq orasi) ham fon
+  const k=new Uint8Array(N);for(let i=0;i<N;i++)if(m[i]&&!k[i]&&D[i]<t*.6){const a=[i];k[i]=1;for(let j=0;j<a.length;j++){const p=a[j],x=p%w;for(const r of[x?p-1:-1,x<w-1?p+1:-1,p-w,p+w])if(r>=0&&r<N&&m[r]&&!k[r]&&D[r]<t*.6){k[r]=1;a.push(r)}}if(a.length>N*.004)for(const p of a)m[p]=0}
+  // yeyilgan joylarni yopish: kengaytirib, qaytarib toraytiramiz
+  const yoy=(M,v,r)=>{for(const[s,A,B]of[[1,w,h],[w,h,w]]){const O=M.slice();for(let b=0;b<B;b++){const o=s===1?b*w:b;let u=-99;for(let a=0;a<A;a++){if(M[o+a*s]===v)u=a;if(a-u<=r)O[o+a*s]=v}u=1e9;for(let a=A-1;a>=0;a--){if(M[o+a*s]===v)u=a;if(u-a<=r)O[o+a*s]=v}}M=O}return M};
+  m=yoy(yoy(m,1,4),0,4);m=yoy(yoy(m,0,3),1,3);
+  // mayda bo'laklarni tashlash
+  const c=new Int32Array(N),L=[0];for(let i=0;i<N;i++)if(m[i]&&!c[i]){const a=[i],n=L.length;c[i]=n;for(let j=0;j<a.length;j++){const p=a[j],x=p%w;for(const r of[x?p-1:-1,x<w-1?p+1:-1,p-w,p+w])if(r>=0&&r<N&&m[r]&&!c[r]){c[r]=n;a.push(r)}}L.push(a.length)}
+  const mx=Math.max(...L);for(let i=0;i<N;i++)if(m[i]&&L[c[i]]<mx*.06)m[i]=0;
+  for(let i=0;i<N;i++){if(!m[i])d[i*4+3]=0;else{const x=i%w;if(x&&!m[i-1]||x<w-1&&!m[i+1]||i>=w&&!m[i-w]||i<N-w&&!m[i+w])d[i*4+3]=130}}}
+ let a=w,b=h,e=0,f=0,ul=0;for(let i=0;i<N;i++)if(m[i]){ul++;const x=i%w,y=i/w|0;if(x<a)a=x;if(x>e)e=x;if(y<b)b=y;if(y>f)f=y}
+ const C=$('rk');C._ul=ul/N;if(e<=a||f<=b){C.width=C.height=40;C._bosh=1;return}C._bosh=0;const T=document.createElement('canvas');T.width=w;T.height=h;T.getContext('2d').putImageData(new ImageData(d,w,h),0,0);C.width=e-a+1;C.height=f-b+1;C.getContext('2d').drawImage(T,-a,-b)}
+function dbOch(){return new Promise(r=>{try{const q=indexedDB.open('nima-kiyaman',1);q.onupgradeneeded=()=>q.result.createObjectStore('k',{keyPath:'id'});q.onsuccess=()=>{db=q.result;db.transaction('k').objectStore('k').getAll().onsuccess=e=>{OZ=e.target.result;r()}};q.onerror=()=>r()}catch(e){r()}})}
+// yelka chizig'i: kenglik birinchi marta to'liq bo'lgan qator (kapyushon va ortiqcha iplar hisobga kirmaydi)
+function yelka(C){const w=C.width,h=C.height,d=C.getContext('2d').getImageData(0,0,w,h).data,E=[];for(let y=0;y<h;y++){let n=0;for(let x=0;x<w;x++)if(d[(y*w+x)*4+3]>99)n++;E.push(n)}const m=Math.max(...E)*.6;let i=E.findIndex((n,y)=>n>m&&(E[y+3]??n)>m);return i<0||i>h*.5?0:i/h}
+function rasmSaq(){const C=$('rk'),c=rtur;if(C._bosh)return;if(!c){document.querySelector('[data-rt]').focus();$('tsor').hidden=false;return}const E={t:[330,290],p:[200,400],d:[270,480],o:[350,360],s:[270,160],b:[220,300],h:[280,190],a:[240,260]}[c],k=Math.min(E[0]/C.width,E[1]/C.height);const o={id:'oz'+Date.now(),c,n:'',w:0,u:'kmbsd',...rangTop(C),qal:rqal,ys:'to'.includes(c)?yelka(C):0,oz:1,img:C.toDataURL('image/webp',.85),kw:C.width*k,kh:C.height*k};
+ o.n=o.rn[0].toUpperCase()+o.rn.slice(1)+' '+{t:'kofta',p:'past kiyim',d:'ko‘ylak',o:'ustki kiyim',s:'oyoq kiyim',b:'sumka',h:'bosh kiyim',a:'taqinchoq'}[c];OZ.push(o);S.man='*';if('obha'.includes(c))S.qosh[c]=1;if('tp'.includes(c))S.tur='tp';saqla();try{db?.transaction('k','readwrite').objectStore('k').put(o)}catch(e){}filtr=c;keyin()}
+function kiy(id){const o=top1(id);S.cur[o.c]=id;if(o.c==='d')S.tur='d';else if('tp'.includes(o.c))S.tur='tp';else S.qosh[o.c]=1;S.joy={};saqla();kolOch=false;qat=qatorlar().indexOf(o.c);och('tanlash')}
+// ---- bosish
+document.addEventListener('click',e=>{const b=e.target.closest('button,.sl>div');if(!b)return;const D=b.dataset,i=b.id;
+ if(b.matches('.sl>div')){const sl=b.parentNode;faol(sl._i);const n=[...sl.children].indexOf(b),c=qatorlar()[sl._i];S.cur[c]=b.dataset.id;saqla();sur(sl,n);doska();return}
+ if(D.b){if(!$('oy').hidden)yop();if(D.b!=='tanlash')vaz=null;kutKun=null;kolOch=false;och(D.b)}
+ else if(b.classList.contains('ar')){const n=+b.parentNode.dataset.i;faol(n);yon(n,b.classList.contains('l')?-1:1)}
+ else if(D.t){S.tur=D.t;S.joy={};saqla();chizTanlash()}
+ else if(D.q){S.qosh[D.q]=S.qosh[D.q]?0:1;S.joy={};saqla();if(S.qosh[D.q])qat=qatorlar().indexOf(D.q);chizTanlash();document.querySelector('.r.on')?.scrollIntoView({block:'nearest'})}
+ else if(D.f){S.fon=+D.f;saqla();doska();document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+ else if(D.a)asbob(D.a)
+ else if(D.v){if(!$('oy').hidden)yop();vaz=VAZ[+D.v];kolOch=false;qat=0;och('tanlash')}
+ else if('tek'in D)tekshir()
+ else if(D.k){filtr=D.k;chizShkaf();document.querySelector(`[data-k=${filtr}]`).focus()}
+ else if(D.kiy){const o=top1(D.kiy);if(o.oz)oyna(`<h2>${esc(o.n)}</h2><img src="${src(o)}" alt="" style="max-height:240px;margin:auto;max-width:100%"><div class="qat"><button class="b h" data-ozk="${o.id}">Kiyib ko‘rish</button><button class="b" data-moz="${o.id}">Mosini top</button><button class="b s" data-ozo="${o.id}">O‘chirish</button><button class="b s" id="yop">Yopish</button></div>`);else kiy(D.kiy)}
+ else if(D.moz){S.man=D.moz;saqla();yop();och('mos')}
+ else if(D.ozk){yop();kiy(D.ozk)}
+ else if(D.ozo){OZ=OZ.filter(o=>o.id!==D.ozo);try{db?.transaction('k','readwrite').objectStore('k').delete(D.ozo)}catch(e){}tuzat();saqla();yop();chizShkaf()}
+ else if(D.o)obOyna(+D.o)
+ else if(D.kiyo){const o=S.obraz.find(x=>x.id===+D.kiyo);yop();kolOch=false;kiyOb(o)}
+ else if(D.tk){kolOch=innerWidth<=800;kiyOb(taklif[+D.tk])}
+ else if(D.man){S.man=D.man;saqla();chizMos();document.querySelector(`[data-man="${D.man}"]`)?.focus()}
+ else if(D.hv){S.hav=+D.hv;saqla();chizMos();document.querySelector(`[data-hv="${D.hv}"]`).focus()}
+ else if(D.qg){if(D.qg==='2')S.qn=(S.qn+1)%SOCH.length;else S.qog=+D.qg;saqla();tanl=null;if(bol==='mos')chizMos(false);else chizTanlash();document.querySelector(`[data-qg="${D.qg}"]`)?.focus()}
+ else if(D.rasm)rasmOyna()
+ else if(D.ql){rqal=+D.ql;turBelgi()}
+ else if(D.jy){S.joyi=D.jy;saqla();chizMos();document.querySelector(`[data-jy=${D.jy}]`).focus()}
+ else if(D.rt){rtur=D.rt;turBelgi()}
+ else if(i==='yana'){chizMos();$('yana').focus()}
+ else if(i==='otk')keyin()
+ else if(i==='boshqa')rasmOyna()
+ else if(D.bugun){S.kun[kk(new Date())]=+D.bugun;saqla();yop();ochOy(new Date());och('reja')}
+ else if(D.och){S.obraz=S.obraz.filter(o=>o.id!==+D.och);saqla();yop();chizObraz()}
+ else if(D.oy){oy+=+D.oy;if(oy>11){oy=0;yil++}if(oy<0){oy=11;yil--}chizReja();document.querySelector(`[data-oy="${D.oy}"]`)?.focus()}
+ else if(D.om){oy=+D.om;chizReja();document.querySelector(`[data-om="${D.om}"]`).focus()}
+ else if(D.kun)kunOyna(D.kun)
+ else if(D.ky){yop();kutKun=D.ky;vaz=null;kolOch=false;och('tanlash')}
+ else if(D.kq){const[k,o]=D.kq.split('|');if(+o)S.kun[k]=+o;else delete S.kun[k];saqla();yop();chizReja()}
+ else if(i==='tas')tasodif()
+ else if(i==='kor'){kolOch=true;chizTanlash()}
+ else if(i==='ort'){kolOch=false;chizTanlash()}
+ else if(i==='voz'){vaz=null;och('topshiriq')}
+ else if(i==='saq'||i==='osaq'){if(!$('oy').hidden)yop();saqOyna()}
+ else if(i==='nsaq'){S.obraz.push({id:Date.now(),n:$('nom').value.trim()||'Obraz',q:qism(),fon:S.fon,...(S.qog?{qn:S.qn}:{})});if(kutKun)S.kun[kutKun]=S.obraz[S.obraz.length-1].id;saqla();yop();vaz=null;kolOch=false;if(kutKun){ochOy(new Date(kutKun+'T12:00'));kutKun=null;och('reja')}else och('obrazlar')}
+ else if(i==='yop')yop()
+ else if(i==='qoshr')rasmOyna()
+ else if(i==='rsaq')rasmSaq()});
+document.addEventListener('change',e=>{if(e.target.id==='fay'&&e.target.files[0]){navb=[...e.target.files];jami=navb.length;rasmOl(navb.shift())}});
+document.addEventListener('input',e=>{if(e.target.id==='kuch'&&asl)kes()});
+// sudrash
+document.addEventListener('pointerdown',e=>{const r=e.target.closest('.r');if(r)faol(+r.dataset.i);
+ const m=e.target.closest('#doska img');if(!m){if(e.target.closest('#doska')&&tanl){tanl=null;doska()}return}e.preventDefault();const c=m.dataset.c,K=m.parentNode.getBoundingClientRect(),j=joyOl(c),x0=e.clientX,y0=e.clientY,a=j[0],b=j[1];
+ tanl=c;doska();const el=document.querySelector(`#doska img[data-c=${c}]`);el.focus({preventScroll:true});
+ const mv=v=>{if(v.pointerId!==e.pointerId)return;j[0]=Math.max(0,Math.min(600,a+(v.clientX-x0)*600/K.width));j[1]=Math.max(0,Math.min(860,b+(v.clientY-y0)*600/K.width));el.style.left=j[0]/6+'%';el.style.top=j[1]/8.6+'%'};
+ const up=()=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up);removeEventListener('pointercancel',up);saqla()};addEventListener('pointermove',mv);addEventListener('pointerup',up);addEventListener('pointercancel',up)});
+// strelkalar
+document.addEventListener('keydown',e=>{const a=document.activeElement,O=!$('oy').hidden,y={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+ if(e.key==='Escape'){if(O)yop();else if(tanl){tanl=null;doska();document.querySelectorAll('.sl')[qat]?.focus()}else if(kolOch){kolOch=false;chizTanlash()}return}
+ if(a?.matches('input[type=text],select,input[type=range]')){if(e.key==='Enter'&&a.id==='nom')$('nsaq').click();return}
+ const S1=!O&&bol==='tanlash'&&(a===document.body||a?.matches('.sl'));
+ if(S1&&(e.key===' '||e.key==='Enter')){e.preventDefault();if(e.key===' ')tasodif();else if(vaz)tekshir();else saqOyna();return}
+ const m=!O&&a?.matches('#doska img')?a:null;
+ if(m&&(e.key==='Enter'||e.key===' ')){e.preventDefault();const c=m.dataset.c;tanl=tanl===c?null:c;doska();document.querySelector(`#doska img[data-c=${c}]`).focus();return}
+ if(!y)return;e.preventDefault();
+ if(m&&tanl===m.dataset.c){const j=joyOl(tanl);j[0]=Math.max(0,Math.min(600,j[0]+y[0]*14));j[1]=Math.max(0,Math.min(860,j[1]+y[1]*14));saqla();const c=tanl;doska();document.querySelector(`#doska img[data-c=${c}]`).focus();return}
+ if(S1){if(y[0]){yon(qat,y[0]);return}const n=qat+y[1],L=document.querySelectorAll('.sl');if(L[n]){faol(n);L[n].focus({preventScroll:true});L[n].parentNode.scrollIntoView({block:'nearest'});return}if(y[1]<0){document.querySelector('#top button')?.focus();return}$('tas').focus();return}
+ // eng yaqin tugma
+ const F=[...(O?$('oyi'):document).querySelectorAll('button:not([tabindex="-1"]),input,select,.sl,#doska img')].filter(x=>x!==a&&x.offsetParent);if(!a||a===document.body){F[0]?.focus();return}
+ const r=a.getBoundingClientRect(),cx=r.x+r.width/2,cy=r.y+r.height/2;let k=null,en=1e9;
+ for(const f of F){const q=f.getBoundingClientRect(),dx=Math.max(q.x-cx,0,cx-q.right),dy=Math.max(q.y-cy,0,cy-q.bottom),mx=q.x+q.width/2-cx,my=q.y+q.height/2-cy,old=y[0]?mx*y[0]:my*y[1];if(old<8)continue;const s=(y[0]?Math.abs(mx)+dy*4:dy+Math.abs(my)*.3+dx*3+Math.abs(mx)*.1);if(s<en){en=s;k=f}}
+ if(k){k.focus();k.scrollIntoView({block:'nearest'});const i=[...document.querySelectorAll('.sl')].indexOf(k);if(i>=0)faol(i)}});
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(bol==='tanlash')joyla()},120)});
+window.__sinov={qog,joyQ,T:()=>taklif,top1,VAZ,baho,BOR,SOVGA};
+dbOch().then(()=>{S.ozim=1;// eski obrazlardagi chizilgan kiyimlar ko'rinmasin
+ const oz=z=>String(z[0]).startsWith('oz');if(!S.eski&&S.obraz.some(o=>!o.q.every(oz)))S.eski={obraz:S.obraz,kun:{...S.kun}};S.obraz=S.obraz.map(o=>({...o,q:o.q.filter(oz)})).filter(o=>o.q.length);for(const k in S.kun)if(!S.obraz.some(o=>o.id===S.kun[k]))delete S.kun[k];
+ tuzat();saqla();och('mos')});
+}
+</script></body></html>
