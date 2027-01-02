@@ -45,5 +45,5 @@ tugma.textContent='Yuklab olish';tugma.onclick=()=>yukla(true);
 (async()=>{if(ornat){history.replaceState(null,'',location.pathname);ofl.classList.add('tepa');return yukla(true)}
  if(await(await caches.open(C)).match(BELGI)){bitdi=true;if(!ekranda)tayyor();if(navigator.onLine)yukla(false);return}
  if(ekranda)return yukla(true);
- ofl.hidden=false;gap('Bir marta yuklab oling (5 MB), keyin Wi-Fi siz ham ochiladi.')})().catch(()=>{})
+ ofl.hidden=false;gap('Bir marta yuklab oling (6 MB), keyin Wi-Fi siz ham ochiladi.')})().catch(()=>{})
 })()
