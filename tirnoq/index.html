@@ -217,6 +217,6 @@ $('qut').innerHTML=`<img alt="Tirnoqlaringiz rasmi" src="${data}"><p id="izoh">$
 $('yop').onclick=()=>$('oy').close();if(ul)$('ulash').onclick=()=>navigator.share({files:[fayl]}).catch(e=>{if(e.name!='AbortError')$('izoh').textContent='Yuborib bo‘lmadi. Rasmni bosib turib saqlang.'});$('oy').showModal()}
 catch(e){console.error(e);$('qut').innerHTML='<p>Rasm chiqmadi. Ekranni suratga olsangiz ham bo‘ladi.</p><button class="t" id="yop">Yopish</button>';$('yop').onclick=()=>$('oy').close();$('oy').showModal()}b.disabled=false};
 $('oy').addEventListener('click',e=>{if(e.target==$('oy'))$('oy').close()});
-try{const t=Telegram.WebApp;t.ready();t.expand();if(t.isVersionAtLeast('7.7'))t.disableVerticalSwipes();if(t.isVersionAtLeast('6.1')){t.setHeaderColor('#1f6659');t.setBackgroundColor('#1f6659')}}catch(e){}
+try{const t=Telegram.WebApp;t.ready();t.expand();if(t.isVersionAtLeast('7.7'))t.disableVerticalSwipes();if(t.isVersionAtLeast('6.1')){t.setHeaderColor('#1f6659');t.setBackgroundColor('#1f6659');if(sessionStorage.nk){t.BackButton.onClick(()=>location.replace('../nk/'+location.hash.replace(/(start_param%3D)[^%&]*/,'$1')));t.BackButton.show()}}}catch(e){}
 chiz();panel();
 </script></body></html>
