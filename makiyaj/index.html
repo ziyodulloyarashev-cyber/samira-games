@@ -133,6 +133,6 @@ function yur(t){requestAnimationFrame(yur);const dt=Math.min(50,t-oxV);oxV=t;con
  if(kir){kir=false;g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,cv.width,cv.height);chiz(g,C(),H,S.q,{oc,nx,ny,asl,ush,v:sokin?900:t});
   if(kur){g.strokeStyle='#fff';g.lineWidth=4;g.beginPath();g.arc(kur.x,kur.y,Math.max(7,radi()),0,7);g.stroke();g.strokeStyle=op?'#e8442f':'#0f4d3f';g.lineWidth=2;g.stroke()}}}
 new ResizeObserver(()=>{olcha();if(tayyor)chiroq()}).observe($('sahna'));
-const TS=document.createElement('script');if(TGDA){TS.onload=()=>{const b=window.Telegram?.WebApp?.BackButton;if(b){b.show();b.onClick(()=>tayyor?bitir(false):history.back())}};TS.src='https://telegram.org/js/telegram-web-app.js';document.head.append(TS)}
+const TS=document.createElement('script');if(TGDA){TS.onload=()=>{const b=window.Telegram?.WebApp?.BackButton;if(b){b.show();b.onClick(()=>tayyor?bitir(false):location.replace('../nk/'+location.hash.replace(/(start_param%3D)[^%&]*/,'$1')))}};TS.src='https://telegram.org/js/telegram-web-app.js';document.head.append(TS)}
 qayta(H,S.ops);olcha();panel();kamera();requestAnimationFrame(yur);setTimeout(()=>{if(asb==='lab'&&!tayyor){yaqin=true;kamera()}},1300);
 </script></body></html>
