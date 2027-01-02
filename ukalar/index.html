@@ -6,6 +6,7 @@
 <meta name="claude:search" content="Bolalar uchun yurak o‘yini: ukalar navbat bilan to‘qqizta kichik topshiriq bajaradi, oxirida yurak to‘ladi va opa yoki akaga xabar chiqadi.">
 <meta property="og:title" content="Ukam meni yaxshi ko‘radimi?"><meta property="og:description" content="Ukangiz o‘ynaydi, yurak to‘ladi.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23FF6F59'/%3E%3Cpath d='M16 25s-9-5-9-11a5 5 0 0 1 9-2 5 5 0 0 1 9 2c0 6-9 11-9 11z' fill='%23fff'/%3E%3C/svg%3E">
+<script>if(/tgWebApp/.test(location.href))document.write('<script src="https://telegram.org/js/telegram-web-app.js"><\/script>')</script>
 <style>
 @font-face{font-family:Baloo;src:url(shrift-baloo-2-latin.woff2);font-weight:400 800}
 @font-face{font-family:Baloo;src:url(shrift-baloo-2-latin-ext.woff2);font-weight:400 800;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F}
@@ -156,4 +157,6 @@ function oila(){ekran('#FFC93C',`<h1>Doim bir-biringizni asrang!</h1><div class=
 // Strelkalar tugmalar orasida yuradi
 addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(!d||e.defaultPrevented||/^(text|range)$/.test(document.activeElement?.type)&&!(document.activeElement.type=='text'&&/Up|Down/.test(e.key)))return;const b=$$('button:not(:disabled):not(#uy):not(.y),input');if(!b.length)return;e.preventDefault();const i=b.indexOf(document.activeElement);b[i<0?0:(i+d+b.length)%b.length].focus()});
 bosh();
-}</script></body></html>
+}
+try{const t=Telegram.WebApp;t.ready();t.expand();if(t.isVersionAtLeast('7.7'))t.disableVerticalSwipes();if(t.isVersionAtLeast('6.1')&&sessionStorage.nk){t.BackButton.onClick(()=>location.replace('../nk/'+location.hash.replace(/(start_param%3D)[^%&]*/,'$1')));t.BackButton.show()}}catch{}
+</script></body></html>
