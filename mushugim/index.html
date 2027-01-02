@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mening mushugim</title><meta name="robots" content="noindex"><meta name="theme-color" content="#86c3b6">
+<meta property="og:title" content="Mening mushugim"><meta property="og:description" content="Mushukcha boqing: ovqat bering, cho‘miltiring, kiyintiring. U kundan kunga o‘sadi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2386c3b6'/%3E%3Cpath d='M6 7 13 11H19L26 7V19C26 24 21 27 16 27S6 24 6 19Z' fill='%23f2a14d'/%3E%3Ccircle cx='12' cy='18' r='2' fill='%232c2a4a'/%3E%3Ccircle cx='20' cy='18' r='2' fill='%232c2a4a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Onest:wght@500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{background:#86c3b6;color-scheme:light}
+body{margin:0;height:100dvh;overflow:hidden;color:#2c2a4a;font:600 15px/1.35 Onest,system-ui,sans-serif;display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr)}
+button,input{font:inherit;color:inherit}button{border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation}[hidden]{display:none!important}
+:focus-visible{outline:3px solid #2c2a4a;outline-offset:2px}
+h1,h2{font-family:"Baloo 2",Onest,sans-serif;margin:0;line-height:1.1}
+#sahna{position:relative;overflow:hidden;min-height:0}
+#rasm{position:absolute;inset:0;width:100%;height:100%;touch-action:none;user-select:none;-webkit-user-select:none}
+#mush{outline:0;cursor:grab}#mush:focus-visible .kh{opacity:.35}
+.tepa{position:absolute;z-index:3;inset:max(10px,env(safe-area-inset-top)) 12px auto;display:flex;gap:8px;align-items:center}
+.t{min-height:44px;min-width:44px;padding:0 15px;border-radius:22px;background:#fffaf1;display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}
+.t svg{width:22px;height:22px;flex:none}.t.y{padding:0}.t.asos{background:#2c2a4a;color:#fffaf1}.t.och{background:#eef0ea}.t:active{transform:scale(.96)}.t:disabled{opacity:.5}
+#ism{margin-right:auto;text-align:left;padding:3px 16px;flex-direction:column;align-items:flex-start;gap:0;min-width:0;line-height:1.2}#ism b{font:700 18px/1.2 "Baloo 2",Onest,sans-serif;max-width:38vw;overflow:hidden;text-overflow:ellipsis}#ism span{max-width:36vw;overflow:hidden;text-overflow:ellipsis;font-size:12px;color:#5d5b7a}
+#gap{position:absolute;z-index:2;transform:translate(-50%,-100%);background:#fffaf1;border-radius:20px;padding:10px 16px;max-width:min(300px,calc(100% - 32px));width:max-content;text-align:center;opacity:0;transition:opacity .2s;pointer-events:none}#gap.bor{opacity:1}
+#gap:after{content:"";position:absolute;left:50%;bottom:-9px;margin-left:-9px;border:9px solid transparent;border-bottom:0;border-top-color:#fffaf1}
+#panel{background:#fffaf1;position:relative;z-index:3;padding:0 8px max(6px,env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center}
+#tok{width:100%;max-width:720px}#tok:empty{display:none}
+.q{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:10px 4px 4px}.q>*{flex:none}@media(min-width:760px){.q{flex-wrap:wrap;justify-content:center}}
+.b{width:84px;min-height:92px;border-radius:18px;background:#eef0ea;padding:6px 4px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;font-size:12px;line-height:1.15;position:relative;text-align:center}
+.b svg{width:56px;height:50px}.b[aria-pressed=true]{background:#ffd978;box-shadow:inset 0 0 0 3px #2c2a4a}.b i{font-style:normal;display:flex;align-items:center;gap:3px;color:#5d5b7a}.b i svg{width:16px;height:16px}.b .yur{position:absolute;right:5px;top:5px;width:17px;height:17px}
+#dok{display:grid;grid-template-columns:repeat(5,1fr);width:100%;max-width:560px;padding-top:6px}
+#dok button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12.5px;padding:4px 0;border-radius:16px}
+#dok .h{width:54px;height:54px;border-radius:50%;background:conic-gradient(var(--c) calc(var(--l)*1%),#dfe1d8 0);display:grid;place-items:center;transition:transform .2s}
+#dok .h:before{content:"";grid-area:1/1;width:42px;height:42px;border-radius:50%;background:#fffaf1}#dok svg{grid-area:1/1;width:28px;height:28px;z-index:1}
+#dok [aria-pressed=true]{background:#ffd978}#dok .iste .h{animation:iste 1.6s ease-in-out infinite}@keyframes iste{50%{transform:translateY(-4px)}}
+.ish{display:flex;gap:10px;align-items:center;padding:12px 4px 6px;flex-wrap:wrap;justify-content:center}.ish p{margin:0;flex:1 1 150px;min-width:0}
+.chiz{height:10px;border-radius:5px;background:#dfe1d8;overflow:hidden;margin-top:6px}.chiz div{height:100%;background:#3f9a8a;width:0;transition:width .15s}
+dialog{border:0;padding:0;border-radius:28px;background:#fffaf1;color:inherit;width:min(460px,calc(100vw - 24px));max-height:calc(100dvh - 20px)}dialog::backdrop{background:#2c2a4acc}
+#qut{padding:18px;display:flex;flex-direction:column;gap:12px}#qut h2{font-size:25px}#qut p{margin:0}#qut .o{display:flex;gap:8px;flex-wrap:wrap}#qut .o .t{flex:1}
+#qut .kat{background:#86c3b6;border-radius:20px;height:min(270px,36dvh);width:100%}#qut .sg{width:130px;height:130px;margin:0 auto}
+#qut input[type=range]{width:100%;height:36px;accent-color:#e8604f;margin:0}#qut img{width:100%;max-height:62dvh;object-fit:contain;border-radius:18px;-webkit-touch-callout:default;user-select:auto;-webkit-user-select:auto}
+.sgs{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}.sgs div{background:#eef0ea;border-radius:16px;padding:6px 3px;text-align:center;font-size:11.5px;line-height:1.15}.sgs svg{width:46px;height:46px;display:block;margin:0 auto 2px}.sgs .yoq{color:#77758f}.sgs .yoq svg{filter:brightness(0);opacity:.13}
+#boshi{position:fixed;inset:0;z-index:9;background:#86c3b6;overflow:auto;display:grid;place-items:center;padding:16px}
+#boshi form{width:min(480px,100%);display:flex;flex-direction:column;gap:14px}#boshi h1{font-size:clamp(32px,9.5vw,46px)}#boshi p{margin:0}
+.ch{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.ch button{background:#a9d8cd;border-radius:22px;padding:8px 4px;font-size:13px}.ch svg{width:100%;height:clamp(96px,17dvh,132px);display:block}.ch [aria-checked=true]{background:#fffaf1;box-shadow:0 0 0 3px #2c2a4a}
+#nom{height:54px;border-radius:18px;border:3px solid #2c2a4a;background:#fffaf1;padding:0 16px;font-size:18px;width:100%}#nomlar{display:flex;gap:7px;flex-wrap:wrap}#nomlar button{min-height:40px;padding:0 13px;border-radius:20px;background:#a9d8cd}
+.katta{min-height:60px;border-radius:30px;font:700 21px/1 "Baloo 2",Onest,sans-serif}
+.dum{animation:dum 3.4s ease-in-out infinite alternate}@keyframes dum{from{transform:rotate(-5deg)}to{transform:rotate(9deg)}}
+.naf{animation:naf 2.3s ease-in-out infinite alternate}@keyframes naf{to{transform:scaleY(1.022)}}
+.bq{transition:transform .28s cubic-bezier(.3,1.3,.5,1)}.tq{transition:transform .28s}
+.ye .bq{transform:translateY(var(--ey))}.ye .tq{transform:scaleY(.88)}.ye .ov{animation:chay .32s ease-in-out infinite alternate}@keyframes chay{to{transform:translateY(5px)}}
+.qiy .bq{transform:rotate(11deg)}.qiy2 .bq{transform:rotate(-10deg)}
+.sak{animation:sak .5s ease-out}@keyframes sak{35%{transform:translateY(-34px)}70%{transform:translateY(0) scaleY(.94)}}
+.silk{animation:silk .09s linear 9 alternate}@keyframes silk{from{transform:translateX(-5px)}to{transform:translateX(5px)}}
+.kel{animation:kel 1.7s linear both}@keyframes kel{0%{transform:translate(-330px,0)}12%{transform:translate(-290px,-22px)}25%{transform:translate(-240px,0)}37%{transform:translate(-195px,-22px)}50%{transform:translate(-145px,0)}62%{transform:translate(-95px,-22px)}75%{transform:translate(-48px,0)}88%{transform:translate(-18px,-18px)}100%{transform:none}}
+.uch{animation:uch 1.3s ease-out forwards}@keyframes uch{from{opacity:1}to{opacity:0;translate:0 -80px}}
+.suv{animation:suv .4s linear infinite}@keyframes suv{to{stroke-dashoffset:-22}}
+#zul{transition:opacity .7s;opacity:0;pointer-events:none}.uxla #zul{opacity:1}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media(max-height:620px){#dok .h{width:44px;height:44px}#dok .h:before{width:34px;height:34px}#dok svg{width:22px;height:22px}.b{min-height:76px}.b svg{height:38px}.ch svg{height:80px}#boshi form{gap:9px}}
+</style></head><body>
+<main id="sahna">
+<svg id="rasm" aria-label="Xona"><g id="xona"></g><g id="soya"></g><g id="orqada"></g><g id="mush" tabindex="0" role="button" aria-label="Mushukchani silash"></g><g id="oldda"></g><g id="zul"></g><g id="usti"></g></svg>
+<div class="tepa"><button class="t" id="ism" aria-haspopup="dialog"><b></b><span></span></button><button class="t" id="erta" hidden>Keyingi kun</button><span class="t" id="tanga"></span><button class="t y" id="ovz"></button></div>
+<div id="gap" role="status"></div>
+</main>
+<section id="panel"><div id="tok"></div><div id="dok"></div></section>
+<dialog id="oy"><div id="qut"></div></dialog>
+<div id="boshi" hidden></div>
+<script>if(/tgWebApp/.test(location.href)||sessionStorage.nk)document.write('<script src="https://telegram.org/js/telegram-web-app.js" async><\/script>')</script>
+<script>
+'use strict';
+const $=i=>document.getElementById(i),R=n=>Math.round(n*10)/10,cl=(a,b,c)=>Math.max(b,Math.min(c,a)),tas=a=>a[Math.random()*a.length|0];
+const SIN=/[?&]sinov/.test(location.search),KEY=SIN?'mening-mushugim-sinov':'mening-mushugim-v1';
+/* ---------- mushukcha turlari ---------- */
+const TUR={
+asal:{n:'Malla',a:'#f3a552',q:'#d67a2b',o:'#fff0db',k:['#79b35c','#79b35c'],b:'#e9806f',y:1},
+kul:{n:'Kulrang',a:'#97a5ba',q:'#6b7a93',o:'#f0f3f8',k:['#eeb33f','#eeb33f'],b:'#d98b93',y:1},
+oq:{n:'Oq',a:'#fdf8f2',q:'#e6d9d2',o:'#ffffff',k:['#56a8dd','#e9ae3c'],b:'#ee9c9c'},
+qora:{n:'Qora',a:'#3b3a48',q:'#282733',o:'#fbf8f4',k:['#c3cf4b','#c3cf4b'],b:'#e59a9a',s:1},
+ola:{n:'Ola',a:'#fff7ec',q:'#e5d8c9',o:'#ffffff',k:['#79b35c','#79b35c'],b:'#ee9c9c',d:1},
+siyom:{n:'Siyom',a:'#f1e2cd',q:'#70503f',o:'#f9efdf',k:['#4e9be0','#4e9be0'],b:'#4d352b',m:1}};
+/* ---------- kiyimlar: s=joyi, p=narxi, f=rasm (boshda bosh markazi 0,0; tanada bo‘yin y=-136) ---------- */
+const gul=(x,y,r,c)=>[0,1,2,3,4].map(i=>{const a=i*1.257;return`<circle cx="${R(x+Math.sin(a)*r)}" cy="${R(y-Math.cos(a)*r)}" r="${R(r*.72)}" fill="${c}"/>`}).join('')+`<circle cx="${x}" cy="${y}" r="${R(r*.6)}" fill="#ffd34f"/>`;
+const TAN='M-32-152C-58-122-73-62-67-16Q-63 0-42 0L42 0Q63 0 67-16C73-62 58-122 32-152Z';
+const kiy=(u,fill,q)=>`<clipPath id="k${u}"><path d="M-80-160H80V-44Q40-34 0-38Q-40-34-80-44Z"/></clipPath><clipPath id="n${u}"><path d="${TAN}"/></clipPath><g clip-path="url(#k${u})"><path d="${TAN}" fill="${fill}" stroke="${fill}" stroke-width="5"/><g clip-path="url(#n${u})"><path d="M-32-92Q-36-60-35-30H-3V-88M32-92Q36-60 35-30H3V-88" fill="none" stroke="#2c2a4a" stroke-opacity=".22" stroke-width="3"/>${q}</g></g>`;
+const KIY={
+bantik:{n:'Bantik',s:'bosh',p:0,f:()=>`<g transform="translate(36 -52) rotate(22)"><path d="M0 0C-12-18-34-20-34-4S-12 14 0 0C12-18 34-20 34-4S12 14 0 0Z" fill="#e8604f"/><path d="M-8-2-24-7M8-2 24-7" stroke="#b83c33" stroke-width="3" stroke-linecap="round"/><circle r="8" fill="#c9483b"/></g>`},
+gulch:{n:'Gulchambar',s:'bosh',p:15,f:()=>`<path d="M-50-36Q0-74 50-36" fill="none" stroke="#4f8d52" stroke-width="7"/>`+[[-48,-37,8,'#fff'],[-27,-50,9,'#f28aa0'],[0,-56,11,'#fff'],[27,-50,9,'#e8604f'],[48,-37,8,'#fff']].map(a=>gul(...a)).join('')},
+doppi:{n:'Do‘ppi',s:'bosh',p:15,f:()=>`<path d="M-36-44-28-80Q0-90 28-80L36-44Q0-58-36-44Z" fill="#23263f"/><path d="M-36-44Q0-58 36-44L35-52Q0-66-35-52Z" fill="#fff"/>${[-19,0,19].map(x=>`<path d="M${x}-${x?59:63}c-9-5-8-14 1-19c5 5 5 10 0 11c5 1 4 6-1 8Z" fill="#fff"/>`).join('')}<path d="M-28-80Q0-90 28-80M0-86V-63" stroke="#4a4f78" stroke-width="2" fill="none"/>`},
+shapka:{n:'Qishki shapka',s:'bosh',p:20,f:()=>`<path d="M-46-34C-44-92 44-92 46-34Q0-58-46-34Z" fill="#3f7fc4"/><path d="M-32-62Q0-82 32-62" stroke="#fff" stroke-width="6" stroke-dasharray="6 7" fill="none"/><path d="M-50-31Q0-60 50-31" stroke="#fffaf1" stroke-width="16" stroke-linecap="round" fill="none"/><circle cy="-86" r="13" fill="#fffaf1"/>`},
+toj:{n:'Toj',s:'bosh',p:40,f:()=>`<path d="M-31-45-37-82-17-66 0-92 17-66 37-82 31-45Q0-57-31-45Z" fill="#f6c02f"/><path d="M-31-45Q0-57 31-45L32-53Q0-65-32-53Z" fill="#dd9a1c"/><circle cx="-37" cy="-83" r="4.5" fill="#e8604f"/><circle cy="-93" r="5.5" fill="#3f9a8a"/><circle cx="37" cy="-83" r="4.5" fill="#e8604f"/><path d="M0-77 6-69 0-61-6-69Z" fill="#e8604f"/>`},
+yurak:{n:'Yurak ko‘zoynak',s:'koz',p:20,f:()=>[-27,27].map(x=>`<path transform="translate(${x} -3)" d="M0 20C-27 2-21-18-9-18Q-2-18 0-11Q2-18 9-18C21-18 27 2 0 20Z" fill="#e8386b" fill-opacity=".72" stroke="#b71f4d" stroke-width="3"/>`).join('')+`<path d="M-7-8Q0-12 7-8" stroke="#b71f4d" stroke-width="4" fill="none"/>`},
+dumal:{n:'Ko‘zoynak',s:'koz',p:10,f:()=>[-27,27].map(x=>`<circle cx="${x}" cy="-2" r="20" fill="#fff" fill-opacity=".16" stroke="#3a2b26" stroke-width="4"/>`).join('')+`<path d="M-8-5Q0-10 8-5M-47-5-61-9M47-5 61-9" stroke="#3a2b26" stroke-width="4" fill="none"/>`},
+qong:{n:'Qo‘ng‘iroqcha',s:'boy',p:0,f:()=>`<path d="M-43-137Q0-112 43-137" stroke="#e8604f" stroke-width="9" fill="none"/><circle cy="-113" r="10" fill="#f6c02f"/><path d="M-9-115H9M0-111V-105" stroke="#9a6a10" stroke-width="2.5"/>`},
+kapal:{n:'Kapalak',s:'boy',p:10,f:()=>`<path d="M0-120C-14-138-34-134-33-119S-14-102 0-120C14-138 34-134 33-119S14-102 0-120Z" fill="#35508f"/><g fill="#fff"><circle cx="-23" cy="-121" r="3"/><circle cx="23" cy="-121" r="3"/><circle cx="-14" cy="-115" r="2.5"/><circle cx="14" cy="-115" r="2.5"/></g><rect x="-7" y="-128" width="14" height="16" rx="5" fill="#24386b"/>`},
+sharf:{n:'Sharf',s:'boy',p:15,f:()=>`<path d="M12-120 34-116 32-60 10-62Z" fill="#c9483b"/><path d="M11-76H33M11-90H33" stroke="#fff0db" stroke-width="6"/><path d="M-45-139Q0-104 45-139" stroke="#e8604f" stroke-width="21" stroke-linecap="round" fill="none"/><path d="M-22-131-26-112M0-126V-106M22-131 26-112" stroke="#fff0db" stroke-width="6"/>`},
+marv:{n:'Marvarid',s:'boy',p:25,f:()=>Array.from({length:11},(_,i)=>{const t=i/10*2-1;return`<circle cx="${R(t*44)}" cy="${R(-112-t*t*26)}" r="6" fill="#fff" stroke="#cfc0d6" stroke-width="1.5"/>`}).join('')+`<path d="M0-106C-9-94-8-86 0-86S9-94 0-106Z" fill="#3f9a8a"/>`},
+svit:{n:'Sviter',s:'ust',p:15,f:u=>kiy(u,'#f7c548',`<path d="M-80-96 -60-112-40-96-20-112 0-96 20-112 40-96 60-112 80-96M-80-78H80" fill="none" stroke="#fffaf1" stroke-width="6"/><path d="M0-58C-11-66-9-75-4-75Q-1-75 0-71Q1-75 4-75C9-75 11-66 0-58Z" fill="#e8604f"/>`)},
+yomg:{n:'Yomg‘irpo‘sh',s:'ust',p:25,f:u=>kiy(u,'#3f8fd0',`<path d="M0-150V-30" stroke="#1f5d94" stroke-width="3"/><g fill="#fff"><circle cx="9" cy="-112" r="4"/><circle cx="9" cy="-88" r="4"/><circle cx="9" cy="-64" r="4"/></g><path d="M-52-74H-26V-56H-52ZM26-74H52V-56H26Z" fill="#2f79b6"/>`)},
+atlas:{n:'Atlas ko‘ylak',s:'ust',p:30,f:u=>`<pattern id="a${u}" width="34" height="46" patternUnits="userSpaceOnUse"><rect width="34" height="46" fill="#fff3cf"/><path d="M0 0H9L5 11 10 23 5 35 9 46H0Z" fill="#7b2f8e"/><path d="M12 0 16 12 12 23 16 35 12 46H24L20 35 24 23 20 12 24 0Z" fill="#e23f62"/><path d="M18 4 21 12 18 20 15 12ZM18 27 21 35 18 43 15 35Z" fill="#ffd34f"/><path d="M27 0 30 12 26 23 30 35 27 46H31L34 35V12L31 0Z" fill="#178f86"/></pattern>`+kiy(u,`url(#a${u})`,'')},
+plash:{n:'Supermushuk',s:'ust',p:35,f:()=>`<path d="M-44-140Q0-106 44-140L30-112Q0-96-30-112Z" fill="#d8343f"/><circle cy="-108" r="13" fill="#f7c548"/><path d="M0-116 2.500-110.500 8-110 4-106 5-100.500 0-103-5-100.500-4-106-8-110-2.500-110.500Z" fill="#d8343f"/>`,orq:`<path d="M-38-148C-84-100-100-40-96-6Q-72-18-48-6Q-24-16 0-6Q24-16 48-6Q72-18 96-6C100-40 84-100 38-148Z" fill="#b8242f"/>`}};
+const SLOT=['bosh','koz','boy','ust'];
+/* ---------- mushukni chizish ---------- */
+let U=0;
+const osh=k=>1-Math.pow(1-cl((k-1)/29,0,1),1.7);
+function olch(g){const hs=.93+.12*g,sx=.72+.28*g,sy=.56+.44*g;return{hs,sx,sy,hy:-150*sy-38*hs,bal:150*sy+(38+88)*hs}}
+function kalla(t,g,o,u){const c=TUR[t],ek=17.5-3*g,qs=.86+.14*g,w=o.w||{};
+const qul=s=>`<g transform="scale(${s} 1)"><g transform="translate(-36 -34) scale(${qs}) translate(36 34)"><path d="M-60-14C-66-56-64-86-55-91C-45-94-20-70-10-46Z" fill="${c.m||c.s?c.q:c.d?(s>0?'#3b3a48':'#ec9a4a'):c.a}"/><path d="M-53-26C-56-54-55-71-51-75C-44-75-29-60-22-48Z" fill="${c.m?'#9c7868':'#f3b3aa'}"/></g></g>`;
+const H='M0-53C36-53 62-34 66-4C68 8 66 16 70 24C62 25 61 27 62 34C54 33 51 36 48 39C30 50-30 50-48 39C-51 36-54 33-62 34C-61 27-62 25-70 24C-66 16-68 8-66-4C-62-34-36-53 0-53Z';
+let s=qul(1)+qul(-1)+`<radialGradient id="h${u}" cx=".5" cy=".34" r=".75"><stop offset=".55" stop-color="${c.a}"/><stop offset="1" stop-color="${c.m?'#dcc7ac':c.q}" stop-opacity="1"/></radialGradient><clipPath id="c${u}"><path d="${H}"/></clipPath><path d="${H}" fill="url(#h${u})"/><g clip-path="url(#c${u})">`;
+if(c.y)s+=`<path d="M0-56V-32M-15-54-12-36M15-54 12-36M-70-8-52-5M-70 8-54 8M70-8 52-5M70 8 54 8" stroke="${c.q}" stroke-width="7" stroke-linecap="round"/>`;
+if(c.d)s+=`<path d="M-80-60H-8C-4-36-10-14-26-20C-40-16-50 4-80 4Z" fill="#3b3a48"/><path d="M80-60H14C8-34 20-22 34-22C46-16 50 10 80 8Z" fill="#ec9a4a"/>`;
+if(c.m)s+=`<ellipse cy="8" rx="43" ry="36" fill="#8d6a57" opacity=".55"/><ellipse cy="13" rx="31" ry="27" fill="#70503f"/>`;
+if(c.s)s+=`<path d="M0-44C7-20 15 4 46 24L40 60H-40L-46 24C-15 4-7-20 0-44Z" fill="${c.o}"/>`;
+s+='</g>';
+if(!c.m)s+=`<ellipse cx="-11" cy="23" rx="18" ry="14.500" fill="${c.o}"/><ellipse cx="11" cy="23" rx="18" ry="14.500" fill="${c.o}"/><ellipse cy="33" rx="13" ry="8" fill="${c.o}"/>`;
+s+=`<ellipse cx="-46" cy="19" rx="10" ry="6" fill="#f0786e" opacity=".3"/><ellipse cx="46" cy="19" rx="10" ry="6" fill="#f0786e" opacity=".3"/>`;
+const qo=c.m?'#2e1f19':c.s?'#16151d':'#3a2b33',qz=(c.s&&0)?'#fff':qo,yop=c.s?'#f1ece4':c.m?'#2e1f19':'#3a2b33';
+const e=o.e||'o';
+if(e=='o'){s+=[-27,27].map((x,i)=>`<ellipse cx="${x}" cy="-3" rx="${R(ek+1.5)}" ry="${R(ek+2.5)}" fill="${c.s?'#15141b':qo}"/><ellipse cx="${x}" cy="-2.500" rx="${R(ek-1.5)}" ry="${R(ek-.5)}" fill="${c.k[i]}"/>`).join('')+`<g class="koz">`+[-27,27].map(x=>`<ellipse cx="${x}" cy="-3" rx="${R(ek*.6-g*1.5)}" ry="${R(ek*.76)}" fill="#17141d"/><circle cx="${R(x-ek*.28)}" cy="${R(-3-ek*.38)}" r="${R(ek*.29)}" fill="#fff"/><circle cx="${R(x+ek*.3)}" cy="${R(-2+ek*.36)}" r="${R(ek*.15)}" fill="#fff"/>`).join('')+'</g>'}
+else s+=[-27,27].map(x=>`<path d="M${x-14} ${e=='y'?3:-4}Q${x} ${e=='y'?-17:11} ${x+14} ${e=='y'?3:-4}" fill="none" stroke="${yop}" stroke-width="4.500" stroke-linecap="round"/>`).join('');
+s+=`<path d="M-7 12Q0 8 7 12Q6 19 0 21Q-6 19-7 12Z" fill="${c.b}"/>`;
+const og=c.m?'#2e1f19':'#5b3b3b';
+s+=o.m?`<path d="M-9 26Q0 22 9 26Q9 40 0 41Q-9 40-9 26Z" fill="#8d2f3b"/><path d="M-6 35Q0 30 6 35Q5 40 0 41Q-5 40-6 35Z" fill="#f38f92"/>`:`<path d="M0 21V25M-12 26Q-8 32 0 26Q8 32 12 26" fill="none" stroke="${og}" stroke-width="2.800" stroke-linecap="round"/>`;
+s+=`<path d="M-30 20-78 12M-30 26-80 28M30 20 78 12M30 26 80 28" stroke="${c.m||c.s?'#fff':'#fffdf8'}" stroke-width="1.800" stroke-linecap="round" opacity=".9"/>`;
+if(w.koz)s+=KIY[w.koz].f(u);if(w.bosh)s+=KIY[w.bosh].f(u);return s}
+function dum(c,d,q){return`<path d="${d}" fill="none" stroke="${q}" stroke-width="23" stroke-linecap="round"/>`+(c.y?`<path d="${d}" fill="none" stroke="${c.q}" stroke-width="23" stroke-dasharray="8 17" stroke-dashoffset="-28"/>`:'')}
+function mushuk(t,g,o={}){const c=TUR[t],u=++U,m=olch(g),w=o.w||{},pq=c.m?c.q:c.o,dq=c.m||c.s?c.q:c.d?'#ec9a4a':c.a,quy=c.m?'#dfcbb0':c.s?'#2f2e3a':c.q;
+const T='M46-14C96-4 124-38 108-82C102-100 110-118 124-120';
+let s=`<g transform="scale(${m.sx} ${m.sy})"><g class="dum" style="transform-origin:46px -14px">${dum(c,T,dq)}${c.s||c.a=='#97a5ba'?`<path d="M111-96C110-110 115-118 124-120" fill="none" stroke="${c.o}" stroke-width="23" stroke-linecap="round"/>`:''}</g>${w.ust&&KIY[w.ust].orq||''}</g>`;
+s+=`<g class="tq" style="transform-origin:0 0"><g class="naf" style="transform-origin:0 0"><g transform="scale(${m.sx} ${m.sy})"><linearGradient id="t${u}" x1="0" x2="1"><stop stop-color="${quy}"/><stop offset=".28" stop-color="${c.a}"/><stop offset=".72" stop-color="${c.a}"/><stop offset="1" stop-color="${quy}"/></linearGradient><path d="${TAN}" fill="url(#t${u})"/>`;
+if(c.y)s+=`<path d="M-63-76-46-72M-67-56-52-54M63-76 46-72M67-56 52-54M-56-94-42-90M56-94 42-90" stroke="${c.q}" stroke-width="8" stroke-linecap="round"/>`;
+if(c.d)s+=`<path d="M-40-142C-58-116-68-80-70-50Q-40-46-36-80Q-26-110-40-142Z" fill="#ec9a4a"/><path d="M56-104C66-80 71-50 69-30Q46-34 46-60Q44-90 56-104Z" fill="#3b3a48"/>`;
+s+=`<ellipse cx="-50" cy="-28" rx="25" ry="30" fill="${c.a}"/><ellipse cx="50" cy="-28" rx="25" ry="30" fill="${c.d?'#3b3a48':c.a}"/><path d="M-32-52Q-22-36-27-12M32-52Q22-36 27-12" stroke="${quy}" stroke-width="3" fill="none" opacity=".7"/><ellipse cx="-54" cy="-8" rx="22" ry="10" fill="${pq}"/><ellipse cx="54" cy="-8" rx="22" ry="10" fill="${pq}"/>`;
+s+=`<path d="M-31-84Q-35-40-32-8H-4V-80ZM31-84Q35-40 32-8H4V-80Z" fill="${c.a}"/><path d="M0-74V-10" stroke="${quy}" stroke-width="3" opacity=".7"/>`;
+if(!c.m)s+=`<path d="M0-64C-26-76-34-112-27-146H27C34-112 26-76 0-64Z" fill="${c.o}"/>`;
+if(w.ust)s+=KIY[w.ust].f(u);
+s+=[-18,18].map(x=>`<path d="M${x-16}-22H${x+16}Q${x+20}-2 ${x+14} 1H${x-14}Q${x-20}-2 ${x-16}-22Z" fill="${pq}"/><path d="M${x-6} 0V-9M${x+6} 0V-9" stroke="${c.m?'#4d352b':'#cbb7ae'}" stroke-width="2.500" stroke-linecap="round"/>`).join('');
+if(w.boy)s+=KIY[w.boy].f(u);
+s+=`</g></g></g><g class="ov"><g class="bq" style="transform-origin:0 ${R(m.hy+40)}px"><g transform="translate(0 ${R(m.hy)}) scale(${R(m.hs*100)/100})">${kalla(t,g,o,u)}</g></g></g>`;
+return s}
+function uxlagan(t,g,o={}){const c=TUR[t],u=++U,k=.7+.3*g,D='M84-22C60 6-10 8-44-8';const dq=c.m||c.s?c.q:c.d?'#ec9a4a':c.a;
+return`<ellipse cy="-4" rx="${R(138*k)}" ry="${R(34*k)}" fill="#c9483b"/><ellipse cy="-14" rx="${R(130*k)}" ry="${R(30*k)}" fill="#f08a76"/><g transform="translate(0 -12) scale(${k})"><g class="naf" style="transform-origin:0 0"><path d="M-70-8C-82-62-30-96 22-92C78-88 108-52 98-18C92 4-60 6-70-8Z" fill="${c.a}"/>${c.y?`<path d="M10-91Q16-76 10-64M36-90Q42-74 36-60M62-80Q68-64 62-50M84-62Q86-50 80-40" stroke="${c.q}" stroke-width="8" stroke-linecap="round" fill="none"/>`:''}${c.d?'<path d="M4-92C40-96 70-84 84-66Q60-44 30-58Q6-66 4-92Z" fill="#ec9a4a"/><path d="M98-44Q104-14 84-6Q62-20 76-40Z" fill="#3b3a48"/>':''}</g>${dum(c,D,dq)}<g transform="translate(-44 -44) rotate(-7) scale(${R((1.12-.2*g)*100)/100})">${kalla(t,g,{...o,e:'u'},u)}</g></g>`}
+/* ---------- xona ---------- */
+const JONT={tong:['#ffd9b0','#a9dff0'],kun:['#8fd3f2','#d5f1f6'],oq:['#f58b6b','#ffd08a'],tun:['#1d2553','#454d8e']};
+const payt=()=>{const h=hozir().getHours();return h<5||h>=20?'tun':h<9?'tong':h<17?'kun':'oq'};
+function xona(){const v=payt(),[a,b]=JONT[v],tn=v=='tun';let s=`<linearGradient id="osm" x1="0" x2="0" y1="0" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient><rect x="-1200" y="-1600" width="2400" height="1540" fill="#86c3b6"/>`;
+for(let i=-16;i<=16;i++)s+=`<path d="M${i*70}-1600V-60" stroke="#93ccbf" stroke-width="26"/>`;
+s+=`<rect x="-1200" y="-82" width="2400" height="26" fill="#fffaf1"/><rect x="-1200" y="-58" width="2400" height="400" fill="#dba06d"/><path d="M-1200-58H1200" stroke="#a97347" stroke-width="5"/>`;
+[-26,14,64].forEach((y,i)=>{s+=`<path d="M-1200 ${y}H1200" stroke="#c78c5a" stroke-width="2.500"/>`;for(let x=-8;x<9;x++)s+=`<path d="M${x*150+i*55} ${y}v${[40,50,60][i]}" stroke="#c78c5a" stroke-width="2.500"/>`});
+// deraza
+s+=`<g transform="translate(-104 -350)"><rect x="-76" y="-96" width="152" height="186" rx="8" fill="#fffaf1"/><rect x="-65" y="-85" width="130" height="164" fill="url(#osm)"/>${tn?'<path d="M34-62a18 18 0 1 0 12 32a15 15 0 1 1-12-32Z" fill="#ffeaa8"/><g fill="#fff"><circle cx="-40" cy="-60" r="2"/><circle cx="-16" cy="-38" r="1.600"/><circle cx="-50" cy="-18" r="1.600"/><circle cx="4" cy="-70" r="1.800"/></g>':`<circle cx="32" cy="${v=='kun'?-54:8}" r="17" fill="#ffe27a"/><path d="M-52-46q4-12 16-9q8-12 18-1q12 0 10 10Z" fill="#fff" opacity=".9"/>`}<path d="M-65 46-30 4-8 32 20-6 65 50V79H-65Z" fill="${tn?'#343b75':'#7fa9b9'}"/><path d="M-30 4-41 17-31 21-24 17-19 18ZM20-6 8 10 19 14 28 9 34 12Z" fill="#fff" opacity="${tn?.5:1}"/><path d="M-65 58Q0 38 65 60V79H-65Z" fill="${tn?'#2a4a50':'#6aa463'}"/><path d="M0-85V79M-65-6H65" stroke="#fffaf1" stroke-width="7"/><rect x="-86" y="84" width="172" height="13" rx="5" fill="#fffaf1"/><path d="M-96-110H96" stroke="#8a5a3c" stroke-width="7" stroke-linecap="round"/><path d="M-92-108H-36C-38-60-58-10-84 30V92H-94Z" fill="#e8604f"/><path d="M92-108H36C38-60 58-10 84 30V92H94Z" fill="#e8604f"/><path d="M-76-104Q-74-40-88 24M-58-104Q-58-62-72-16M76-104Q74-40 88 24M58-104Q58-62 72-16" stroke="#c9483b" stroke-width="3" fill="none"/></g>`;
+// tokcha va rasm
+s+=`<g transform="translate(112 -262)"><rect x="-66" y="0" width="132" height="11" rx="4" fill="#a4683f"/><path d="M-50 11v13M50 11v13" stroke="#7d4b2b" stroke-width="6"/><rect x="-56" y="-42" width="13" height="42" fill="#35508f"/><rect x="-42" y="-50" width="15" height="50" fill="#f7c548"/><rect x="-26" y="-38" width="12" height="38" fill="#e8604f"/><rect x="-11" y="-44" width="11" height="45" fill="#fffaf1" transform="rotate(9 -11 0)"/><path d="M26-24H58L53 0H31Z" fill="#fffaf1"/><path d="M42-24C40-50 26-58 20-56C20-42 30-30 42-24C42-54 50-66 60-66C62-48 54-32 42-24C50-36 62-42 70-38C66-26 54-22 42-24Z" fill="#3f8a5c"/></g><g transform="translate(112 -392)"><rect x="-42" y="-50" width="84" height="100" rx="6" fill="#a4683f"/><rect x="-33" y="-41" width="66" height="82" fill="#ffe9c4"/><g fill="#e8604f"><ellipse cy="10" rx="15" ry="12"/><ellipse cx="-18" cy="-6" rx="6" ry="8"/><ellipse cx="-7" cy="-17" rx="6" ry="8"/><ellipse cx="7" cy="-17" rx="6" ry="8"/><ellipse cx="18" cy="-6" rx="6" ry="8"/></g></g>`;
+// yon tomonlar (kompyuterda ko‘rinadi)
+s+=`<g transform="translate(330 -46)"><rect x="-70" y="-10" width="140" height="20" rx="6" fill="#fffaf1"/><rect x="-46" y="-170" width="24" height="162" fill="#d9b98c"/><rect x="22" y="-260" width="24" height="252" fill="#d9b98c"/>${Array.from({length:10},(_,i)=>`<path d="M-46 ${-20-i*15}l24-6M22 ${-20-i*15}l24-6" stroke="#b98f5c" stroke-width="3"/>`).join('')}<rect x="-80" y="-186" width="92" height="20" rx="10" fill="#e8604f"/><rect x="-14" y="-276" width="96" height="20" rx="10" fill="#f7c548"/><path d="M-66-166V-128" stroke="#2c2a4a" stroke-width="2.500"/><circle cx="-66" cy="-120" r="10" fill="#35508f"/></g><g transform="translate(-340 -40)"><path d="M-42-64H42L32 6H-32Z" fill="#fffaf1"/><path d="M0-64C-10-130-60-150-84-140C-80-104-40-76 0-64C-16-150-4-196 16-214C40-176 24-110 0-64C20-120 60-140 88-128C80-96 40-72 0-64Z" fill="#3f8a5c"/><path d="M0-64C-6-120 4-170 14-200M0-64C-24-100-50-124-74-134M0-64C24-96 50-114 78-122" stroke="#2d6b46" stroke-width="3" fill="none"/></g>`;
+// gilam
+s+=`<ellipse cy="6" rx="172" ry="46" fill="#c9483b"/><ellipse cy="5" rx="160" ry="41" fill="#fff0db"/><ellipse cy="5" rx="146" ry="36" fill="#35508f"/>${Array.from({length:14},(_,i)=>{const a=i/14*6.283;return`<ellipse cx="${R(Math.cos(a)*124)}" cy="${R(5+Math.sin(a)*29)}" rx="11" ry="5" fill="${i%2?'#f7c548':'#f08a76'}"/>`}).join('')}<ellipse cy="5" rx="98" ry="22" fill="#c9483b"/>`;
+return s}
+/* ---------- belgi va rasmlar ---------- */
+const IK={ov:'<path d="M3 16C8 7 20 7 24 15L30 9V23L24 17C20 25 8 25 3 16Z" fill="#e8604f"/><circle cx="9.500" cy="15" r="1.800" fill="#fff"/><path d="M15 11Q18 16 15 21" stroke="#fff" stroke-width="2" fill="none"/>',
+ch:'<path d="M16 4C9 14 7 17 7 21A9 9 0 0 0 25 21C25 17 23 14 16 4Z" fill="#3f8fd0"/><path d="M12 21A4.500 4.500 0 0 0 16 25.500" stroke="#fff" stroke-width="2.500" stroke-linecap="round" fill="none"/>',
+oy:'<circle cx="15" cy="15" r="11" fill="#8a5fb5"/><path d="M6 11Q16 6 24 12M4.500 17Q14 10 25.500 17M8 23Q14 15 24 21M25 20Q31 24 27 29" stroke="#fff" stroke-width="2" fill="none"/><path d="M25 20Q31 24 27 29" stroke="#8a5fb5" stroke-width="2.500" fill="none" stroke-linecap="round"/>',
+ux:'<path d="M19 4A13 13 0 1 0 28 21A11 11 0 0 1 19 4Z" fill="#eba71f"/>',
+ki:'<path d="M16 16C10 7 3 7 3 14S10 25 16 16C22 7 29 7 29 14S22 25 16 16Z" fill="#d9487c"/><circle cx="16" cy="16" r="3.800" fill="#9c2453"/>'};
+const TNG='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f0ab1e"/><circle cx="12" cy="12" r="8.500" fill="#ffd34f"/><path d="M5.500 12C8 8 13 8 15 11.500L18 9V15L15 12.500C13 16 8 16 5.500 12Z" fill="#b9760c"/></svg>',YUR='M0 9C-17-3-12-14-6-14Q-1-14 0-9Q1-14 6-14C12-14 17-3 0 9Z';
+const sv=(d,v='0 0 60 54')=>`<svg viewBox="${v}" aria-hidden="true">${d}</svg>`;
+const OV={
+baliq:{n:'Baliq',k:30,c:'#6fa8c9',d:'<path d="M5 28C14 12 36 12 44 26L56 15V41L44 30C36 44 14 44 5 28Z" fill="#6fa8c9"/><path d="M16 36C24 41 36 40 43 31L38 29Z" fill="#bcdcea"/><circle cx="15" cy="25" r="3" fill="#2c2a4a"/><path d="M24 19Q29 27 24 36" stroke="#4b82a3" stroke-width="2.500" fill="none"/>'},
+tovuq:{n:'Tovuq',k:30,c:'#c9783c',d:'<path d="M10 32C6 14 28 4 40 16C48 26 40 36 30 36L22 44Q12 44 10 32Z" fill="#c9783c"/><path d="M15 28Q14 18 24 15" stroke="#eba565" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M36 33 47 43" stroke="#fff3df" stroke-width="7" stroke-linecap="round"/><circle cx="50" cy="42" r="5" fill="#fff3df"/><circle cx="46" cy="47" r="5" fill="#fff3df"/>'},
+yem:{n:'Quruq yem',k:25,c:'#a8673a',d:'<path d="M12 6H48L51 50H9Z" fill="#3f9a8a"/><path d="M12 6H48L48.500 14H11.500Z" fill="#2c7466"/><path d="M20 26 26 30H34L40 26V38Q38 44 30 44T20 38Z" fill="#fff0db"/><circle cx="26" cy="36" r="1.800" fill="#2c2a4a"/><circle cx="34" cy="36" r="1.800" fill="#2c2a4a"/>'},
+tuxum:{n:'Tuxum',k:20,c:'#ffd34f',d:'<path d="M6 30C4 14 20 8 30 12C42 4 58 18 54 32C52 46 36 44 28 45C14 48 7 42 6 30Z" fill="#fff"  stroke="#e6ddcf" stroke-width="1.500"/><circle cx="30" cy="28" r="10" fill="#fbb829"/><path d="M24 26Q25 21 30 21" stroke="#ffe59a" stroke-width="2.500" stroke-linecap="round" fill="none"/>'},
+pasht:{n:'Pashtet',k:30,c:'#b56b5a',d:'<path d="M8 20V40Q30 52 52 40V20Z" fill="#e8604f"/><ellipse cx="30" cy="20" rx="22" ry="9" fill="#d8d8de"/><ellipse cx="30" cy="20" rx="18" ry="6.500" fill="#b56b5a"/><path d="M17 36Q23 29 31 35L36 31V41L31 37Q23 43 17 36Z" fill="#fff0db"/>'},
+pish:{n:'Pishloq',k:20,c:'#f7c548',d:'<path d="M5 30 40 8Q54 14 55 30V46H5Z" fill="#f7c548"/><path d="M5 30H55V46H5Z" fill="#eeb02b"/><circle cx="18" cy="38" r="4.500" fill="#cf8d17"/><circle cx="40" cy="39" r="3.500" fill="#cf8d17"/><ellipse cx="36" cy="21" rx="5" ry="3.500" fill="#dc9f22"/>'}};
+const SG=[['Qizil tugma','<circle cx="30" cy="30" r="20" fill="#e8604f"/><circle cx="30" cy="30" r="14" fill="#c9483b"/><g fill="#fffaf1"><circle cx="25" cy="25" r="3"/><circle cx="35" cy="25" r="3"/><circle cx="25" cy="35" r="3"/><circle cx="35" cy="35" r="3"/></g>'],
+['Ko‘k pat','<path d="M12 50C12 26 26 10 50 8C52 30 36 44 18 44Z" fill="#3f8fd0"/><path d="M10 52 42 18M22 40V28M30 32V20M24 38H36" stroke="#dff0fb" stroke-width="2.500" fill="none"/>'],
+['Kuz bargi','<path d="M30 6 36 18 48 14 44 27 54 34 40 38 38 47 30 41 22 47 20 38 6 34 16 27 12 14 24 18Z" fill="#e0862e"/><path d="M30 14V56M30 38 18 28M30 38 42 28" stroke="#9c5312" stroke-width="2.500" fill="none"/>'],
+['Chig‘anoq','<path d="M30 50C8 42 4 24 14 14Q22 6 30 8Q38 6 46 14C56 24 52 42 30 50Z" fill="#f5b7a5"/><path d="M30 48V10M30 48 18 13M30 48 42 13M30 48 9 24M30 48 51 24" stroke="#d98872" stroke-width="2.500"/><rect x="22" y="46" width="16" height="7" rx="3" fill="#d98872"/>'],
+['Oltin kalit','<circle cx="18" cy="22" r="11" fill="none" stroke="#e9a81c" stroke-width="6"/><path d="M26 30 48 52M40 44 47 37M46 50 52 44" stroke="#e9a81c" stroke-width="6" stroke-linecap="round"/>'],
+['Silliq tosh','<path d="M8 38C6 20 22 12 36 14C52 16 56 34 50 42C42 50 12 50 8 38Z" fill="#8796a8"/><path d="M18 26Q26 19 36 21" stroke="#c6d0dc" stroke-width="4" stroke-linecap="round" fill="none"/>'],
+['Moychechak','<path d="M30 30Q34 46 30 58M31 46Q42 38 46 44Q40 50 31 48" stroke="#4f8d52" stroke-width="3" fill="#4f8d52"/>'+Array.from({length:9},(_,i)=>`<ellipse cx="30" cy="12" rx="5" ry="10" fill="#fff" stroke="#e2dccf" transform="rotate(${i*40} 30 24)"/>`).join('')+'<circle cx="30" cy="24" r="7" fill="#f7c02f"/>'],
+['Qo‘ng‘iroq','<path d="M30 8C44 8 44 24 46 36L52 44H8L14 36C16 24 16 8 30 8Z" fill="#f0b429"/><circle cx="30" cy="49" r="6" fill="#b9760c"/><path d="M22 18Q19 26 19 34" stroke="#ffe08a" stroke-width="4" stroke-linecap="round" fill="none"/>'],
+['Ipak tasma','<path d="M30 26 16 54 27 49 32 56 36 30ZM30 26 44 54 34 50Z" fill="#9c2453"/><path d="M30 24C18 4 4 8 6 22S22 34 30 24C42 4 56 8 54 22S38 34 30 24Z" fill="#d9487c"/><circle cx="30" cy="24" r="6" fill="#9c2453"/>'],
+['Yong‘oq','<circle cx="30" cy="32" r="20" fill="#b67c45"/><path d="M30 12V52M20 18Q26 26 19 32T22 48M40 18Q34 26 41 32T38 48" stroke="#855226" stroke-width="3" fill="none"/>'],
+['Yulduzcha','<path d="M30 6 37 22 54 24 41 36 45 53 30 44 15 53 19 36 6 24 23 22Z" fill="#f7c02f" stroke="#e39d12" stroke-width="3" stroke-linejoin="round"/>'],
+['Marjon','<circle cx="30" cy="30" r="19" fill="#3f9a8a"/><circle cx="30" cy="30" r="6" fill="#1f5b50"/><path d="M17 24Q21 16 29 15" stroke="#a7dfd3" stroke-width="4" stroke-linecap="round" fill="none"/>']];
+/* ---------- holat ---------- */
+let S=null,rej='uy',ich='';
+const hozir=()=>new Date(Date.now()+(S&&S.sur||0)*864e5),kunS=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const ESK={och:16,toza:48,kayf:20,uyqu:24},PAST=30;
+function saqla(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function vaqt(){const t=+hozir(),s=Math.max(0,(t-S.v)/36e5);for(const k in ESK){if(k=='uyqu'&&S.ux)continue;if(S[k]>PAST)S[k]=Math.max(PAST,S[k]-s*100/ESK[k])}if(S.ux)S.uyqu=Math.min(100,S.uyqu+s*36e2*8);S.v=t;return s}
+const qosh=(k,n)=>{S[k]=cl(S[k]+n,0,100);saqla();dok()};
+function pul(n){S.t+=n;saqla();tepa()}
+const G=()=>osh(S.kun),DAV=k=>k<4?'mittigina':k<10?'mushukcha':k<20?'o‘smir':k<30?'yosh mushuk':'katta mushuk';
+/* ---------- tovush ---------- */
+let AC;const ac=()=>{if(S&&S.ov===0)return;try{AC=AC||new(window.AudioContext||webkitAudioContext);if(AC.state=='suspended')AC.resume();return AC}catch(e){}};
+function ton(f,t=.1,v=.12,k=0,tur='sine'){const a=ac();if(!a)return;const o=a.createOscillator(),g=a.createGain(),n=a.currentTime+k;o.type=tur;o.frequency.setValueAtTime(f,n);o.frequency.exponentialRampToValueAtTime(f*1.25,n+t);g.gain.setValueAtTime(v,n);g.gain.exponentialRampToValueAtTime(.001,n+t);o.connect(g).connect(a.destination);o.start(n);o.stop(n+t)}
+function miyov(){const a=ac();if(!a)return;const n=a.currentTime,o=a.createOscillator(),b=a.createBiquadFilter(),g=a.createGain(),p=(1.35-.45*G())*(.94+Math.random()*.12);o.type='sawtooth';o.frequency.setValueAtTime(430*p,n);o.frequency.linearRampToValueAtTime(690*p,n+.16);o.frequency.linearRampToValueAtTime(400*p,n+.52);b.type='bandpass';b.Q.value=3;b.frequency.setValueAtTime(700,n);b.frequency.linearRampToValueAtTime(2100,n+.2);b.frequency.linearRampToValueAtTime(800,n+.52);g.gain.setValueAtTime(.001,n);g.gain.linearRampToValueAtTime(.22,n+.07);g.gain.setValueAtTime(.2,n+.3);g.gain.exponentialRampToValueAtTime(.001,n+.55);o.connect(b).connect(g).connect(a.destination);o.start(n);o.stop(n+.57)}
+let xur;function xurr(){const a=ac();if(!a)return;if(!xur||xur.a!=a){const b=a.createBuffer(1,a.sampleRate,a.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*Math.pow(Math.max(0,Math.sin(i/a.sampleRate*6.283*26)),2);const s=a.createBufferSource(),f=a.createBiquadFilter(),g=a.createGain();s.buffer=b;s.loop=true;f.type='lowpass';f.frequency.value=260;g.gain.value=0;s.connect(f).connect(g).connect(a.destination);s.start();xur={a,g}}xur.g.gain.setTargetAtTime(.9,a.currentTime,.08);clearTimeout(xur.t);xur.t=setTimeout(()=>xur.g.gain.setTargetAtTime(0,a.currentTime,.15),450)}
+/* ---------- chizish ---------- */
+let VB={w:400,h:600,s:1};
+function kam(){const r=$('sahna').getBoundingClientRect(),s=Math.min(r.width/400,r.height/520);VB={w:r.width/s,h:r.height/s,s};$('rasm').setAttribute('viewBox',`${R(-VB.w/2)} ${R(-(VB.h-75))} ${R(VB.w)} ${R(VB.h)}`);joyGap()}
+let yuz={e:'o',m:0},mx=0,mk=1;
+function chiz(){if(!S)return;const g=G(),w=rej=='cho'?{}:S.w;$('mush').innerHTML=`<g class="sk">${S.ux?uxlagan(S.c,g,{w:{bosh:w.bosh}}):`<g class="kh"><rect x="-80" y="${R(-olch(g).bal-10)}" width="160" height="${R(olch(g).bal+14)}" fill="transparent"/></g>`+mushuk(S.c,g,{w,...yuz})}</g>`;$('mush').style.setProperty('--ey',R(-olch(g).hy*.44)+'px');joy()}
+function joy(){$('mush').setAttribute('transform',`translate(${R(mx)} ${rej=='cho'?-12:0}) scale(${mk})`);$('soya').innerHTML=S.ux||rej=='cho'?'':`<ellipse cx="${R(mx)}" cy="3" rx="${R((74*olch(G()).sx+16)*mk)}" ry="${R(13*mk)}" fill="#1b2450" opacity=".35"/>`}
+function yuzi(e,m=0){if(yuz.e==e&&yuz.m==m)return;yuz={e,m};chiz()}
+function sinf(c,ms){const e=$('mush').firstElementChild;if(!e)return;e.classList.remove('sak','silk','qiy','qiy2','kel');void e.getBoundingClientRect();e.classList.add(c);clearTimeout(sinf.t);sinf.t=setTimeout(()=>e.classList.remove(c),ms)}
+function joyGap(){if(!S)return;const b=(S.ux?110*(.7+.3*G()):olch(G()).bal*mk+(rej=='cho'?12:0))+12;const y=(VB.h-75-b)*VB.s;$('gap').style.top=Math.max(y,132)+'px';$('gap').style.left=`calc(50% + ${R(cl(mx*VB.s,-60,60))}px)`}
+let gt;function ayt(s,ms=3200){$('gap').textContent=s;joyGap();$('gap').classList.add('bor');clearTimeout(gt);gt=setTimeout(()=>$('gap').classList.remove('bor'),ms)}
+function zarra(h,x,y,ms=1300){const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.innerHTML=`<g transform="translate(${R(x)} ${R(y)})"><g class="uch">${h}</g></g>`;$('usti').append(g);setTimeout(()=>g.remove(),ms)}
+const yurak=(x,y)=>zarra(`<path d="${YUR}" fill="${tas(['#e8604f','#f28aa0','#d9487c'])}" transform="scale(${R(.9+Math.random()*.7)})"/>`,x,y);
+const yurlar=(n=6)=>{const m=olch(G());for(let i=0;i<n;i++)setTimeout(()=>yurak(mx+(Math.random()-.5)*150,(m.hy-40+Math.random()*50)*mk),i*90)};
+function tepa(){$('ism').firstChild.textContent=S.n;$('ism').lastChild.textContent=`${S.kun}-kun, ${DAV(S.kun)}`;$('tanga').innerHTML=TNG+S.t;$('tanga').setAttribute('aria-label',S.t+' tanga');$('ovz').innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.300" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.500V14.500H8L13 19V5L8 9.500Z" fill="currentColor"/>${S.ov===0?'<path d="M17 9.500 22 14.500M22 9.500 17 14.500"/>':'<path d="M16.500 9Q18.500 12 16.500 15M19.500 6.500Q23 12 19.500 17.500"/>'}</svg>`;$('ovz').setAttribute('aria-label',S.ov===0?'Ovozni yoqish':'Ovozni o‘chirish')}
+const DK=[['ov','Ovqat','och','#e8604f'],['ch','Cho‘milish','toza','#3f8fd0'],['oy','O‘yin','kayf','#8a5fb5'],['ux','Uyqu','uyqu','#eba71f'],['ki','Kiyim','','#d9487c']];
+function dok(){const d=$('dok');if(!d.children.length)d.innerHTML=DK.map(x=>`<button data-d="${x[0]}"><span class="h" style="--c:${x[3]}">${sv(IK[x[0]],'0 0 32 32')}</span><span>${x[1]}</span></button>`).join('');
+DK.forEach((x,i)=>{const b=d.children[i],l=x[2]?Math.round(S[x[2]]):100;b.firstChild.style.setProperty('--l',l);b.classList.toggle('iste',!!x[2]&&l<45&&rej=='uy'&&!S.ux);b.setAttribute('aria-pressed',ich==x[0]);b.setAttribute('aria-label',x[1]+(x[2]?`, ${l} foiz`:''))});$('ism').disabled=$('erta').disabled=rej!='uy'}
+function tok(){const t=$('tok');let fo=document.activeElement?.dataset?.k;
+if(ich=='ov')t.innerHTML=`<div class="q">${Object.entries(OV).map(([k,o])=>`<button class="b" data-k="${k}">${sv(o.d)}${S.sev==k&&S.bil?`<svg class="yur" viewBox="-17 -16 34 28"><path d="${YUR}" fill="#e8604f"/></svg>`:''}<span>${o.n}</span></button>`).join('')}</div>`;
+else if(ich=='ki'){const y=t.firstChild?.scrollLeft||0;t.innerHTML=`<div class="q">${Object.entries(KIY).map(([k,o])=>{const b=S.ol.includes(k);return`<button class="b" data-k="${k}" aria-pressed="${S.w[o.s]==k}">${sv((o.orq?`<g transform="scale(.8 1)">${o.orq}</g>`:'')+o.f('t'+k),{bosh:'-60 -104 120 84',koz:'-62 -42 124 84',boy:'-50 -150 100 90',ust:'-84 -158 168 134'}[o.s])}<span>${o.n}</span>${b?'':`<i>${TNG}${o.p}</i>`}</button>`}).join('')}</div>`;t.firstChild.scrollLeft=y}
+else if(ich=='ux')t.innerHTML=`<div class="ish"><p>${ismS()} uxlayapti<div class="chiz" style="flex:1 1 120px"><div id="chz"></div></div></p><button class="t asos" data-k="uyg">Uyg‘otish</button></div>`;
+else if(rej=='cho')t.innerHTML=`<div class="ish">${[['sov','Sovun'],['dush','Dush'],['soch','Sochiq']].map((a,i)=>`<button class="t ${i==C.b?'asos':'och'}" ${i==C.b?'aria-current="step"':'disabled'} data-k="${a[0]}">${a[1]}</button>`).join('')}<span style="flex-basis:100%"></span><div class="chiz" style="flex:1 1 120px;margin:0"><div id="chz"></div></div><button class="t och" data-k="chiq">Chiqish</button></div>`;
+else if(rej=='oyin')t.innerHTML=`<div class="ish"><p>Koptokchalarni tuting<div class="chiz" style="flex:1 1 120px"><div id="chz"></div></div></p><button class="t och" data-k="tugat">Tugatish</button></div>`;
+else t.innerHTML='';
+if(fo)t.querySelector(`[data-k="${fo}"]`)?.focus();dok();kam()}
+const ismS=()=>S.n.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+/* ---------- ovqat ---------- */
+let band=0;
+function kosa(o,q){return`<g transform="translate(0 20)"><path d="M-48-20H48Q46 10 26 12H-26Q-46 10-48-20Z" fill="#3f7fc4"/><ellipse cy="-20" rx="48" ry="12" fill="#2b5c94"/>${q>0?`<clipPath id="kq"><rect x="-50" y="-90" width="100" height="74"/></clipPath><ellipse cy="-19" rx="42" ry="9" fill="${o.c}"/><g clip-path="url(#kq)"><g transform="translate(-33 ${R(-60+(1-q)*34)}) scale(1.100)">${o.d}</g></g>`:''}<path d="M-46-10Q0 8 46-10" stroke="#fffaf1" stroke-width="4" fill="none" stroke-dasharray="1 9" stroke-linecap="round"/></g>`}
+async function ye(k){if(band)return;const o=OV[k];if(S.och>=97){ayt('Qornim to‘q, rahmat!');sinf('qiy',700);miyov();return}band=1;$('gap').classList.remove('bor');$('oldda').innerHTML=kosa(o,1);ton(300,.08);yuzi('o',1);await kut(450);yuzi('y',0);$('mush').classList.add('ye');
+for(let i=3;i>=0;i--){await kut(560);ton(190+Math.random()*60,.07,.16,0,'triangle');ton(240,.05,.1,.12,'triangle');$('oldda').innerHTML=kosa(o,i/4)}
+$('mush').classList.remove('ye');await kut(300);qosh('och',o.k);$('oldda').innerHTML='';const s=S.sev==k;if(s){if(!S.bil){S.bil=1;ayt('Eng yaxshi ko‘rgan ovqatim shu ekan!',4000)}else ayt('Yana '+o.n.toLowerCase()+'! Yashasin!');yurlar(9);sinf('sak',500);if(ich=='ov')tok()}else{ayt(tas(['Mazali!','Yana bormi?','Voy, shirin ekan!','Rahmat!']));yurlar(3)}
+pul(1);miyov();saqla();await kut(1400);yuzi('o');band=0}
+const kut=ms=>new Promise(r=>setTimeout(r,ms));
+/* ---------- cho‘milish ---------- */
+let C={};
+function choB(){if(band)return;rej='cho';ich='';C={b:0,k:[],t:[],x:0,y:olch(G()).hy-70,n:0};yuzi('o');chiz();$('oldda').innerHTML=vanna();ayt('Mushukchani sovun bilan ishqang',4200);tok();chq()}
+const vanna=()=>`<g id="kop"></g><path d="M-150-58H150Q148 22 108 30H-108Q-148 22-150-58Z" fill="#fffaf1"/><path d="M-150-58H150Q150-38 147-26H-147Q-150-38-150-58Z" fill="#e6e7e0"/><rect x="-160" y="-68" width="320" height="18" rx="9" fill="#fffaf1" stroke="#dcddd4" stroke-width="2"/><path d="M-98 28-106 46M98 28 106 46" stroke="#e0a52a" stroke-width="11" stroke-linecap="round"/><g fill="#fff">${[-120,-92,-66,72,96,124].map((x,i)=>`<circle cx="${x}" cy="${-70-(i%2)*7}" r="${13+i%3*3}"/>`).join('')}</g><g id="asb"></g>`;
+const tanada=(x,y)=>{const m=olch(G());y+=12;const hx=x/(68*m.hs),hy=(y-m.hy+6*m.hs)/(58*m.hs);return hx*hx+hy*hy<1||Math.abs(x)<56*m.sx&&y>m.hy&&y<-72};
+const kozda=(x,y)=>{const m=olch(G());return[-27,27].some(e=>Math.hypot(x-e*m.hs,y+12-m.hy)<24)||Math.hypot(x,y+12-m.hy-20*m.hs)<14};
+function chq(){const a=$('asb');if(!a)return;
+$('kop').innerHTML=C.k.map(k=>`<circle cx="${k[0]}" cy="${k[1]}" r="${k[2]}" fill="#fff" stroke="#cfe6ee" stroke-width="2"/><circle cx="${k[0]-k[2]*.3}" cy="${k[1]-k[2]*.3}" r="${R(k[2]*.25)}" fill="#dff1f6"/>`).join('')+C.t.map(k=>`<path transform="translate(${k[0]} ${k[1]})" d="M0-11C-6-2-7 1-7 4A7 7 0 0 0 7 4C7 1 6-2 0-11Z" fill="#5fb4e6" stroke="#fff" stroke-width="1.500"/>`).join('');
+const x=R(C.x),y=R(C.y);a.innerHTML=C.b==0?`<g transform="translate(${x} ${y}) rotate(-14)"><rect x="-27" y="-17" width="54" height="34" rx="14" fill="#f28aa0"/><rect x="-19" y="-10" width="38" height="18" rx="8" fill="#f7b3c1"/></g>`:C.b==1?`<g transform="translate(${x} ${y-58})"><path d="M-22 10V74M-8 12V78M8 12V78M22 10V74" class="suv" stroke="#5fb4e6" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/><path d="M0-8C4-44 40-60 90-60" stroke="#b9c2cc" stroke-width="9" fill="none"/><path d="M-32 8Q-28-18 0-18T32 8Z" fill="#dfe5ea"/><rect x="-34" y="4" width="68" height="9" rx="4" fill="#9fabb7"/></g>`:`<g transform="translate(${x} ${y})"><path d="M-34-26Q0-34 34-26Q40 4 32 30Q0 22-32 30Q-40 4-34-26Z" fill="#f7c548"/><path d="M-34 12Q0 4 34 12M-34 20Q0 12 34 20" stroke="#fffaf1" stroke-width="4" fill="none"/></g>`;
+const p=C.b==0?C.k.length/15*33:C.b==1?33+(1-C.k.length/C.n)*33:66+(1-C.t.length/C.n)*34;if($('chz'))$('chz').style.width=cl(p,0,100)+'%'}
+function chSur(x,y){if(rej!='cho'||C.tam)return;C.x=x;C.y=y;
+if(C.b==0){if(tanada(x,y)&&!kozda(x,y)&&!C.k.some(k=>Math.hypot(k[0]-x,k[1]-y)<19)){C.k.push([R(x),R(y),R(12+Math.random()*8)]);ton(500+Math.random()*300,.05,.05);if(Math.random()<.3)yuzi(yuz.e=='o'?'y':'o')}
+if(C.k.length>=15){C.b=1;C.n=C.k.length;yuzi('o');ayt('Endi dush bilan yuvamiz');ton(660,.15);tok()}}
+else if(C.b==1){const o=C.k.length;C.k=C.k.filter(k=>Math.abs(k[0]-x)>30||k[1]<y-52);if(C.k.length<o){ton(900+Math.random()*300,.05,.04);yuzi('y')}
+if(!C.k.length){C.b=2;const m=olch(G());let q=0;while(C.t.length<12&&q++<900){const a=(Math.random()-.5)*130,b=m.hy-60+Math.random()*130;if(b<-80&&tanada(a,b)&&!kozda(a,b)&&!C.t.some(k=>Math.hypot(k[0]-a,k[1]-b)<16))C.t.push([R(a),R(b)])}C.n=C.t.length||1;yuzi('o');sinf('silk',820);ayt('Brrr! Sochiq bilan artamiz');ton(660,.15);tok()}}
+else{const o=C.t.length;C.t=C.t.filter(k=>Math.hypot(k[0]-x,k[1]-y)>30);if(C.t.length<o){ton(420,.06,.06);yuzi('y')}if(!C.t.length){C.tam=1;chq();choT();return}}chq()}
+async function choT(){await kut(250);rej='uy';$('oldda').innerHTML='';qosh('toza',100);pul(3);yuzi('y');chiz();tok();sinf('sak',500);const m=olch(G());for(let i=0;i<7;i++)setTimeout(()=>zarra('<path d="M0-13 3.500-3.500 13 0 3.500 3.500 0 13-3.500 3.500-13 0-3.500-3.500Z" fill="#fff"/>',(Math.random()-.5)*170,m.hy*Math.random()*1.3),i*110);ayt('Top-toza bo‘ldim! +3 tanga');miyov();await kut(1800);yuzi('o')}
+function choChiq(){rej='uy';$('oldda').innerHTML='';yuzi('o');chiz();tok()}
+/* ---------- koptok tutish ---------- */
+let O=null;
+function oyB(){if(band)return;rej='oyin';ich='';mk=150/olch(G()).bal;mx=0;yuzi('o');chiz();O={v:24,o:[],k:.3,n:0,m:0,q:0,t:performance.now(),dir:0,kar:0};$('usti').innerHTML='<g id="tush"></g>';tok();ayt('Barmog‘ingizni suring yoki ← → bosing',2600);requestAnimationFrame(oyQ)}
+function oyQ(t){if(!O||rej!='oyin')return;const d=Math.min(.05,(t-O.t)/1e3);O.t=t;O.v-=d;const ch=Math.min(VB.w/2-34,270),tp=-(VB.h-75);
+if(O.kar>0)O.kar-=d;else{if(O.dir)O.m=cl(O.m+O.dir*420*d,-ch,ch);const e=O.m-mx;mx+=cl(e,-560*d,560*d);O.h=Math.abs(e)>3?(O.h||0)+d*13:0}
+if((O.k-=d)<0&&O.v>2){O.k=.62+Math.random()*.3;const r=Math.random();O.o.push({x:(Math.random()*2-1)*ch,y:tp-20,v:190+Math.random()*90+(24-O.v)*4,r:r<.13?'b':r<.3?'s':'k',c:tas(['#8a5fb5','#e8604f','#f7c548','#3f8fd0']),a:0})}
+for(const q of O.o){if(!q.f)q.y+=q.v*d;q.a+=d*140;if(!q.f&&Math.abs(q.x-mx)<46&&q.y>-118&&q.y<-8){q.f=9;if(q.r=='s'){O.kar=.7;sinf('silk',700);ton(160,.2,.14,0,'triangle');ayt('Voy, suv!',900)}else{const n=q.r=='b'?3:1;O.n+=n;ton(q.r=='b'?780:560,.09,.13);zarra(`<text text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="700" font-size="30" fill="#2c2a4a" stroke="#fffaf1" stroke-width="6" paint-order="stroke">+${n}</text>`,mx,-150)}}else if(!q.f&&q.y>12){q.f=1;q.z=.5}if(q.f==1&&(q.z-=d)<0)q.f=9}
+O.o=O.o.filter(q=>q.f!=9);
+const u=$('tush');if(u)u.innerHTML=O.o.map(q=>`<g transform="translate(${R(q.x)} ${R(q.y)})" opacity="${q.f==1?R(q.z*2):1}">${q.r=='s'?'<path d="M0-22C-12-4-14 2-14 7A14 14 0 0 0 14 7C14 2 12-4 0-22Z" fill="#4ea6de" stroke="#fff" stroke-width="2.500"/>':q.r=='b'?`<g transform="translate(-33 -30) scale(1.100)">${OV.baliq.d}</g>`:`<g transform="rotate(${R(q.a)})"><circle r="17" fill="${q.c}"/><path d="M-14-7Q0-15 13-9M-17 2Q-2-8 16 2M-12 11Q0-1 14 9" stroke="#fff" stroke-width="2.500" fill="none"/></g>`}</g>`).join('');
+$('mush').setAttribute('transform',`translate(${R(mx)} ${R(-Math.abs(Math.sin(O.h||0))*14)}) scale(${mk})`);$('soya').innerHTML=`<ellipse cx="${R(mx)}" cy="3" rx="50" ry="9" fill="#1b2450" opacity=".35"/>`;if($('gap').classList.contains('bor'))joyGap();
+if($('chz'))$('chz').style.width=cl(O.v/24*100,0,100)+'%';if(O.v<=0)return oyT();requestAnimationFrame(oyQ)}
+function oyT(){const n=O.n;O=null;rej='uy';mk=1;mx=0;$('usti').innerHTML='';if(n){pul(n);qosh('kayf',Math.min(60,20+n*3))}yuzi('y');chiz();tok();sinf('sak',500);if(n){ayt(`${n} tanga yig‘dik! Yana o‘ynaymizmi?`,4000);yurlar(6);miyov()}setTimeout(()=>rej=='uy'&&!band&&yuzi('o'),1900)}
+/* ---------- uyqu ---------- */
+let uxI;
+function uxB(){if(band)return;S.ux=1;ich='ux';S.v=+hozir();saqla();chiz();zul();tok();$('gap').classList.remove('bor');[523,440,392,330].forEach((f,i)=>ton(f,.5,.08,i*.32));uxY()}
+function zul(){document.body.classList.toggle('uxla',!!S.ux);$('zul').innerHTML=`<radialGradient id="zg" gradientUnits="userSpaceOnUse" cx="0" cy="-70" r="330"><stop stop-color="#1b1f4d" stop-opacity=".3"/><stop offset="1" stop-color="#151a45" stop-opacity=".8"/></radialGradient><rect x="-1200" y="-1600" width="2400" height="2000" fill="url(#zg)"/>`}
+function uxY(){clearInterval(uxI);let i=0;uxI=setInterval(()=>{if(!S.ux)return clearInterval(uxI);vaqt();dok();if($('chz'))$('chz').style.width=S.uyqu+'%';if(i++%3==0){zarra('<text font-family="Baloo 2,sans-serif" font-weight="700" font-size="28" fill="#fffaf1">z</text>',-60+Math.random()*30,-110);if(i%2)xurr()}if(S.uyqu>=100)uyg(1)},400)}
+function uyg(t){clearInterval(uxI);S.ux=0;ich='';S.v=+hozir();saqla();zul();yuz={e:'o',m:1};chiz();tok();sinf('qiy',900);ayt(t?'Maza qilib uxladim!':'Ha-a-a... uyg‘ondim');miyov();setTimeout(()=>yuzi('o'),900)}
+/* ---------- silash ---------- */
+let sil=null,silT;
+function silaB(n){xurr();clearTimeout(silT);yuzi('y');sil&&(sil.y+=n);S.kayf=Math.min(100,S.kayf+n/60);if(Math.random()<n/60)yurak((Math.random()-.5)*120,olch(G()).hy-20-Math.random()*50);silT=setTimeout(()=>{if(!band&&rej=='uy'&&!S.ux)yuzi('o');dok();saqla()},700)}
+const GAP=['Miyov!','Qulog‘imning orqasini sila','Sen mening eng yaxshi do‘stimsan','Mur-r-r','O‘ynaymizmi?','Derazadan qush ko‘rdim!','Bugun chiroylimanmi?'];
+function tegdi(x,y){const m=olch(G());if(Math.hypot(x,y-m.hy-16*m.hs)<15){sinf('silk',820);ayt('Apchxu!',1300);ton(1200,.12,.12);return}yuzi('o',1);miyov();sinf(tas(['qiy','qiy2','sak']),700);ayt(kerak()||tas(GAP));setTimeout(()=>!band&&yuzi('o'),600)}
+function kerak(){if(S.och<45)return'Qornim ochdi';if(S.uyqu<45)return'Uyqum kelyapti';if(S.toza<45)return'Cho‘milsam yaxshi bo‘lardi';if(S.kayf<45)return'O‘ynagim kelyapti'}
+/* ---------- kiyim ---------- */
+function kiyin(k){if(band)return;const o=KIY[k];if(!S.ol.includes(k)){if(S.t<o.p){ayt(`Yana ${o.p-S.t} tanga kerak. O‘yinda yig‘amiz!`);ton(200,.15,.1);return}S.t-=o.p;S.ol.push(k);ayt('Yangi '+o.n.toLowerCase()+'! Yarashdimi?');yurlar(5);S.w[o.s]=k}else S.w[o.s]=S.w[o.s]==k?'':k;ton(620,.1);saqla();tepa();yuzi('y');chiz();sinf('sak',500);tok();clearTimeout(kiyin.t);kiyin.t=setTimeout(()=>!band&&yuzi('o'),1200)}
+/* ---------- yangi kun ---------- */
+function yangiKun(ilk){const b=kunS(hozir());if(!ilk&&b<=S.kn)return 0;const eski=S.kun;if(!ilk)S.kun++;S.kn=b;const i=(S.sq+S.kun-1)%SG.length;S.sg[i]=(S.sg[i]||0)+1;S.t+=5;saqla();tepa();return{i,o:DAV(eski)!=DAV(S.kun)}}
+function qayt(sog){const y=yangiKun();if(S.ux&&S.uyqu>=100||y&&S.ux){S.ux=0;ich='';saqla()}zul();chiz();tok();$('xona').innerHTML=xona();
+if(S.ux){ich='ux';tok();uxY();return}
+if(y||sog>6){sinf('kel',1750);yuz={e:'y',m:0};setTimeout(()=>{if(rej!='uy'||band)return;miyov();yurlar(8);ayt(sog>40||y&&sog>6?'Keldingizmi? Sizni kutdim!':'Yana keldingiz!');setTimeout(()=>!band&&yuzi('o'),1500)},1750);if(y){band=1;setTimeout(()=>{band=0;sovga(y)},3300)}}
+else if(kerak())setTimeout(()=>rej=='uy'&&!band&&ayt(kerak()),900)}
+function sovga(y){oyna(`<h2>${ismS()} sizga sovg‘a olib keldi</h2><svg class="sg" viewBox="0 0 60 60">${SG[y.i][1]}</svg><p style="text-align:center">${SG[y.i][0]} va 5 tanga. ${y.o?`U endi ${DAV(S.kun)}!`:`Bugun ${S.kun}-kun. U biroz o‘sdi.`}</p><button class="t asos" data-y>Rahmat!</button>`);ton(523,.15);ton(659,.15,.12,.13);ton(784,.25,.12,.26)}
+/* ---------- oynalar ---------- */
+function oyna(h){$('qut').innerHTML=h;$('qut').querySelectorAll('[data-y]').forEach(b=>b.onclick=()=>$('oy').close());if(!$('oy').open)$('oy').showModal();$('oy').scrollTop=0}
+function albom(){const k=cl(S.kun,1,30);oyna(`<h2></h2><svg class="kat" viewBox="-170 -330 340 350" role="img"></svg><label for="sl" id="sln"></label><input type="range" id="sl" min="1" max="30" value="${k}"><h2 style="font-size:20px">Olib kelgan sovg‘alari</h2><div class="sgs">${SG.map((g,i)=>`<div class="${S.sg[i]?'':'yoq'}">${sv(g[1],'0 0 60 60')}${S.sg[i]?g[0]+(S.sg[i]>1?' ×'+S.sg[i]:''):'Hali yo‘q'}</div>`).join('')}</div><div class="o"><button class="t asos" data-y>Yopish</button><button class="t och" id="sur">Rasmga olish</button></div><button class="t och" id="bsh">Boshqa mushukcha olish</button>`);
+$('qut').querySelector('h2').textContent=S.n+' qanday o‘sadi';const f=()=>{const n=+$('sl').value;$('qut').querySelector('.kat').innerHTML=`<ellipse cy="3" rx="${R(92*olch(osh(n)).sx)}" ry="12" fill="#1b2450" opacity=".25"/>`+mushuk(S.c,osh(n),{w:S.w});$('sln').textContent=`${n}-kun, ${DAV(n)}${n==S.kun?' (bugun)':''}`};$('sl').oninput=f;f();
+$('sur').onclick=surat;$('bsh').onclick=()=>{oyna(`<h2>Boshqasini olamizmi?</h2><p>${ismS()} va uning sovg‘alari o‘chib ketadi.</p><div class="o"><button class="t asos" data-y>Yo‘q, qolsin</button><button class="t och" id="ha">Ha, yangisi</button></div>`);$('ha').onclick=()=>{$('oy').close();const sr=S.sur;S=null;try{localStorage.removeItem(KEY)}catch(e){}boshla(sr)}}}
+let url;async function surat(){const g=G(),z=new XMLSerializer,w=document.createElementNS('http://www.w3.org/2000/svg','svg');w.setAttribute('viewBox','-200 -425 400 500');w.setAttribute('width',1080);w.setAttribute('height',1350);w.innerHTML=xona()+`<ellipse cy="3" rx="${R(74*olch(g).sx+16)}" ry="13" fill="#1b2450" opacity=".35"/>`+mushuk(S.c,g,{w:S.w,e:'o'});
+const im=new Image;im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(z.serializeToString(w));try{await im.decode()}catch(e){ayt('Rasm chiqmadi');return}
+const c=document.createElement('canvas');c.width=1080;c.height=1350;const x=c.getContext('2d');x.drawImage(im,0,0,1080,1350);x.font='700 62px "Baloo 2",Onest,sans-serif';const s=`${S.n}, ${S.kun}-kun`,l=Math.min(x.measureText(s).width,900);x.fillStyle='#fffaf1';x.beginPath();x.roundRect(540-l/2-44,36,l+88,104,52);x.fill();x.fillStyle='#2c2a4a';x.textAlign='center';x.fillText(s,540,110,900);
+const b=await new Promise(r=>c.toBlob(r,'image/png'));if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(b);const tg=window.Telegram?.WebApp?.initData;
+oyna(`<img alt="Mushukcha surati" src="${c.toDataURL('image/png')}"><p>${tg?'Saqlash uchun rasmni bosib turing. Chiqmasa, ekranni suratga oling.':'Surat tayyor!'}</p><div class="o">${tg?'':`<a class="t asos" style="text-decoration:none" download="mushugim.png" href="${url}">Saqlash</a>`}<button class="t och" data-y>Yopish</button></div>`)}
+/* ---------- boshlash oynasi ---------- */
+function boshla(sr=0){const b=$('boshi');let c='asal';b.hidden=false;b.innerHTML=`<form><h1>Mushukcha tanlang</h1><div class="ch" role="radiogroup" aria-label="Mushukchalar">${Object.entries(TUR).map(([k,t])=>`<button type="button" role="radio" data-c="${k}" aria-checked="${k==c}"><svg viewBox="-92 -208 184 214" aria-hidden="true">${mushuk(k,0)}</svg>${t.n}</button>`).join('')}</div><label for="nom">Ismi nima bo‘ladi?</label><input id="nom" maxlength="14" autocomplete="off" placeholder="Momiq"><div id="nomlar">${['Momiq','Mosh','Paxta','Pista','Asal'].map(n=>`<button type="button">${n}</button>`).join('')}</div><button class="t asos katta" type="submit">Uyga olib ketish</button></form>`;
+b.querySelectorAll('[data-c]').forEach(e=>e.onclick=()=>{c=e.dataset.c;b.querySelectorAll('[data-c]').forEach(a=>a.setAttribute('aria-checked',a==e))});$('nomlar').onclick=e=>{if(e.target.tagName=='BUTTON')$('nom').value=e.target.textContent};
+b.firstChild.onsubmit=e=>{e.preventDefault();S={n:$('nom').value.trim()||'Momiq',c,kun:1,kn:'',och:42,toza:64,kayf:55,uyqu:80,t:5,w:{bosh:'',koz:'',boy:'',ust:''},ol:['bantik','qong'],sg:{},sq:Math.random()*12|0,sev:tas(Object.keys(OV)),bil:0,v:Date.now()+sr*864e5,sur:sr,ov:1};S.kn=kunS(hozir());saqla();b.hidden=true;b.innerHTML='';mx=0;mk=1;rej='uy';ich='';band=0;ochil();sinf('kel',1750);setTimeout(()=>{miyov();yurlar(6);ayt('Salom! Men '+S.n+'. Meni silab qo‘ying',5000)},1750)}}
+function ochil(){$('xona').innerHTML=xona();tepa();chiz();zul();tok();$('erta').hidden=!SIN}
+/* ---------- boshqaruv ---------- */
+$('dok').onclick=e=>{const k=e.target.closest('button')?.dataset.d;if(!k||band)return;ac();if(rej=='cho'){choChiq();if(k=='ch')return}if(rej=='oyin'){oyT();if(k=='oy')return}if(S.ux){uyg();if(k=='ux')return}
+if(k=='ch'){if(S.toza>=97){ich='';tok();ayt('Men hali top-tozaman!');sinf('qiy',700);return}return choB()}if(k=='oy')return oyB();if(k=='ux'){if(S.uyqu>=97){ich='';tok();ayt('Uyqum kelmayapti!');sinf('qiy2',700);return}return uxB()}ich=ich==k?'':k;tok()};
+$('tok').onclick=e=>{const k=e.target.closest('button')?.dataset.k;if(!k)return;if(ich=='ov')ye(k);else if(ich=='ki')kiyin(k);else if(k=='uyg')uyg();else if(k=='chiq')choChiq();else if(k=='tugat')oyT()};
+$('ism').onclick=()=>!band&&albom();$('ovz').onclick=()=>{S.ov=S.ov===0?1:0;if(xur)xur.g.gain.value=0;saqla();tepa();ton(600,.1)};
+$('erta').onclick=()=>{if(band||rej!='uy')return;S.sur++;const s=vaqt();saqla();qayt(s)};
+const nuq=e=>{const m=$('rasm').getScreenCTM();return[(e.clientX-m.e)/m.a,(e.clientY-m.f)/m.d]};
+$('rasm').addEventListener('pointerdown',e=>{if(!S)return;ac();const[x,y]=nuq(e);if(rej=='oyin'){O.m=x;O.p=1;return}if(rej=='cho'){C.p=1;chSur(x,y);return}if(band)return;if(e.target.closest('#mush')){if(S.ux){xurr();yurak(-40,-120);return}sil={x,y0:y,lx:x,ly:y,y:0};try{$('rasm').setPointerCapture(e.pointerId)}catch(_){}}});
+addEventListener('pointermove',e=>{if(!S||$('oy').open)return;const[x,y]=nuq(e);if(rej=='oyin'&&O){if(O.p||e.pointerType=='mouse')O.m=cl(x,-270,270);return}if(rej=='cho'){if(C.p||e.pointerType=='mouse')chSur(x,y);return}
+if(sil&&!band){const d=Math.hypot(x-sil.lx,y-sil.ly);sil.lx=x;sil.ly=y;sil.s=(sil.s||0)+d;if(sil.s>14&&tanada(x,y-12))silaB(d)}
+const k=$('mush').querySelector('.koz');if(k&&!S.ux){const m=olch(G()),a=x-mx,b=y-m.hy*mk,l=Math.hypot(a,b)||1,r=Math.min(1,l/120)*4;k.setAttribute('transform',`translate(${R(a/l*r)} ${R(b/l*r*.8)})`)}});
+addEventListener('pointerup',()=>{if(O)O.p=0;C.p=0;if(sil){if((sil.s||0)<=14&&!band&&rej=='uy')tegdi(sil.x,sil.y0);sil=null}});addEventListener('pointercancel',()=>{if(O)O.p=0;C.p=0;sil=null});
+$('mush').onkeydown=e=>{if((e.key=='Enter'||e.key==' ')&&rej=='uy'&&!band&&!S.ux){e.preventDefault();sinf('qiy',500);for(let i=0;i<4;i++)silaB(30)}};
+addEventListener('keydown',e=>{const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(!d||e.target.tagName=='INPUT')return;
+if(S&&rej=='oyin'){if(d[0])O.dir=d[0];e.preventDefault();return}if(S&&rej=='cho'){e.preventDefault();chSur(cl(C.x+d[0]*13,-120,120),cl(C.y+d[1]*13,olch(G()).hy-90,-60));return}
+const il=$('oy').open?$('oy'):!$('boshi').hidden?$('boshi'):document,l=[...il.querySelectorAll('button:not(:disabled),#mush,a,input')].filter(a=>a.getClientRects().length),f=document.activeElement;e.preventDefault();if(!l.includes(f)){(il==document?$('dok').firstChild:l[0]).focus();return}
+const mr=a=>{const r=a.getBoundingClientRect();return[r.x+r.width/2,r.y+r.height/2]},[x,y]=mr(f);let b,n=1e9;for(const a of l){if(a==f)continue;const[p,q]=mr(a),u=(p-x)*d[0]+(q-y)*d[1],v=Math.abs((p-x)*d[1])+Math.abs((q-y)*d[0]);if(u>4&&u+v*2.5<n){n=u+v*2.5;b=a}}if(b){b.focus();b.scrollIntoView({block:'nearest',inline:'nearest'})}});
+addEventListener('keyup',e=>{if(O&&/Arrow(Left|Right)/.test(e.key))O.dir=0});
+/* ko‘z qisish, vaqt */
+setInterval(()=>{if(S&&!S.ux&&!band&&yuz.e=='o'&&!yuz.m&&!sil&&rej!='oyin'&&!document.hidden&&!$('oy').open){yuzi('u');setTimeout(()=>yuz.e=='u'&&yuzi('o'),130)}},4300);
+setInterval(()=>{if(S&&!document.hidden&&rej=='uy'&&!band&&!$('oy').open){if(!S.ux)vaqt();saqla();dok();if(kunS(hozir())>S.kn)qayt(1)}},6e4);
+document.addEventListener('visibilitychange',()=>{if(!S)return;if(document.hidden){saqla();return}if(rej=='oyin'&&O)O.t=performance.now();if(rej=='uy'&&!band&&!$('oy').open){const s=vaqt();saqla();if(s>1||kunS(hozir())>S.kn)qayt(s)}});
+new ResizeObserver(kam).observe($('sahna'));
+try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(S&&TUR[S.c]){const s=vaqt();ochil();qayt(s)}else{S=null;boshla()}
+addEventListener('load',()=>{const f=()=>{try{const t=Telegram.WebApp;t.ready();t.expand();if(t.isVersionAtLeast('7.7'))t.disableVerticalSwipes();if(t.isVersionAtLeast('6.1')){t.setHeaderColor('#86c3b6');t.setBackgroundColor('#86c3b6');if(sessionStorage.nk){t.BackButton.show();t.BackButton.onClick(()=>$('oy').open?$('oy').close():location.replace('../nk/'+location.hash.replace(/(start_param%3D)[^%&]*/,'$1')))}}return 1}catch(e){}};f()||setTimeout(f,1500)});
+</script></body></html>
