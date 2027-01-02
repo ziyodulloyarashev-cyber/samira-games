@@ -2,9 +2,9 @@
 <html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Oynajon</title><link rel="icon" href="icon.png"><meta name="theme-color" content="#ffe08a">
 <script>
-/* Telegramdan ID bilan ochilsa (dugonaning quiz havolasi), to'g'ri quizga o'tadi */
+/* Telegramdan ID bilan ochilsa (dugonaning havolasi), to'g'ri o'yinga o'tadi: kim_... xonaga, qolgani quizga */
 (function(){let id='';try{const h=new URLSearchParams(location.hash.slice(1));id=new URLSearchParams(h.get('tgWebAppData')||'').get('start_param')||new URLSearchParams(location.search).get('tgWebAppStartParam')||'';
-if(id&&/^[\w-]{1,64}$/.test(id)&&sessionStorage.nkId!==id){sessionStorage.nk=1;sessionStorage.nkId=id;location.replace('../dugona/?q='+id+location.hash)}else sessionStorage.nk=1}catch(e){}})()
+if(id&&/^[\w-]{1,64}$/.test(id)&&sessionStorage.nkId!==id){sessionStorage.nk=1;sessionStorage.nkId=id;location.replace((id.startsWith('kim_')?'../kim/?q=':'../dugona/?q=')+id+location.hash)}else sessionStorage.nk=1}catch(e){}})()
 </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=Unbounded:wght@700&display=swap">
 <style>
@@ -16,7 +16,7 @@ a{display:flex;flex-direction:column;justify-content:flex-end;min-height:236px;p
 a:active{transform:scale(.98)}a:focus-visible{outline:4px solid #2b1630;outline-offset:3px}
 a svg{position:absolute;right:14px;top:14px;width:136px;height:136px}
 b{font:700 25px/1.12 Unbounded,Onest,sans-serif;display:block;margin-bottom:6px;position:relative}span{position:relative}
-.k{background:#fff}.q{background:#5b2350;color:#fff4d2}
+.k{background:#fff}.q{background:#5b2350;color:#fff4d2}.o{background:#1f6659;color:#fff4d2}
 @media(prefers-reduced-motion:reduce){a{transition:none}}
 </style>
 <script async src="https://telegram.org/js/telegram-web-app.js" onload="try{const t=Telegram.WebApp;t.ready();t.expand();if(t.isVersionAtLeast('6.1')){t.setHeaderColor('#ffe08a');t.setBackgroundColor('#ffe08a');t.BackButton.hide()}}catch(e){}"></script>
@@ -25,6 +25,7 @@ b{font:700 25px/1.12 Unbounded,Onest,sans-serif;display:block;margin-bottom:6px;
 <main>
 <a class="k" href="../kiyaman/"><svg viewBox="80 70 480 500" aria-hidden="true"><path d="M320 262V204Q320 184 340 172Q372 152 360 118Q346 88 314 92Q288 98 286 126M320 258L150 338M320 258L490 338" fill="none" stroke="#2b1630" stroke-width="24" stroke-linecap="round"/><path d="M206 300Q262 352 320 352Q378 352 434 300L536 352L496 452L448 434V560H192V434L144 452L104 352Z" fill="#e2432a"/><path d="M206 300Q262 352 320 352Q378 352 434 300" fill="none" stroke="#ffe08a" stroke-width="16"/><circle cx="320" cy="458" r="54" fill="#fff4d2"/><circle cx="320" cy="458" r="31" fill="#2b1630"/><circle cx="308" cy="446" r="10" fill="#fff"/></svg><b>Nima kiyaman?</b><span>Kiyimingni rasmga ol, mosini topamiz</span></a>
 <a class="q" href="../dugona/"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M22 40h104a18 18 0 0 1 18 18v44a18 18 0 0 1-18 18H74l-28 24v-24H22A18 18 0 0 1 4 102V58a18 18 0 0 1 18-18Z" transform="translate(8 -18)" fill="#ffe08a"/><path d="M92 92h80a18 18 0 0 1 18 18v36a18 18 0 0 1-18 18v22l-26-22H92a18 18 0 0 1-18-18v-36a18 18 0 0 1 18-18Z" fill="#e2432a"/><text x="82" y="84" text-anchor="middle" font-family="Unbounded,sans-serif" font-weight="700" font-size="50" fill="#2b1630">?</text><path d="M132 150c-24-14-22-32-10-33 6 0 9 4 10 8 1-4 4-8 10-8 12 1 14 19-10 33Z" fill="#fff4d2"/></svg><b>Meni qanchalik bilasan?</b><span>Savol tuz, dugonangga yubor</span></a>
+<a class="o" href="../kim/"><svg viewBox="0 0 200 200" aria-hidden="true"><g transform="rotate(16 100 100)"><rect x="90" y="126" width="20" height="66" rx="9" fill="#ffe08a"/><ellipse cx="100" cy="78" rx="56" ry="68" fill="#ffe08a"/><ellipse cx="100" cy="78" rx="43" ry="55" fill="#fff4d2"/><path d="M76 66q7-9 14 0M110 66q7-9 14 0" fill="none" stroke="#2b1630" stroke-width="6" stroke-linecap="round"/><path d="M76 84h48q-3 27-24 27T76 84Z" fill="#e2432a"/></g><path d="M30 34l5 13 13 5-13 5-5 13-5-13-13-5 13-5Z" fill="#e2432a"/></svg><b>Kim ko‘proq?</b><span>Dugonalar bilan yashirin ovoz bering</span></a>
 </main>
 <script>const A=[...document.querySelectorAll('a')];A.forEach(a=>a.onclick=e=>{e.preventDefault();location.href=a.getAttribute('href')+location.hash.replace(/(start_param%3D)[^%&]*/,'$1')});
 addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(!d)return;e.preventDefault();const i=A.indexOf(document.activeElement);A[i<0?0:(i+d+A.length)%A.length].focus()})</script>
