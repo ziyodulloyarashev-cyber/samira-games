@@ -60,4 +60,8 @@ b{font:700 clamp(13px,3.75vw,19px)/1.16 Unbounded,Onest,sans-serif;display:block
 addEventListener('keydown',e=>{const d={ArrowRight:[1,0],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowUp:[0,-1]}[e.key];if(!d)return;e.preventDefault();const f=document.activeElement,m=a=>{const r=a.getBoundingClientRect();return[r.x+r.width/2,r.y+r.height/2]};if(!A.includes(f))return A[0].focus();
 const[x,y]=m(f);let en,eb=1e9;A.forEach(a=>{const[X,Y]=m(a),o=(X-x)*d[0]+(Y-y)*d[1],z=o+2*Math.abs(d[0]?Y-y:X-x);if(o>20&&z<eb){eb=z;en=a}});const i=A.indexOf(f)+d[0]+d[1];(en||(d[0]&&A[i])||f).focus()})</script>
 <script src="internetsiz.js"></script>
+<script>
+/* Telegram eski sahifani 10 daqiqagacha saqlaydi: yangi kartochka chiqqan bo'lsa, sahifa o'zi bir marta yangilanadi */
+if(!sessionStorage.nkYangi)fetch(location.pathname,{cache:'no-cache'}).then(r=>r.ok?r.text():'').then(t=>{const n=(t.match(/^<a class="/gm)||[]).length;if(n&&n!==document.querySelectorAll('main a').length){sessionStorage.nkYangi=1;location.reload()}}).catch(()=>{})
+</script>
 </body></html>
